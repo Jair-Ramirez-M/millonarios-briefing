@@ -1,0 +1,416 @@
+{
+  "generated_at": "2026-11-29T15:06:11.960216-05:00",
+  "shift": "tarde",
+  "shift_label": "Edicion Tarde",
+  "team": "Millonarios FC",
+  "stats": {
+    "items": 21,
+    "sources": 10,
+    "rumors": 4
+  },
+  "summary": "Se procesaron 21 publicaciones de 10 fuentes en las ultimas horas sobre Millonarios FC. Lo mas reciente: Millonarios busca identificar al hincha que agredió a Dany Rosero y anuncia medidas; Ⓜ️ FLASH EMBAJADOR 🔥            Aquí le contamos las noticias que marcaron la semana de Millonarios; Millonarios busca identificar al hincha que agredió a Dany Rosero.",
+  "items": [
+    {
+      "id": "a85028d2e9d8f0cc",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "Millonarios busca identificar al hincha que agredió a Dany Rosero y anuncia medidas",
+      "source": "Primer Tiempo",
+      "source_handle": "primertiempo.co",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "15:06",
+      "url": "https://primertiempo.co/futbol/millonarios-busca-identificar-al-hincha-que-agredio-a-dany-rosero-y-anuncia-medidas/"
+    },
+    {
+      "id": "25726bf31f7523d6",
+      "tag": "Lesiones",
+      "tipo": "noticia",
+      "title": "Ⓜ️ FLASH EMBAJADOR 🔥            Aquí le contamos las noticias que marcaron la semana de Millonarios",
+      "source": "Casa Azul Radio TV",
+      "source_handle": "@CasaAzulRadioTV",
+      "source_type": "partidario",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "14:56",
+      "url": "https://www.youtube.com/shorts/3UoXas8AYRM"
+    },
+    {
+      "id": "ffaacd43814b5a06",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "Millonarios busca identificar al hincha que agredió a Dany Rosero",
+      "source": "Futbolred",
+      "source_handle": "futbolred.com",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "06:57",
+      "url": "https://www.futbolred.com/futbol-colombiano/liga-betplay/millonarios-busca-identificar-al-hincha-que-agredio-a-dany-rosero-en-el-campin-asi-va-investigacion-275872"
+    },
+    {
+      "id": "658eaff1c385881b",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "⭐️ 🟢 DEPORTES QUINDÍO REGRESA A LA PRIMERA DIVISIÓN ☕️",
+      "source": "Guillo Arango",
+      "source_handle": "@GuilloArango",
+      "source_type": "periodista",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "01:44",
+      "url": "https://www.youtube.com/watch?v=PvSYCvcH8Lg"
+    },
+    {
+      "id": "4b17f5e0d0afa2e1",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "🔥 GRUPO ABIERTO | 🦁 SANTA FE 1-1 ATLÉTICO NACIONAL 🟢",
+      "source": "Guillo Arango",
+      "source_handle": "@GuilloArango",
+      "source_type": "periodista",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "01:09",
+      "url": "https://www.youtube.com/watch?v=b1TCzXVPs7s"
+    },
+    {
+      "id": "cd23172472c89da9",
+      "tag": "Partido",
+      "tipo": "noticia",
+      "title": "ATLÉTICO NACIONAL INVICTO Y HACIENDO MEDIA INGLESA EN EL FPC...EMPATE JUSTO VS SANTA FE",
+      "source": "Eduardo Luis",
+      "source_handle": "@EduardoLuisOficial",
+      "source_type": "periodista",
+      "cred": "media",
+      "date": "Ayer",
+      "time": "22:37",
+      "url": "https://www.youtube.com/shorts/Ts5PUFXy6ws"
+    },
+    {
+      "id": "b9b0129fdc671cf3",
+      "tag": "Partido",
+      "tipo": "noticia",
+      "title": "Juan C. Pereira SE ENTRENA con Millonarios | El club BUSCA AL RESPONSABLE | Próximo partido HORARIO",
+      "source": "Noticias Millonarios FC",
+      "source_handle": "@NoticiasMillonariosFC",
+      "source_type": "partidario",
+      "cred": "media",
+      "date": "Ayer",
+      "time": "19:07",
+      "url": "https://www.youtube.com/watch?v=2oe_Kl1H458"
+    },
+    {
+      "id": "55ac3b5d7634e686",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "Esto hará América hasta que hayan medidas con hincha de Millonarios",
+      "source": "Colombia.com",
+      "source_handle": "colombia.com",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Ayer",
+      "time": "21:37",
+      "url": "https://www.colombia.com/futbol/liga-colombiana/la-protesta-america-de-cali-por-gestos-de-hincha-de-millonarios-614634"
+    },
+    {
+      "id": "5cf9d97875067721",
+      "tag": "Partido",
+      "tipo": "noticia",
+      "title": "¿Quedó satisfecho? Esto fue lo que dijo David González tras el empate del América de Cali contra Millonarios en El Campín",
+      "source": "El Pais Cali",
+      "source_handle": "elpais.com.co",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Ayer",
+      "time": "21:37",
+      "url": "https://www.elpais.com.co/deportes/quedo-satisfecho-esto-fue-lo-que-dijo-david-gonzalez-tras-el-empate-del-america-de-cali-contra-millonarios-en-el-campin-2805.html"
+    },
+    {
+      "id": "6a2b47fcd79cf273",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "Arquero de América le respondió a Gamero y todo Millonarios",
+      "source": "Colombia.com",
+      "source_handle": "colombia.com",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Ayer",
+      "time": "21:37",
+      "url": "https://www.colombia.com/futbol/liga-colombiana/arquero-de-america-de-cali-le-respondio-a-gamero-y-millonarios-614626"
+    },
+    {
+      "id": "94fa977a313326c4",
+      "tag": "Partido",
+      "tipo": "noticia",
+      "title": "Millonarios y América empataron en un duelo caliente: tres expulsados en El Campín",
+      "source": "Primer Tiempo",
+      "source_handle": "primertiempo.co",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Ayer",
+      "time": "21:37",
+      "url": "https://primertiempo.co/futbol/millonarios-y-america-empataron-en-un-duelo-caliente-tres-expulsados-en-el-campin/"
+    },
+    {
+      "id": "8a5bbef92273543b",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "Hincha de Millonarios escupió a jugador de América y le hizo gestos racistas en El Campín",
+      "source": "El Espectador",
+      "source_handle": "elespectador.com",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Ayer",
+      "time": "21:37",
+      "url": "https://www.elespectador.com/deportes/futbol-colombiano/america-de-cali/hincha-de-millonarios-escupio-a-jugador-de-america-y-le-hizo-gestos-racistas-en-el-campin/"
+    },
+    {
+      "id": "567ae76cec817283",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "El pedido de jugadores de América por gesto de hincha de Millonarios",
+      "source": "Colombia.com",
+      "source_handle": "colombia.com",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Ayer",
+      "time": "21:37",
+      "url": "https://www.colombia.com/futbol/liga-colombiana/pedido-de-jugadores-de-america-por-gesto-de-hincha-de-millonarios-614607"
+    },
+    {
+      "id": "9cb7c7f08797f527",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "Millonarios “rechaza actos de violencia” contra Dany Rosero",
+      "source": "Colombia",
+      "source_handle": "colombia.as.com",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Ayer",
+      "time": "21:37",
+      "url": "https://colombia.as.com/futbol/millonarios-rechaza-actos-de-violencia-contra-dany-rosero-f202611-n/"
+    },
+    {
+      "id": "6c614cbc1bc70eb2",
+      "tag": "Partido",
+      "tipo": "noticia",
+      "title": "Gestos racistas y escupitajo contra Dany Rosero manchan el empate entre Millonarios y América; todo quedó en video",
+      "source": "El Pais Cali",
+      "source_handle": "elpais.com.co",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Ayer",
+      "time": "21:37",
+      "url": "https://www.elpais.com.co/deportes/america-de-cali/gestos-racistas-y-escupitajo-contra-dany-rosero-manchan-el-empate-entre-millonarios-y-america-todo-quedo-en-video-2854.html"
+    },
+    {
+      "id": "c95e3e65b7636cb5",
+      "tag": "Partido",
+      "tipo": "noticia",
+      "title": "Millonarios y América empataron 0-0 en Bogotá: galería de fotos",
+      "source": "El Espectador",
+      "source_handle": "elespectador.com",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Ayer",
+      "time": "21:37",
+      "url": "https://www.elespectador.com/deportes/futbol-colombiano/millonarios/millonarios-y-america-empataron-0-0-en-bogota-galeria-de-fotos/"
+    },
+    {
+      "id": "69e05568fae5816c",
+      "tag": "Partido",
+      "tipo": "noticia",
+      "title": "Clásico caliente: Millonarios y América igualan sin goles y todo sigue igual en el B",
+      "source": "Colombia",
+      "source_handle": "colombia.as.com",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Ayer",
+      "time": "21:37",
+      "url": "https://colombia.as.com/futbol/clasico-caliente-millonarios-y-america-igualan-sin-goles-y-todo-sigue-igual-en-el-b-f202611-n/"
+    },
+    {
+      "id": "f3ec7fe8eabbbe3c",
+      "tag": "Partido",
+      "tipo": "noticia",
+      "title": "América de Cali, que terminó con nueve jugadores, logró valioso punto al empatar en Bogotá con Millonarios; es líder del Grupo B",
+      "source": "El Pais Cali",
+      "source_handle": "elpais.com.co",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Ayer",
+      "time": "21:37",
+      "url": "https://www.elpais.com.co/deportes/america-de-cali-que-termino-con-nueve-jugadores-logro-valioso-punto-al-empatar-en-bogota-con-millonarios-es-lider-del-grupo-b-2723.html"
+    },
+    {
+      "id": "f967c1b123cde2c9",
+      "tag": "Partido",
+      "tipo": "noticia",
+      "title": "Millonarios vs. América de Cali, en vivo: partido clave en el Cuadrangular B",
+      "source": "El Espectador",
+      "source_handle": "elespectador.com",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Ayer",
+      "time": "21:37",
+      "url": "https://www.elespectador.com/deportes/futbol-colombiano/millonarios/millonarios-vs-america-de-cali-en-vivo-partido-clave-en-el-cuadrangular-b/"
+    },
+    {
+      "id": "c54c62b9b6502463",
+      "tag": "Partido",
+      "tipo": "noticia",
+      "title": "Millonarios vs. América de Cali, En Vivo: alineaciones confirmadas del partido del Grupo B de los cuadrangulares",
+      "source": "El Pais Cali",
+      "source_handle": "elpais.com.co",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Ayer",
+      "time": "21:37",
+      "url": "https://www.elpais.com.co/deportes/millonarios-vs-america-de-cali-en-vivo-alineaciones-confirmadas-del-partido-del-grupo-b-de-los-cuadrangulares-2713.html"
+    },
+    {
+      "id": "03e0d31e9ab5dd31",
+      "tag": "Partido",
+      "tipo": "noticia",
+      "title": "🔵⚪️ LA VOZ DEL HINCHA AZUL EN EL PARTIDO DE MILLONARIOS ANTE AMÉRICAⓂ️",
+      "source": "Casa Azul Radio TV",
+      "source_handle": "@CasaAzulRadioTV",
+      "source_type": "partidario",
+      "cred": "media",
+      "date": "Ayer",
+      "time": "15:18",
+      "url": "https://www.youtube.com/shorts/DkU8hMFSHsk"
+    }
+  ],
+  "rumors": [
+    {
+      "tema": "llegada-rodrigo-contreras",
+      "titulo": "Rodrigo Contreras se une al clamor del hincha de Millonarios: \"ojalá poder renovar\"",
+      "categoria": "Llegada",
+      "status": "desarrollo",
+      "score": 62,
+      "first_source": "El Espectador",
+      "timeline": [
+        {
+          "source": "El Espectador",
+          "handle": "elespectador.com",
+          "tier": 2,
+          "postura": "afirma",
+          "when": "2026-11-25T19:33:00-05:00",
+          "url": "https://www.elespectador.com/deportes/futbol-colombiano/millonarios/en-que-va-la-renovacion-de-rodrigo-contreras/",
+          "is_first": true,
+          "when_label": "25 nov 19:33"
+        }
+      ]
+    },
+    {
+      "tema": "renovacion-contreras-grita-renovacin",
+      "titulo": "📢 ¡CONTRERAS GRITA RENOVACIÓN! | Ⓜ️ MILLONARIOS 4-1 BUCARAMANGA 🐆",
+      "categoria": "Renovacion",
+      "status": "desarrollo",
+      "score": 62,
+      "first_source": "Guillo Arango",
+      "timeline": [
+        {
+          "source": "Guillo Arango",
+          "handle": "@GuilloArango",
+          "tier": 2,
+          "postura": "afirma",
+          "when": "2026-11-25T02:38:05+00:00",
+          "url": "https://www.youtube.com/watch?v=9T7yn3UT6A4",
+          "is_first": true,
+          "when_label": "24 nov 21:38"
+        }
+      ]
+    },
+    {
+      "tema": "interes-jannenson-sarmiento",
+      "titulo": "Millonarios quiere a Jannenson Sarmiento, campeón del fútbol colombiano con Junior",
+      "categoria": "Interes",
+      "status": "desarrollo",
+      "score": 62,
+      "first_source": "Primer Tiempo",
+      "timeline": [
+        {
+          "source": "Primer Tiempo",
+          "handle": "primertiempo.co",
+          "tier": 2,
+          "postura": "afirma",
+          "when": "2026-11-24T22:25:00-05:00",
+          "url": "https://primertiempo.co/futbol/millonarios-quiere-a-jannenson-sarmiento-campeon-del-futbol-colombiano-con-junior/",
+          "is_first": true,
+          "when_label": "24 nov 22:25"
+        }
+      ]
+    },
+    {
+      "tema": "interes-rodrigo-contreras",
+      "titulo": "Millonarios negocia la continuidad de Rodrigo Contreras y los hinchas se ilusionan",
+      "categoria": "Interes",
+      "status": "desarrollo",
+      "score": 62,
+      "first_source": "Primer Tiempo",
+      "timeline": [
+        {
+          "source": "Primer Tiempo",
+          "handle": "primertiempo.co",
+          "tier": 2,
+          "postura": "afirma",
+          "when": "2026-11-24T22:25:00-05:00",
+          "url": "https://primertiempo.co/futbol/millonarios-negocia-la-continuidad-de-rodrigo-contreras-y-los-hinchas-se-ilusionan/",
+          "is_first": true,
+          "when_label": "24 nov 22:25"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "handle": "elespectador.com",
+      "name": "El Espectador",
+      "type": "prensa",
+      "tier": 2,
+      "n_claims": 1,
+      "hits": 0,
+      "misses": 0,
+      "scoops": 0,
+      "humo": 0,
+      "resolved": 0,
+      "accuracy": null,
+      "humo_rate": 0,
+      "tier_earned": "Sin datos"
+    },
+    {
+      "handle": "@GuilloArango",
+      "name": "Guillo Arango",
+      "type": "periodista",
+      "tier": 2,
+      "n_claims": 1,
+      "hits": 0,
+      "misses": 0,
+      "scoops": 0,
+      "humo": 0,
+      "resolved": 0,
+      "accuracy": null,
+      "humo_rate": 0,
+      "tier_earned": "Sin datos"
+    },
+    {
+      "handle": "primertiempo.co",
+      "name": "Primer Tiempo",
+      "type": "prensa",
+      "tier": 2,
+      "n_claims": 2,
+      "hits": 0,
+      "misses": 0,
+      "scoops": 0,
+      "humo": 0,
+      "resolved": 0,
+      "accuracy": null,
+      "humo_rate": 0,
+      "tier_earned": "Sin datos"
+    }
+  ]
+}
