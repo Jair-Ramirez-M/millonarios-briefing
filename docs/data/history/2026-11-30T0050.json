@@ -1,0 +1,260 @@
+{
+  "generated_at": "2026-11-30T00:50:59.272199-05:00",
+  "shift": "manana",
+  "shift_label": "Edicion Manana",
+  "team": "Millonarios FC",
+  "stats": {
+    "items": 9,
+    "sources": 6,
+    "rumors": 4
+  },
+  "summary": "Se procesaron 9 publicaciones de 6 fuentes en las ultimas horas sobre Millonarios FC. Lo mas reciente: Ecos de Millonarios 0 América 0 por cuadrangulares 2026-2: el que recupere mejor tendrá ventaja; Ecos de Millonarios 0 América 0 por cuadrangulares 2026-2: el que recupere mejor tendrá ventaja; 🔴🔵 ¡MEDELLÍN PICA EN PUNTA! | DIM 1-0 ONCE CALDAS.",
+  "items": [
+    {
+      "id": "b283b38964d9acee",
+      "tag": "Mercado",
+      "tipo": "noticia",
+      "title": "Ecos de Millonarios 0 América 0 por cuadrangulares 2026-2: el que recupere mejor tendrá ventaja",
+      "source": "Las 5 de Millos",
+      "source_handle": "@Las5DeMillos",
+      "source_type": "partidario",
+      "cred": "media",
+      "date": "Ayer",
+      "time": "23:42",
+      "url": "https://www.youtube.com/watch?v=zmG0uFA06j0"
+    },
+    {
+      "id": "4ff5fa6125bf6456",
+      "tag": "Mercado",
+      "tipo": "noticia",
+      "title": "Ecos de Millonarios 0 América 0 por cuadrangulares 2026-2: el que recupere mejor tendrá ventaja",
+      "source": "Los Millonarios .NET TV",
+      "source_handle": "@LosMillonariosNetTV",
+      "source_type": "partidario",
+      "cred": "media",
+      "date": "Ayer",
+      "time": "23:42",
+      "url": "https://www.youtube.com/watch?v=HQGRo-kI1GI"
+    },
+    {
+      "id": "861909511c5307cf",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "🔴🔵 ¡MEDELLÍN PICA EN PUNTA! | DIM 1-0 ONCE CALDAS",
+      "source": "Guillo Arango",
+      "source_handle": "@GuilloArango",
+      "source_type": "periodista",
+      "cred": "media",
+      "date": "Ayer",
+      "time": "21:08",
+      "url": "https://www.youtube.com/watch?v=XctFNG7x5xw"
+    },
+    {
+      "id": "21f27e99c697192f",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "Dimayor llevará ante la Fiscalía caso de racismo en Millonarios vs. América",
+      "source": "Futbolred",
+      "source_handle": "futbolred.com",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Ayer",
+      "time": "17:26",
+      "url": "https://www.futbolred.com/futbol-colombiano/liga-betplay/dimayor-llevara-ante-la-fiscalia-caso-de-racismo-en-millonarios-vs-america-275897"
+    },
+    {
+      "id": "25726bf31f7523d6",
+      "tag": "Lesiones",
+      "tipo": "noticia",
+      "title": "Ⓜ️ FLASH EMBAJADOR 🔥            Aquí le contamos las noticias que marcaron la semana de Millonarios",
+      "source": "Casa Azul Radio TV",
+      "source_handle": "@CasaAzulRadioTV",
+      "source_type": "partidario",
+      "cred": "media",
+      "date": "Ayer",
+      "time": "14:56",
+      "url": "https://www.youtube.com/shorts/3UoXas8AYRM"
+    },
+    {
+      "id": "a85028d2e9d8f0cc",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "Millonarios busca identificar al hincha que agredió a Dany Rosero y anuncia medidas",
+      "source": "Primer Tiempo",
+      "source_handle": "primertiempo.co",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Ayer",
+      "time": "17:26",
+      "url": "https://primertiempo.co/futbol/millonarios-busca-identificar-al-hincha-que-agredio-a-dany-rosero-y-anuncia-medidas/"
+    },
+    {
+      "id": "ffaacd43814b5a06",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "Millonarios busca identificar al hincha que agredió a Dany Rosero",
+      "source": "Futbolred",
+      "source_handle": "futbolred.com",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Ayer",
+      "time": "06:57",
+      "url": "https://www.futbolred.com/futbol-colombiano/liga-betplay/millonarios-busca-identificar-al-hincha-que-agredio-a-dany-rosero-en-el-campin-asi-va-investigacion-275872"
+    },
+    {
+      "id": "658eaff1c385881b",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "⭐️ 🟢 DEPORTES QUINDÍO REGRESA A LA PRIMERA DIVISIÓN ☕️",
+      "source": "Guillo Arango",
+      "source_handle": "@GuilloArango",
+      "source_type": "periodista",
+      "cred": "media",
+      "date": "Ayer",
+      "time": "01:44",
+      "url": "https://www.youtube.com/watch?v=PvSYCvcH8Lg"
+    },
+    {
+      "id": "4b17f5e0d0afa2e1",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "🔥 GRUPO ABIERTO | 🦁 SANTA FE 1-1 ATLÉTICO NACIONAL 🟢",
+      "source": "Guillo Arango",
+      "source_handle": "@GuilloArango",
+      "source_type": "periodista",
+      "cred": "media",
+      "date": "Ayer",
+      "time": "01:09",
+      "url": "https://www.youtube.com/watch?v=b1TCzXVPs7s"
+    }
+  ],
+  "rumors": [
+    {
+      "tema": "llegada-rodrigo-contreras",
+      "titulo": "Rodrigo Contreras se une al clamor del hincha de Millonarios: \"ojalá poder renovar\"",
+      "categoria": "Llegada",
+      "status": "desarrollo",
+      "score": 62,
+      "first_source": "El Espectador",
+      "timeline": [
+        {
+          "source": "El Espectador",
+          "handle": "elespectador.com",
+          "tier": 2,
+          "postura": "afirma",
+          "when": "2026-11-25T19:33:00-05:00",
+          "url": "https://www.elespectador.com/deportes/futbol-colombiano/millonarios/en-que-va-la-renovacion-de-rodrigo-contreras/",
+          "is_first": true,
+          "when_label": "25 nov 19:33"
+        }
+      ]
+    },
+    {
+      "tema": "renovacion-contreras-grita-renovacin",
+      "titulo": "📢 ¡CONTRERAS GRITA RENOVACIÓN! | Ⓜ️ MILLONARIOS 4-1 BUCARAMANGA 🐆",
+      "categoria": "Renovacion",
+      "status": "desarrollo",
+      "score": 62,
+      "first_source": "Guillo Arango",
+      "timeline": [
+        {
+          "source": "Guillo Arango",
+          "handle": "@GuilloArango",
+          "tier": 2,
+          "postura": "afirma",
+          "when": "2026-11-25T02:38:05+00:00",
+          "url": "https://www.youtube.com/watch?v=9T7yn3UT6A4",
+          "is_first": true,
+          "when_label": "24 nov 21:38"
+        }
+      ]
+    },
+    {
+      "tema": "interes-jannenson-sarmiento",
+      "titulo": "Millonarios quiere a Jannenson Sarmiento, campeón del fútbol colombiano con Junior",
+      "categoria": "Interes",
+      "status": "desarrollo",
+      "score": 62,
+      "first_source": "Primer Tiempo",
+      "timeline": [
+        {
+          "source": "Primer Tiempo",
+          "handle": "primertiempo.co",
+          "tier": 2,
+          "postura": "afirma",
+          "when": "2026-11-24T22:25:00-05:00",
+          "url": "https://primertiempo.co/futbol/millonarios-quiere-a-jannenson-sarmiento-campeon-del-futbol-colombiano-con-junior/",
+          "is_first": true,
+          "when_label": "24 nov 22:25"
+        }
+      ]
+    },
+    {
+      "tema": "interes-rodrigo-contreras",
+      "titulo": "Millonarios negocia la continuidad de Rodrigo Contreras y los hinchas se ilusionan",
+      "categoria": "Interes",
+      "status": "desarrollo",
+      "score": 62,
+      "first_source": "Primer Tiempo",
+      "timeline": [
+        {
+          "source": "Primer Tiempo",
+          "handle": "primertiempo.co",
+          "tier": 2,
+          "postura": "afirma",
+          "when": "2026-11-24T22:25:00-05:00",
+          "url": "https://primertiempo.co/futbol/millonarios-negocia-la-continuidad-de-rodrigo-contreras-y-los-hinchas-se-ilusionan/",
+          "is_first": true,
+          "when_label": "24 nov 22:25"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "handle": "elespectador.com",
+      "name": "El Espectador",
+      "type": "prensa",
+      "tier": 2,
+      "n_claims": 1,
+      "hits": 0,
+      "misses": 0,
+      "scoops": 0,
+      "humo": 0,
+      "resolved": 0,
+      "accuracy": null,
+      "humo_rate": 0,
+      "tier_earned": "Sin datos"
+    },
+    {
+      "handle": "@GuilloArango",
+      "name": "Guillo Arango",
+      "type": "periodista",
+      "tier": 2,
+      "n_claims": 1,
+      "hits": 0,
+      "misses": 0,
+      "scoops": 0,
+      "humo": 0,
+      "resolved": 0,
+      "accuracy": null,
+      "humo_rate": 0,
+      "tier_earned": "Sin datos"
+    },
+    {
+      "handle": "primertiempo.co",
+      "name": "Primer Tiempo",
+      "type": "prensa",
+      "tier": 2,
+      "n_claims": 2,
+      "hits": 0,
+      "misses": 0,
+      "scoops": 0,
+      "humo": 0,
+      "resolved": 0,
+      "accuracy": null,
+      "humo_rate": 0,
+      "tier_earned": "Sin datos"
+    }
+  ]
+}
