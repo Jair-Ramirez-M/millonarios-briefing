@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T01:25:18.995920+00:00",
+  "generated_at": "2026-12-01T13:53:59.958866+00:00",
   "sources": [
     {
       "name": "Millonarios FC (Canal Oficial)",
@@ -118,8 +118,8 @@
       "handle": "espn.com",
       "type": "rss",
       "tier": 2,
-      "items": 42,
-      "status": "ok"
+      "items": 0,
+      "status": "vacio"
     },
     {
       "name": "Futbolred",

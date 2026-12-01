@@ -1,15 +1,41 @@
 {
-  "generated_at": "2026-11-30T20:25:19.048731-05:00",
-  "shift": "tarde",
-  "shift_label": "Edicion Tarde",
+  "generated_at": "2026-12-01T08:54:00.061095-05:00",
+  "shift": "manana",
+  "shift_label": "Edicion Manana",
   "team": "Millonarios FC",
   "stats": {
-    "items": 37,
-    "sources": 17,
+    "items": 39,
+    "sources": 19,
     "rumors": 4
   },
-  "summary": "Se procesaron 37 publicaciones de 18 fuentes en las ultimas horas sobre Millonarios FC. Lo mas reciente: Revelan el club que se le adelantó a Millonarios por Halilovic; Millonarios recupera a Juan Guillermo Cuadrado para el crucial duelo ante América de Cali; #CharlaAlbiazul 📺 | Capítulo 38 | Sexta Temporada.",
+  "summary": "Se procesaron 39 publicaciones de 19 fuentes en las ultimas horas sobre Millonarios FC. Lo mas reciente: América de Cali vs. Millonarios este martes 1 de diciembre: hora y dónde ver el partido por la Liga BetPlay; América vs. Millonarios en el Pascual: Bajas y posibles alineaciones; Revelan el club que se le adelantó a Millonarios por Halilovic.",
   "items": [
+    {
+      "id": "6fc384e1bff0a8ad",
+      "tag": "Partido",
+      "tipo": "noticia",
+      "title": "América de Cali vs. Millonarios este martes 1 de diciembre: hora y dónde ver el partido por la Liga BetPlay",
+      "source": "El Pais Cali",
+      "source_handle": "elpais.com.co",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "08:53",
+      "url": "https://www.elpais.com.co/deportes/america-de-cali-vs-millonarios-este-martes-1-de-diciembre-hora-y-donde-ver-el-partido-por-la-liga-betplay-3004.html"
+    },
+    {
+      "id": "0ca42889d5da8b8a",
+      "tag": "Lesiones",
+      "tipo": "noticia",
+      "title": "América vs. Millonarios en el Pascual: Bajas y posibles alineaciones",
+      "source": "colombia.as.com",
+      "source_handle": "colombia.as.com",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "08:53",
+      "url": "https://colombia.as.com/futbol/america-vs-millonarios-en-el-pascual-bajas-y-posibles-alineaciones-para-el-clasico-f202612-n/"
+    },
     {
       "id": "df26f0b102b6a693",
       "tag": "Plantel",
@@ -20,7 +46,7 @@
       "source_type": "prensa",
       "cred": "media",
       "date": "Hoy",
-      "time": "20:25",
+      "time": "08:53",
       "url": "https://www.colombia.com/futbol/liga-colombiana/inter-bogota-se-le-adelanta-a-millonarios-por-alen-halilovic-614868"
     },
     {
@@ -33,21 +59,60 @@
       "source_type": "prensa",
       "cred": "media",
       "date": "Hoy",
-      "time": "20:25",
+      "time": "08:53",
       "url": "https://www.elespectador.com/deportes/futbol-colombiano/millonarios/millonarios-recupera-a-juan-guillermo-cuadrado-para-el-crucial-duelo-ante-america-de-cali/"
     },
     {
-      "id": "bb5524917493c653",
-      "tag": "Plantel",
+      "id": "acfeaab4296af709",
+      "tag": "Lesiones",
       "tipo": "noticia",
-      "title": "#CharlaAlbiazul 📺 | Capítulo 38 | Sexta Temporada",
-      "source": "Dimension Azul 1946",
-      "source_handle": "@dimensionazul1946",
+      "title": "Ⓜ️ LA PREVIA EMBAJADORA 🔵⚪️Millonarios se prepara para enfrentar de visitante al América de Cali",
+      "source": "Casa Azul Radio TV",
+      "source_handle": "@CasaAzulRadioTV",
       "source_type": "partidario",
       "cred": "media",
       "date": "Hoy",
-      "time": "19:42",
-      "url": "https://www.youtube.com/watch?v=sZNhDW3gND4"
+      "time": "08:37",
+      "url": "https://www.youtube.com/shorts/lOc_EashLp4"
+    },
+    {
+      "id": "cd0f11eb1487d57a",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "América vs. Millonarios: duelo con sabor a revancha por el primer lugar del cuadrangular B de la Liga BetPlay: hora y TV",
+      "source": "El Tiempo Deportes",
+      "source_handle": "eltiempo.com",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "07:19",
+      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/america-vs-millonarios-duelo-con-sabor-a-revancha-por-el-primer-lugar-del-cuadrangular-b-de-la-liga-betplay-hora-y-tv-3605774"
+    },
+    {
+      "id": "88a0cc8cba9f48f9",
+      "tag": "Lesiones",
+      "tipo": "noticia",
+      "title": "Cinco serios problemas de González para América vs Millonarios: bajas confirmadas",
+      "source": "Futbolred",
+      "source_handle": "futbolred.com",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "06:55",
+      "url": "https://www.futbolred.com/futbol-colombiano/liga-betplay/cinco-bajas-confrimadas-de-america-de-cali-contra-millonarios-lesionados-y-suspendidos-275918"
+    },
+    {
+      "id": "b37b2d25c2a98c5a",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "Millonarios confirmó sus convocados para enfrentar a América: hay regresos y ausencias",
+      "source": "Futbolred",
+      "source_handle": "futbolred.com",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "06:55",
+      "url": "https://www.futbolred.com/futbol-colombiano/liga-betplay/millonarios-confirmo-sus-convocados-para-enfrentar-a-america-regresos-y-cuatro-ausencias-275919"
     },
     {
       "id": "c98d90397b9a546c",
@@ -59,7 +124,7 @@
       "source_type": "prensa",
       "cred": "media",
       "date": "Hoy",
-      "time": "19:09",
+      "time": "06:53",
       "url": "https://www.futbolred.com/futbol-colombiano/liga-betplay/dimayor-sanciona-expulsados-de-millonarios-vs-america-pero-omite-caso-racista-275930"
     },
     {
@@ -72,21 +137,99 @@
       "source_type": "prensa",
       "cred": "media",
       "date": "Hoy",
-      "time": "19:08",
+      "time": "06:51",
       "url": "https://www.futbolred.com/futbol-colombiano/liga-betplay/america-vs-millonarios-bajas-regresos-posibles-alineaciones-y-todo-lo-que-debe-saber-del-clasico-275929"
     },
     {
-      "id": "74328ed643330ab2",
-      "tag": "Plantel",
+      "id": "a43689301261a305",
+      "tag": "Mercado",
       "tipo": "noticia",
-      "title": "Comité Disciplinario de la Dimayor publicó las primeras sanciones por lo ocurrido en Millonarios vs. América, pero no mencionó caso de racismo",
-      "source": "El Tiempo Deportes",
-      "source_handle": "eltiempo.com",
-      "source_type": "prensa",
+      "title": "Ahora llega, de verdad, el juego clave!",
+      "source": "Pache Andrade Multimedia",
+      "source_handle": "@pacheandrademultimedia",
+      "source_type": "periodista",
       "cred": "media",
       "date": "Hoy",
-      "time": "19:02",
-      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/comite-disciplinario-de-la-dimayor-publico-las-primeras-sanciones-por-lo-ocurrido-en-millonarios-vs-america-pero-no-menciono-caso-de-racismo-3605725"
+      "time": "01:16",
+      "url": "https://www.youtube.com/watch?v=DHlIeQaHc3E"
+    },
+    {
+      "id": "1e60d792a728bc58",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "Previa América vs Millonarios - Cuadrangulares 2026-2: Ruiz y Cuadrado regresan a la convocatoria",
+      "source": "Los Millonarios .NET TV",
+      "source_handle": "@LosMillonariosNetTV",
+      "source_type": "partidario",
+      "cred": "media",
+      "date": "Ayer",
+      "time": "23:02",
+      "url": "https://www.youtube.com/watch?v=72yj9vAWFpw"
+    },
+    {
+      "id": "fc519896b8ba8f07",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "Previa América vs Millonarios - Cuadrangulares 2026-2: Ruiz y Cuadrado regresan a la convocatoria",
+      "source": "Las 5 de Millos",
+      "source_handle": "@Las5DeMillos",
+      "source_type": "partidario",
+      "cred": "media",
+      "date": "Ayer",
+      "time": "23:02",
+      "url": "https://www.youtube.com/watch?v=bTRIkR1BEBM"
+    },
+    {
+      "id": "e72d1ba9c99f82a9",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "🤔 Ⓜ️ ¿CONTRERAS RENUEVA? LA VERDAD SOBRE LLINÁS Y OTRAS NOVEDADES DE MILLONARIOS",
+      "source": "Guillo Arango",
+      "source_handle": "@GuilloArango",
+      "source_type": "periodista",
+      "cred": "media",
+      "date": "Ayer",
+      "time": "22:40",
+      "url": "https://www.youtube.com/watch?v=AFOoJiFVy4M"
+    },
+    {
+      "id": "652efa9042bf628e",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "🔵 ¡LA ESPERANZA SE ACERCA! 🦸🏻‍♂️⚽",
+      "source": "Barba Azul 1946",
+      "source_handle": "@BarbaAzul1946",
+      "source_type": "partidario",
+      "cred": "media",
+      "date": "Ayer",
+      "time": "21:49",
+      "url": "https://www.youtube.com/watch?v=rAWGsvG3KmY"
+    },
+    {
+      "id": "abc52a32098d1645",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "América de Cali vs Millonarios: Duelo crucial por el liderato del Grupo B en Liga BetPlay",
+      "source": "Futbolred",
+      "source_handle": "futbolred.com",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Ayer",
+      "time": "20:35",
+      "url": "https://www.futbolred.com/futbol-colombiano/liga-betplay/america-de-cali-vs-millonarios-duelo-crucial-por-el-liderato-del-grupo-b-en-liga-betplay-275933"
+    },
+    {
+      "id": "bb5524917493c653",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "#CharlaAlbiazul 📺 | Capítulo 38 | Sexta Temporada",
+      "source": "Dimension Azul 1946",
+      "source_handle": "@dimensionazul1946",
+      "source_type": "partidario",
+      "cred": "media",
+      "date": "Ayer",
+      "time": "19:42",
+      "url": "https://www.youtube.com/watch?v=sZNhDW3gND4"
     },
     {
       "id": "758dca7f974bb639",
@@ -97,7 +240,7 @@
       "source_handle": "colombia.as.com",
       "source_type": "prensa",
       "cred": "media",
-      "date": "Hoy",
+      "date": "Ayer",
       "time": "23:47",
       "url": "https://colombia.as.com/audio/podcast/el-pulso-del-futbol/en-que-va-la-negociacion-de-millonarios-por-el-tucu-contreras-el-pulso-del-futbol-f202611-v/"
     },
@@ -110,7 +253,7 @@
       "source_handle": "elespectador.com",
       "source_type": "prensa",
       "cred": "media",
-      "date": "Hoy",
+      "date": "Ayer",
       "time": "23:47",
       "url": "https://www.elespectador.com/deportes/futbol-colombiano/entre-el-corazon-azul-y-el-recuerdo-escarlata-america-vs-millonarios-liga-betplay/"
     },
@@ -123,7 +266,7 @@
       "source_handle": "colombia.com",
       "source_type": "prensa",
       "cred": "media",
-      "date": "Hoy",
+      "date": "Ayer",
       "time": "23:47",
       "url": "https://www.colombia.com/futbol/liga-colombiana/daniel-rivera-le-responde-a-millonarios-sigo-con-contrato-614860"
     },
@@ -136,7 +279,7 @@
       "source_handle": "elpais.com.co",
       "source_type": "prensa",
       "cred": "media",
-      "date": "Hoy",
+      "date": "Ayer",
       "time": "23:47",
       "url": "https://www.elpais.com.co/deportes/david-gonzalez-advierte-a-millonarios-de-cara-al-juego-contra-el-america-de-cali-por-la-fecha-4-de-los-cuadrangulares-de-la-liga-3050.html"
     },
@@ -149,7 +292,7 @@
       "source_handle": "colombia.as.com",
       "source_type": "prensa",
       "cred": "media",
-      "date": "Hoy",
+      "date": "Ayer",
       "time": "23:47",
       "url": "https://colombia.as.com/futbol/juan-guillermo-cuadrado-convocado-para-el-america-millonarios-en-el-pascual-f202611-n/"
     },
@@ -162,7 +305,7 @@
       "source_handle": "primertiempo.co",
       "source_type": "prensa",
       "cred": "media",
-      "date": "Hoy",
+      "date": "Ayer",
       "time": "23:47",
       "url": "https://primertiempo.co/futbol/millonarios-ejercera-la-opcion-de-compra-por-rodrigo-contreras-pagara-13-millones-de-dolares/"
     },
@@ -175,7 +318,7 @@
       "source_handle": "elpais.com.co",
       "source_type": "prensa",
       "cred": "media",
-      "date": "Hoy",
+      "date": "Ayer",
       "time": "23:47",
       "url": "https://www.elpais.com.co/deportes/millonarios-jugara-diezmado-ante-america-por-las-cuatro-bajas-que-tiene-para-los-cuadrangulares-cuales-son-las-ausencias-3041.html"
     },
@@ -188,7 +331,7 @@
       "source_handle": "elpais.com.co",
       "source_type": "prensa",
       "cred": "media",
-      "date": "Hoy",
+      "date": "Ayer",
       "time": "23:47",
       "url": "https://www.elpais.com.co/deportes/america-de-cali-tendra-cuatro-bajas-sensibles-para-enfrentar-a-millonarios-en-fecha-clave-de-los-cuadrangulares-quienes-son-3007.html"
     },
@@ -201,7 +344,7 @@
       "source_handle": "colombia.com",
       "source_type": "prensa",
       "cred": "media",
-      "date": "Hoy",
+      "date": "Ayer",
       "time": "23:47",
       "url": "https://www.colombia.com/futbol/liga-colombiana/america-vs-millonarios-las-bajas-de-ambos-para-el-martes-614798"
     },
@@ -214,7 +357,7 @@
       "source_handle": "elcolombiano.com",
       "source_type": "prensa",
       "cred": "media",
-      "date": "Hoy",
+      "date": "Ayer",
       "time": "23:47",
       "url": "https://www.elcolombiano.com/deportes/futbol/cuadrangulares-liga-betplay-fecha-4-MG44242583"
     },
@@ -227,7 +370,7 @@
       "source_handle": "colombia.as.com",
       "source_type": "prensa",
       "cred": "media",
-      "date": "Hoy",
+      "date": "Ayer",
       "time": "23:47",
       "url": "https://colombia.as.com/futbol/america-de-cali-millonarios-tv-horario-y-como-ver-online-los-cuadrangulares-de-la-liga-betplay-f202611-n/"
     },
@@ -240,7 +383,7 @@
       "source_handle": "@CasaAzulRadioTV",
       "source_type": "partidario",
       "cred": "media",
-      "date": "Hoy",
+      "date": "Ayer",
       "time": "17:59",
       "url": "https://www.youtube.com/shorts/Y1v2-2rxBGA"
     },
@@ -253,7 +396,7 @@
       "source_handle": "@NoticiasMillonariosFC",
       "source_type": "partidario",
       "cred": "media",
-      "date": "Hoy",
+      "date": "Ayer",
       "time": "17:45",
       "url": "https://www.youtube.com/watch?v=uI6t4VAz15c"
     },
@@ -266,35 +409,9 @@
       "source_handle": "@CasaAzulRadioTV",
       "source_type": "partidario",
       "cred": "media",
-      "date": "Hoy",
+      "date": "Ayer",
       "time": "17:08",
       "url": "https://www.youtube.com/shorts/21ECji7NBNg"
-    },
-    {
-      "id": "acd6ba417f9ff669",
-      "tag": "Plantel",
-      "tipo": "noticia",
-      "title": "Millonarios definió los convocados para visitar a América: Cuadrado y Ruiz, entre las novedades de Gamero",
-      "source": "El Tiempo Deportes",
-      "source_handle": "eltiempo.com",
-      "source_type": "prensa",
-      "cred": "media",
-      "date": "Hoy",
-      "time": "16:01",
-      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/millonarios-definio-los-convocados-para-visitar-a-america-cuadrado-y-ruiz-entre-las-novedades-de-gamero-3605670"
-    },
-    {
-      "id": "b37b2d25c2a98c5a",
-      "tag": "Plantel",
-      "tipo": "noticia",
-      "title": "Millonarios confirmó sus convocados para enfrentar a América: hay regresos y ausencias",
-      "source": "Futbolred",
-      "source_handle": "futbolred.com",
-      "source_type": "prensa",
-      "cred": "media",
-      "date": "Hoy",
-      "time": "15:47",
-      "url": "https://www.futbolred.com/futbol-colombiano/liga-betplay/millonarios-confirmo-sus-convocados-para-enfrentar-a-america-regresos-y-cuatro-ausencias-275919"
     },
     {
       "id": "d9841e28215a7ac7",
@@ -305,7 +422,7 @@
       "source_handle": "@CasaAzulRadioTV",
       "source_type": "partidario",
       "cred": "media",
-      "date": "Hoy",
+      "date": "Ayer",
       "time": "15:46",
       "url": "https://www.youtube.com/shorts/_-Tz5HJ3fSI"
     },
@@ -318,48 +435,9 @@
       "source_handle": "@CasaAzulRadioTV",
       "source_type": "partidario",
       "cred": "media",
-      "date": "Hoy",
+      "date": "Ayer",
       "time": "15:41",
       "url": "https://www.youtube.com/shorts/iy2218wW660"
-    },
-    {
-      "id": "fc519896b8ba8f07",
-      "tag": "Plantel",
-      "tipo": "noticia",
-      "title": "Previa América vs Millonarios - Cuadrangulares 2026-2: Ruiz y Cuadrado regresan a la convocatoria",
-      "source": "Las 5 de Millos",
-      "source_handle": "@Las5DeMillos",
-      "source_type": "partidario",
-      "cred": "media",
-      "date": "Hoy",
-      "time": "14:48",
-      "url": "https://www.youtube.com/watch?v=bTRIkR1BEBM"
-    },
-    {
-      "id": "1e60d792a728bc58",
-      "tag": "Plantel",
-      "tipo": "noticia",
-      "title": "Previa América vs Millonarios - Cuadrangulares 2026-2: Ruiz y Cuadrado regresan a la convocatoria",
-      "source": "Los Millonarios .NET TV",
-      "source_handle": "@LosMillonariosNetTV",
-      "source_type": "partidario",
-      "cred": "media",
-      "date": "Hoy",
-      "time": "14:48",
-      "url": "https://www.youtube.com/watch?v=72yj9vAWFpw"
-    },
-    {
-      "id": "88a0cc8cba9f48f9",
-      "tag": "Lesiones",
-      "tipo": "noticia",
-      "title": "Cinco serios problemas de González para América vs Millonarios: bajas confirmadas",
-      "source": "Futbolred",
-      "source_handle": "futbolred.com",
-      "source_type": "prensa",
-      "cred": "media",
-      "date": "Hoy",
-      "time": "14:29",
-      "url": "https://www.futbolred.com/futbol-colombiano/liga-betplay/cinco-bajas-confrimadas-de-america-de-cali-contra-millonarios-lesionados-y-suspendidos-275918"
     },
     {
       "id": "a76a9dcca6b3a688",
@@ -370,7 +448,7 @@
       "source_handle": "@CasaAzulRadioTV",
       "source_type": "partidario",
       "cred": "media",
-      "date": "Hoy",
+      "date": "Ayer",
       "time": "14:17",
       "url": "https://www.youtube.com/watch?v=a6TvDU43fpI"
     },
@@ -383,7 +461,7 @@
       "source_handle": "@EduardoLuisOficial",
       "source_type": "periodista",
       "cred": "media",
-      "date": "Hoy",
+      "date": "Ayer",
       "time": "13:08",
       "url": "https://www.youtube.com/watch?v=nCwgj5RRdUY"
     },
@@ -396,7 +474,7 @@
       "source_handle": "futbolred.com",
       "source_type": "prensa",
       "cred": "media",
-      "date": "Hoy",
+      "date": "Ayer",
       "time": "12:10",
       "url": "https://www.futbolred.com/futbol-colombiano/liga-betplay/revelan-que-millonarios-ya-hizo-oferta-por-rodrigo-contreras-detalles-del-contrato-275917"
     },
@@ -409,22 +487,9 @@
       "source_handle": "@NoticiasMillos",
       "source_type": "partidario",
       "cred": "media",
-      "date": "Hoy",
+      "date": "Ayer",
       "time": "12:05",
       "url": "https://www.youtube.com/shorts/4iCPbm6lUh4"
-    },
-    {
-      "id": "a43689301261a305",
-      "tag": "Mercado",
-      "tipo": "noticia",
-      "title": "Ahora llega, de verdad, el juego clave!",
-      "source": "Pache Andrade Multimedia",
-      "source_handle": "@pacheandrademultimedia",
-      "source_type": "periodista",
-      "cred": "media",
-      "date": "Hoy",
-      "time": "11:49",
-      "url": "https://www.youtube.com/watch?v=DHlIeQaHc3E"
     },
     {
       "id": "c112c7bfaf997836",
@@ -435,7 +500,7 @@
       "source_handle": "@EduardoLuisOficial",
       "source_type": "periodista",
       "cred": "media",
-      "date": "Hoy",
+      "date": "Ayer",
       "time": "11:13",
       "url": "https://www.youtube.com/watch?v=A-FdU3ZUgn8"
     },
@@ -448,48 +513,9 @@
       "source_handle": "@MillonariosFCOficial",
       "source_type": "oficial",
       "cred": "alta",
-      "date": "Hoy",
+      "date": "Ayer",
       "time": "10:24",
       "url": "https://www.youtube.com/watch?v=rkrbZd_yzAI"
-    },
-    {
-      "id": "b283b38964d9acee",
-      "tag": "Mercado",
-      "tipo": "noticia",
-      "title": "Ecos de Millonarios 0 América 0 por cuadrangulares 2026-2: el que recupere mejor tendrá ventaja",
-      "source": "Las 5 de Millos",
-      "source_handle": "@Las5DeMillos",
-      "source_type": "partidario",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "23:42",
-      "url": "https://www.youtube.com/watch?v=zmG0uFA06j0"
-    },
-    {
-      "id": "4ff5fa6125bf6456",
-      "tag": "Mercado",
-      "tipo": "noticia",
-      "title": "Ecos de Millonarios 0 América 0 por cuadrangulares 2026-2: el que recupere mejor tendrá ventaja",
-      "source": "Los Millonarios .NET TV",
-      "source_handle": "@LosMillonariosNetTV",
-      "source_type": "partidario",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "23:42",
-      "url": "https://www.youtube.com/watch?v=HQGRo-kI1GI"
-    },
-    {
-      "id": "861909511c5307cf",
-      "tag": "Plantel",
-      "tipo": "noticia",
-      "title": "🔴🔵 ¡MEDELLÍN PICA EN PUNTA! | DIM 1-0 ONCE CALDAS",
-      "source": "Guillo Arango",
-      "source_handle": "@GuilloArango",
-      "source_type": "periodista",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "21:08",
-      "url": "https://www.youtube.com/watch?v=XctFNG7x5xw"
     }
   ],
   "rumors": [
@@ -509,7 +535,7 @@
           "when": "2026-11-30T18:08:37+00:00",
           "url": "https://www.youtube.com/watch?v=nCwgj5RRdUY",
           "is_first": true,
-          "when_label": "Hoy 13:08"
+          "when_label": "Ayer 13:08"
         }
       ]
     },
@@ -529,7 +555,7 @@
           "when": "2026-11-30T23:47:00-05:00",
           "url": "https://colombia.as.com/audio/podcast/el-pulso-del-futbol/en-que-va-la-negociacion-de-millonarios-por-el-tucu-contreras-el-pulso-del-futbol-f202611-v/",
           "is_first": true,
-          "when_label": "Hoy 23:47"
+          "when_label": "Ayer 23:47"
         }
       ]
     },
