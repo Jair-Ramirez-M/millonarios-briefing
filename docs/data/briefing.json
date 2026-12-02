@@ -1,15 +1,67 @@
 {
-  "generated_at": "2026-12-02T05:23:00.252858-05:00",
-  "shift": "manana",
-  "shift_label": "Edicion Manana",
+  "generated_at": "2026-12-02T14:49:20.360661-05:00",
+  "shift": "tarde",
+  "shift_label": "Edicion Tarde",
   "team": "Millonarios FC",
   "stats": {
-    "items": 53,
-    "sources": 17,
+    "items": 57,
+    "sources": 18,
     "rumors": 5
   },
-  "summary": "Se procesaron 53 publicaciones de 16 fuentes en las ultimas horas sobre Millonarios FC. Lo mas reciente: Un mala jornada para América y Deportivo Cali: así quedó la tabla del Grupo B tras las derrotas ante Millonarios y Bucaramanga; América de Cali perdió en el Pascual ante Millonarios, que asume el liderato del Grupo B y deja malherido al rojo; Noche azul en Cali: Millonarios da el golpe en el Pascual.",
+  "summary": "Se procesaron 57 publicaciones de 17 fuentes en las ultimas horas sobre Millonarios FC. Lo mas reciente: El Pulso Del Fútbol | ¿Millonarios ya está en la final?; David González, técnico del América de Cali, lamentó la derrota ante Millonarios pero dijo que “hay que pasar la página”; Millonarios silenció el Pascual Guerrero, venció 1-0 al América y le arrebató el liderato del grupo B.",
   "items": [
+    {
+      "id": "4fd689953c208ac3",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "El Pulso Del Fútbol | ¿Millonarios ya está en la final?",
+      "source": "colombia.as.com",
+      "source_handle": "colombia.as.com",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "14:49",
+      "url": "https://colombia.as.com/videos/el-pulso-del-futbol/el-pulso-del-futbol-millonarios-ya-esta-en-la-final-f202612-v/"
+    },
+    {
+      "id": "5e2be71ce36ece6f",
+      "tag": "Partido",
+      "tipo": "noticia",
+      "title": "David González, técnico del América de Cali, lamentó la derrota ante Millonarios pero dijo que “hay que pasar la página”",
+      "source": "El Pais Cali",
+      "source_handle": "elpais.com.co",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "14:49",
+      "url": "https://www.elpais.com.co/deportes/america-de-cali/david-gonzalez-tecnico-del-america-de-cali-lamento-la-derrota-ante-millonarios-pero-dijo-que-hay-que-pasar-la-pagina-0259.html"
+    },
+    {
+      "id": "f3dd015102e6e2d2",
+      "tag": "Partido",
+      "tipo": "noticia",
+      "title": "Millonarios silenció el Pascual Guerrero, venció 1-0 al América y le arrebató el liderato del grupo B",
+      "source": "elcolombiano.com",
+      "source_handle": "elcolombiano.com",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "14:49",
+      "url": "https://www.elcolombiano.com/deportes/futbol/millonarios-triunfo-america-de-cali-chaverra-gol-gamero-IA44334914"
+    },
+    {
+      "id": "06d895657e8106d7",
+      "tag": "Partido",
+      "tipo": "noticia",
+      "title": "\"Podemos hacer historia\": Cuadrado, ilusionado tras victoria clave de Millonarios",
+      "source": "El Espectador",
+      "source_handle": "elespectador.com",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "14:49",
+      "url": "https://www.elespectador.com/deportes/futbol-colombiano/millonarios/cuadrado-hablo-de-millonarios/"
+    },
     {
       "id": "14f96bf2e0eb328e",
       "tag": "Partido",
@@ -20,7 +72,7 @@
       "source_type": "prensa",
       "cred": "media",
       "date": "Hoy",
-      "time": "05:23",
+      "time": "14:49",
       "url": "https://www.elpais.com.co/deportes/un-mala-jornada-para-america-y-deportivo-cali-asi-quedo-la-tabla-del-grupo-b-tras-las-derrotas-ante-millonarios-y-bucaramanga-0148.html"
     },
     {
@@ -33,7 +85,7 @@
       "source_type": "prensa",
       "cred": "media",
       "date": "Hoy",
-      "time": "05:23",
+      "time": "14:49",
       "url": "https://www.elpais.com.co/deportes/america-de-cali-perdio-en-el-pascual-ante-millonarios-que-asume-el-liderato-del-grupo-b-y-deja-malherido-al-rojo-0101.html"
     },
     {
@@ -46,7 +98,7 @@
       "source_type": "prensa",
       "cred": "media",
       "date": "Hoy",
-      "time": "05:23",
+      "time": "14:49",
       "url": "https://colombia.as.com/futbol/noche-azul-en-cali-millonarios-da-el-golpe-en-el-pascual-y-es-lider-del-grupo-b-f202612-n/"
     },
     {
@@ -59,7 +111,7 @@
       "source_type": "prensa",
       "cred": "media",
       "date": "Hoy",
-      "time": "05:23",
+      "time": "14:49",
       "url": "https://www.elpais.com.co/deportes/america-de-cali-vs-millonarios-en-vivo-alineaciones-confirmadas-del-partido-del-grupo-b-de-los-cuadrangulares-0147.html"
     },
     {
@@ -72,8 +124,177 @@
       "source_type": "prensa",
       "cred": "media",
       "date": "Hoy",
-      "time": "05:23",
+      "time": "14:49",
       "url": "https://www.elespectador.com/deportes/futbol-colombiano/america-de-cali/america-vs-millonarios-en-vivo-siga-el-minuto-a-minuto-del-partido-de-liga-betplay/"
+    },
+    {
+      "id": "722bffc9aa0b7a65",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "Millos asaltó el Pascual con armas bien planeadas",
+      "source": "Pache Andrade Multimedia",
+      "source_handle": "@pacheandrademultimedia",
+      "source_type": "periodista",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "13:45",
+      "url": "https://www.youtube.com/watch?v=jMy0uMaLcjc"
+    },
+    {
+      "id": "643d8d34543fe7f6",
+      "tag": "Partido",
+      "tipo": "noticia",
+      "title": "🚨MILLOS DIO UN GOLPAZO AL AMÉRICA. B/MANGA GOLEÓ A CALI ¡HAY BATALLA! NACIONAL-SANTA FE 🔥 ONCE-DIM",
+      "source": "Eduardo Luis",
+      "source_handle": "@EduardoLuisOficial",
+      "source_type": "periodista",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "13:12",
+      "url": "https://www.youtube.com/watch?v=Li3l8gnHCNo"
+    },
+    {
+      "id": "f65e866584280c71",
+      "tag": "Partido",
+      "tipo": "noticia",
+      "title": "VICTORIA AZUL: 0-1",
+      "source": "Barba Azul 1946",
+      "source_handle": "@BarbaAzul1946",
+      "source_type": "partidario",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "13:05",
+      "url": "https://www.youtube.com/watch?v=WIuPd4ZtZvE"
+    },
+    {
+      "id": "621e6cedfb0eddec",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "Barcelona vs. Atlético de Madrid por la jornada 23 de LaLiga EA Sports: hora y dónde ver el partidazo en vivo",
+      "source": "El Tiempo Deportes",
+      "source_handle": "eltiempo.com",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "13:01",
+      "url": "https://www.eltiempo.com/deportes/futbol-internacional/barcelona-vs-atletico-de-madrid-por-la-jornada-23-de-laliga-ea-sports-hora-y-donde-ver-el-partidazo-en-vivo-3606307"
+    },
+    {
+      "id": "f886ca0e4861c6d3",
+      "tag": "Partido",
+      "tipo": "noticia",
+      "title": "Post partido Millonarios vs América - Cuadrangulares fecha 4 - Análisis  en vivo Casa Azul Radio",
+      "source": "Casa Azul Radio TV",
+      "source_handle": "@CasaAzulRadioTV",
+      "source_type": "partidario",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "11:56",
+      "url": "https://www.youtube.com/watch?v=ROULCoIdjII"
+    },
+    {
+      "id": "d864dd252a9ba2ea",
+      "tag": "Partido",
+      "tipo": "noticia",
+      "title": "🔵MILLONARIOS MOSTRÓ JERARQUÍA Y VENCIÓ A AMÉRICA EN EL PASCUAL. CHAVERRA DIO ALEGRÍAS ¡PASO A PASO!",
+      "source": "Eduardo Luis",
+      "source_handle": "@EduardoLuisOficial",
+      "source_type": "periodista",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "11:11",
+      "url": "https://www.youtube.com/watch?v=iVOSGgdZuUU"
+    },
+    {
+      "id": "ea12a88ca8ec93a0",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "Juan Guillermo Cuadrado pide cautela y confianza en la pelea de Millonarios por la final",
+      "source": "Futbolred",
+      "source_handle": "futbolred.com",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "11:05",
+      "url": "https://www.futbolred.com/futbol-colombiano/liga-betplay/juan-guillermo-cuadrado-pide-cautela-y-confianza-en-la-pelea-de-millonarios-por-la-final-275991"
+    },
+    {
+      "id": "6a0d9eed135436a3",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "HIGHLIGHTS: vs América | Cuadrangulares: Grupo B - Fecha 4 | Liga 2026 - ll  Ⓜ️",
+      "source": "Millonarios FC (Canal Oficial)",
+      "source_handle": "@MillonariosFCOficial",
+      "source_type": "oficial",
+      "cred": "alta",
+      "date": "Hoy",
+      "time": "11:04",
+      "url": "https://www.youtube.com/watch?v=fVkdnZFmFBs"
+    },
+    {
+      "id": "0435a46dc8b9b676",
+      "tag": "Partido",
+      "tipo": "noticia",
+      "title": "Juan Guillermo Cuadrado alimenta la ilusión en Millonarios tras la victoria contra América: 'Si nos la creemos'",
+      "source": "El Tiempo Deportes",
+      "source_handle": "eltiempo.com",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "10:52",
+      "url": "https://www.eltiempo.com/deportes/futbol-internacional/juan-guillermo-cuadrado-alimenta-la-ilusion-en-millonarios-tras-la-victoria-contra-america-si-nos-la-creemos-3606287"
+    },
+    {
+      "id": "b574520c70a4eeb5",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "TRIUNFAZO DE MILLONARIOS EN EL PASCUAL | MUJERES AZULES",
+      "source": "Casa Azul Radio TV",
+      "source_handle": "@CasaAzulRadioTV",
+      "source_type": "partidario",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "09:18",
+      "url": "https://www.youtube.com/watch?v=yr3ZbCinTzs"
+    },
+    {
+      "id": "0da39d6fe2644b46",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "Cuadrado quiere que Millonarios crea para pelear el título de Liga",
+      "source": "Futbolred",
+      "source_handle": "futbolred.com",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "09:00",
+      "url": "https://www.futbolred.com/futbol-colombiano/liga-betplay/juan-guillermo-cuadrado-cree-que-millonarios-puede-hacer-historia-y-pelear-titulo-de-liga-275988"
+    },
+    {
+      "id": "e28b3e2150859a0c",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "Andrés Llinás no jugaría más en 2026 al ser sometido a cirugía en Millonarios",
+      "source": "Futbolred",
+      "source_handle": "futbolred.com",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "08:10",
+      "url": "https://www.futbolred.com/futbol-colombiano/liga-betplay/andres-llinas-fue-sometido-a-artroscopia-de-tobillo-y-no-jugaria-mas-en-2026-con-millonarios-275985"
+    },
+    {
+      "id": "d143888bc5e6c8ac",
+      "tag": "Partido",
+      "tipo": "noticia",
+      "title": "David González aún ve al América con opciones pese a derrota con Millonarios",
+      "source": "Futbolred",
+      "source_handle": "futbolred.com",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "06:30",
+      "url": "https://www.futbolred.com/futbol-colombiano/liga-betplay/david-gonzalez-reconocio-que-america-se-complico-en-liga-y-analizo-las-opciones-que-tienen-275983"
     },
     {
       "id": "6cba9519c847c0ce",
@@ -232,19 +453,6 @@
       "url": "https://www.youtube.com/watch?v=2pS24R--RMI"
     },
     {
-      "id": "7a396344228198cd",
-      "tag": "Plantel",
-      "tipo": "noticia",
-      "title": "Tabla de posiciones de la Liga BetPlay: Millonarios, nuevo líder del grupo B, también dio un salto gigante en la reclasificación",
-      "source": "El Tiempo Deportes",
-      "source_handle": "eltiempo.com",
-      "source_type": "prensa",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "23:33",
-      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/tabla-de-posiciones-de-la-liga-betplay-millonarios-nuevo-lider-del-grupo-b-tambien-dio-un-salto-gigante-en-la-reclasificacion-3606156"
-    },
-    {
       "id": "637784f74dc85dfc",
       "tag": "Plantel",
       "tipo": "noticia",
@@ -297,19 +505,6 @@
       "url": "https://www.youtube.com/watch?v=Gl4TMr698rc"
     },
     {
-      "id": "9a2451392d040557",
-      "tag": "Plantel",
-      "tipo": "noticia",
-      "title": "Triunfazo de Millonarios en el Pascual Guerrero: superó al América y quedó como líder del cuadrangular B en la Liga BetPlay",
-      "source": "El Tiempo Deportes",
-      "source_handle": "eltiempo.com",
-      "source_type": "prensa",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "22:50",
-      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/triunfazo-de-millonarios-en-el-pascual-guerrero-supero-al-america-y-quedo-como-lider-del-cuadrangular-b-en-la-liga-betplay-3606151"
-    },
-    {
       "id": "e8839eb38e8a7569",
       "tag": "Partido",
       "tipo": "noticia",
@@ -336,32 +531,6 @@
       "url": "https://www.futbolred.com/futbol-colombiano/liga-betplay/millonarios-vencio-a-america-y-es-nuevo-lider-del-cuadrangular-b-de-liga-betplay-goles-y-resumen-275976"
     },
     {
-      "id": "f65e866584280c71",
-      "tag": "Partido",
-      "tipo": "noticia",
-      "title": "VICTORIA AZUL: 0-1",
-      "source": "Barba Azul 1946",
-      "source_handle": "@BarbaAzul1946",
-      "source_type": "partidario",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "22:35",
-      "url": "https://www.youtube.com/watch?v=WIuPd4ZtZvE"
-    },
-    {
-      "id": "6044ed8d5ba7bc76",
-      "tag": "Partido",
-      "tipo": "noticia",
-      "title": "Así quedó la tabla de posiciones del cuadrangular B: Millonarios dio el golpe",
-      "source": "Futbolred",
-      "source_handle": "futbolred.com",
-      "source_type": "prensa",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "22:31",
-      "url": "https://www.futbolred.com/futbol-colombiano/liga-betplay/tabla-de-posiciones-de-grupo-b-resultados-fecha-4-y-clasificacion-cuadrangulares-de-liga-betplay-275955"
-    },
-    {
       "id": "a1cfe6fbf85d7da6",
       "tag": "Partido",
       "tipo": "noticia",
@@ -386,19 +555,6 @@
       "date": "Ayer",
       "time": "22:29",
       "url": "https://www.futbolred.com/futbol-colombiano/liga-betplay/vea-goles-de-america-vs-millonarios-gratis-hoy-en-partido-de-cuadrangulares-fecha-4-grupo-b-275975"
-    },
-    {
-      "id": "7402e8f6e0cd4f07",
-      "tag": "Plantel",
-      "tipo": "noticia",
-      "title": "América vs. Millonarios, minuto a minuto: en juego, el primer lugar del cuadrangular B de las semifinales de la Liga BetPlay",
-      "source": "El Tiempo Deportes",
-      "source_handle": "eltiempo.com",
-      "source_type": "prensa",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "20:29",
-      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/america-vs-millonarios-minuto-a-minuto-en-juego-el-primer-lugar-del-cuadrangular-b-de-las-semifinales-de-la-liga-betplay-3606129"
     },
     {
       "id": "5cafef8ec1107ee3",
@@ -557,32 +713,6 @@
       "url": "https://www.elespectador.com/deportes/futbol-colombiano/millonarios/millonarios-recupera-a-juan-guillermo-cuadrado-para-el-crucial-duelo-ante-america-de-cali/"
     },
     {
-      "id": "9ab3ef901e4b9e46",
-      "tag": "Plantel",
-      "tipo": "noticia",
-      "title": "Millonarios anuncia que entregó información sobre el fanático que tuvo un acto racista contra Dany Rosero, pero no lo identificó",
-      "source": "El Tiempo Deportes",
-      "source_handle": "eltiempo.com",
-      "source_type": "prensa",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "18:13",
-      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/millonarios-anuncia-que-entrego-informacion-sobre-el-fanatico-que-tuvo-un-acto-racista-contra-dany-rosero-pero-no-lo-identifico-3606031"
-    },
-    {
-      "id": "f886ca0e4861c6d3",
-      "tag": "Partido",
-      "tipo": "noticia",
-      "title": "Post partido Millonarios vs América - Cuadrangulares fecha 4 - Análisis  en vivo Casa Azul Radio",
-      "source": "Casa Azul Radio TV",
-      "source_handle": "@CasaAzulRadioTV",
-      "source_type": "partidario",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "17:04",
-      "url": "https://www.youtube.com/watch?v=ROULCoIdjII"
-    },
-    {
       "id": "1359c3fbe20ab6d6",
       "tag": "Mercado",
       "tipo": "noticia",
@@ -620,84 +750,6 @@
       "date": "Ayer",
       "time": "16:20",
       "url": "https://www.youtube.com/shorts/lbYdzNQze4o"
-    },
-    {
-      "id": "7ae4b4bcc411c8bf",
-      "tag": "Plantel",
-      "tipo": "noticia",
-      "title": "Millonarios entregó datos a Comisión Distrital por racismo contra Dany Rosero: no dio nombres",
-      "source": "Futbolred",
-      "source_handle": "futbolred.com",
-      "source_type": "prensa",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "15:41",
-      "url": "https://www.futbolred.com/futbol-colombiano/liga-betplay/millonarios-entrego-datos-a-comision-distrital-por-racismo-contra-dany-rosero-no-dio-nombres-275949"
-    },
-    {
-      "id": "652efa9042bf628e",
-      "tag": "Plantel",
-      "tipo": "noticia",
-      "title": "🔵 ¡LA ESPERANZA SE ACERCA! 🦸🏻‍♂️⚽",
-      "source": "Barba Azul 1946",
-      "source_handle": "@BarbaAzul1946",
-      "source_type": "partidario",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "13:24",
-      "url": "https://www.youtube.com/watch?v=rAWGsvG3KmY"
-    },
-    {
-      "id": "e5ea705431a16f7c",
-      "tag": "Lesiones",
-      "tipo": "noticia",
-      "title": "AMÉRICA-MILLOS ¿QUIÉN SUFRE MÁS LAS BAJAS? EL QUE GANE ES FINALISTA? ÚLTIMA VIDA PARA B/MANGA Y CALI",
-      "source": "Eduardo Luis",
-      "source_handle": "@EduardoLuisOficial",
-      "source_type": "periodista",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "13:11",
-      "url": "https://www.youtube.com/watch?v=2tFvudeo5uk"
-    },
-    {
-      "id": "532cf591fda93cc2",
-      "tag": "Mercado",
-      "tipo": "noticia",
-      "title": "🔵MILLONARIOS RECUPERA A CUADRADO Y RUIZ PARA ENFRENTAR AL AMÉRICA ¡UNA FINAL! OFERTA POR CONTRERAS?",
-      "source": "Eduardo Luis",
-      "source_handle": "@EduardoLuisOficial",
-      "source_type": "periodista",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "11:16",
-      "url": "https://www.youtube.com/watch?v=n3FkKckl7Pg"
-    },
-    {
-      "id": "bb5524917493c653",
-      "tag": "Plantel",
-      "tipo": "noticia",
-      "title": "#CharlaAlbiazul 📺 | Capítulo 38 | Sexta Temporada",
-      "source": "Dimension Azul 1946",
-      "source_handle": "@dimensionazul1946",
-      "source_type": "partidario",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "10:27",
-      "url": "https://www.youtube.com/watch?v=sZNhDW3gND4"
-    },
-    {
-      "id": "acfeaab4296af709",
-      "tag": "Lesiones",
-      "tipo": "noticia",
-      "title": "Ⓜ️ LA PREVIA EMBAJADORA 🔵⚪️Millonarios se prepara para enfrentar de visitante al América de Cali",
-      "source": "Casa Azul Radio TV",
-      "source_handle": "@CasaAzulRadioTV",
-      "source_type": "partidario",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "08:37",
-      "url": "https://www.youtube.com/shorts/lOc_EashLp4"
     }
   ],
   "rumors": [
