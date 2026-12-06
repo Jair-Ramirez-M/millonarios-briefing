@@ -1,15 +1,41 @@
 {
-  "generated_at": "2026-12-06T00:29:55.503817-05:00",
-  "shift": "manana",
-  "shift_label": "Edicion Manana",
+  "generated_at": "2026-12-06T15:01:25.856729-05:00",
+  "shift": "tarde",
+  "shift_label": "Edicion Tarde",
   "team": "Millonarios FC",
   "stats": {
-    "items": 29,
-    "sources": 14,
+    "items": 30,
+    "sources": 16,
     "rumors": 6
   },
-  "summary": "Se procesaron 29 publicaciones de 15 fuentes en las ultimas horas sobre Millonarios FC. Lo mas reciente: Bucaramanga vence a Millonarios y se ilusiona; 🔥 Ⓜ️ MILLONARIOS, 🐆 BUCARAMANGA Y 👹 AMÉRICA: ¡TRES EQUIPOS POR UN CUPO EN LA FINAL!; BUCARAMANGA SUEÑA DE LA MANO DE PONS. MILLOS SINTIÓ LAS BAJAS.",
+  "summary": "Se procesaron 30 publicaciones de 16 fuentes en las ultimas horas sobre Millonarios FC. Lo mas reciente: ¡Final de infarto en el cuadrangular B! Bucaramanga tumbó a Millonarios y América se complica en Palmaseca; ¿Deportivo Cali se dejaría ganar de Millonarios para eliminar al América de Cali? La pregunta que molestó a Rafael Dudamel; Bucaramanga vence a Millonarios y se ilusiona.",
   "items": [
+    {
+      "id": "b301a8448322fe57",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "¡Final de infarto en el cuadrangular B! Bucaramanga tumbó a Millonarios y América se complica en Palmaseca",
+      "source": "elcolombiano.com",
+      "source_handle": "elcolombiano.com",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "15:01",
+      "url": "https://www.elcolombiano.com/deportes/futbol/bucaramanga-millonarios-america-cali-grupo-b-cuadrangulares-como-quedo-AH44525243"
+    },
+    {
+      "id": "20bcefc2ae047570",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "¿Deportivo Cali se dejaría ganar de Millonarios para eliminar al América de Cali? La pregunta que molestó a Rafael Dudamel",
+      "source": "El Pais Cali",
+      "source_handle": "elpais.com.co",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "15:01",
+      "url": "https://www.elpais.com.co/deportes/deportivo-cali-se-dejaria-ganar-de-millonarios-para-eliminar-al-america-de-cali-la-pregunta-que-molesto-a-rafael-dudamel-0637.html"
+    },
     {
       "id": "1ef06c148daeac3c",
       "tag": "Plantel",
@@ -20,8 +46,99 @@
       "source_type": "prensa",
       "cred": "media",
       "date": "Hoy",
-      "time": "00:29",
+      "time": "15:01",
       "url": "https://colombia.as.com/futbol/bucaramanga-vence-a-millonarios-se-ilusiona-y-deja-vivo-el-grupo-b-f202612-n/"
+    },
+    {
+      "id": "df45bdbe7d2154ce",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "El bus de Millonarios se queda varado en Girón en su expedición por Santander",
+      "source": "Futbolred",
+      "source_handle": "futbolred.com",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "14:05",
+      "url": "https://www.futbolred.com/futbol-colombiano/liga-betplay/el-bus-de-millonarios-se-queda-varado-en-giron-en-su-expedicion-por-santander-276153"
+    },
+    {
+      "id": "1da2403bf4e16d1e",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "Video | Millonarios tuvo increíble percance: bus que transportaba al plantel quedó varado en Girón",
+      "source": "El Tiempo Deportes",
+      "source_handle": "eltiempo.com",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "13:56",
+      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/video-millonarios-tuvo-increible-percance-bus-que-transportaba-al-plantel-quedo-varado-en-giron-3607432"
+    },
+    {
+      "id": "ea87c29f17ea45c4",
+      "tag": "Mercado",
+      "tipo": "noticia",
+      "title": "Las CUENTAS DE MILLONARIOS para LLEGAR A LA FINAL | Próximo partido HORA Y FECHA | ÚLTIMAS NOTICIAS",
+      "source": "Noticias Millonarios FC",
+      "source_handle": "@NoticiasMillonariosFC",
+      "source_type": "partidario",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "11:00",
+      "url": "https://www.youtube.com/watch?v=i5uIPN5Y3A0"
+    },
+    {
+      "id": "aa46d0a399b88a69",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "Jorge Arias pide calma tras la caída de Millonarios contra Atlético Bucaramanga",
+      "source": "Futbolred",
+      "source_handle": "futbolred.com",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "10:28",
+      "url": "https://www.futbolred.com/futbol-colombiano/liga-betplay/jorge-arias-pide-calma-y-enfoque-tras-la-caida-de-millonarios-ante-atletico-bucaramanga-276149"
+    },
+    {
+      "id": "553523b1ef07cd31",
+      "tag": "Partido",
+      "tipo": "noticia",
+      "title": "Jorge Arias puso paños de agua fría en Millonarios tras la derrota contra Bucaramanga en la Liga: 'Está la mentalidad ganadora'",
+      "source": "El Tiempo Deportes",
+      "source_handle": "eltiempo.com",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "10:23",
+      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/jorge-arias-puso-panos-de-agua-fria-en-millonarios-tras-la-derrota-contra-bucaramanga-en-la-liga-esta-la-mentalidad-ganadora-3607401"
+    },
+    {
+      "id": "22991abdecea2925",
+      "tag": "Partido",
+      "tipo": "noticia",
+      "title": "Post partido Bucaramanga vs Millonarios  - Cuadrangulares fecha 5 - Análisis en vivo Casa Azul Radio",
+      "source": "Casa Azul Radio TV",
+      "source_handle": "@CasaAzulRadioTV",
+      "source_type": "partidario",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "10:02",
+      "url": "https://www.youtube.com/watch?v=7GSZLRZ_7ek"
+    },
+    {
+      "id": "c51830f9281efb75",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "Rafael Dudamel se ofendió y dejó claro que Cali no se dejará ganar de Millonarios",
+      "source": "Futbolred",
+      "source_handle": "futbolred.com",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "07:28",
+      "url": "https://www.futbolred.com/futbol-colombiano/liga-betplay/rafael-dudamel-aseguro-que-deportivo-cali-ira-a-bogota-a-ganar-y-no-favorecera-a-nadie-276145"
     },
     {
       "id": "d5332f463cf88705",
@@ -50,19 +167,6 @@
       "url": "https://www.youtube.com/shorts/r2LFGB_qQUQ"
     },
     {
-      "id": "61f35f3b24920273",
-      "tag": "Plantel",
-      "tipo": "noticia",
-      "title": "Las cuentas para clasificar en el Grupo B: Millonarios sigue teniendo la primera opción; Bucaramanga y América están vivos; tabla de posiciones",
-      "source": "El Tiempo Deportes",
-      "source_handle": "eltiempo.com",
-      "source_type": "prensa",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "23:05",
-      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/las-cuentas-para-clasificar-en-el-grupo-b-millonarios-sigue-teniendo-la-primera-opcion-bucaramanga-y-america-estan-vivos-tabla-de-posiciones-3607367"
-    },
-    {
       "id": "39b69e636b16fa6e",
       "tag": "Plantel",
       "tipo": "noticia",
@@ -74,19 +178,6 @@
       "date": "Ayer",
       "time": "22:43",
       "url": "https://www.futbolred.com/futbol-colombiano/liga-betplay/alberto-gamero-declaraciones-tras-la-derrota-de-millonarios-contra-bucaramanga-276140"
-    },
-    {
-      "id": "3420d51df5af0c96",
-      "tag": "Partido",
-      "tipo": "noticia",
-      "title": "Alberto Gamero y el fantasma de los partidos clave en Millonarios: 'Este equipo no necesita ni psicólogo ni coach ni nada extra: está optimista'",
-      "source": "El Tiempo Deportes",
-      "source_handle": "eltiempo.com",
-      "source_type": "prensa",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "22:28",
-      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/alberto-gamero-y-el-fantasma-de-los-partidos-clave-en-millonarios-este-equipo-no-necesita-ni-psicologo-ni-coach-ni-nada-extra-esta-optimista-3607360"
     },
     {
       "id": "8f03316349b8534d",
@@ -232,19 +323,6 @@
       "url": "https://www.futbolred.com/futbol-colombiano/liga-betplay/bucaramanga-se-impuso-1-0-a-millonarios-en-un-vibrante-duelo-de-la-liga-betplay-colombia-276137"
     },
     {
-      "id": "2497c1c8556109b7",
-      "tag": "Partido",
-      "tipo": "noticia",
-      "title": "Millonarios perdió en Bucaramanga y con ello, la oportunidad de clasificar anticipadamente a la final de la Liga BetPlay",
-      "source": "El Tiempo Deportes",
-      "source_handle": "eltiempo.com",
-      "source_type": "prensa",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "21:08",
-      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/millonarios-perdio-en-bucaramanga-y-con-ello-la-oportunidad-de-clasificar-anticipadamente-a-la-final-de-la-liga-betplay-3607351"
-    },
-    {
       "id": "be9bfe4c0e889651",
       "tag": "Partido",
       "tipo": "noticia",
@@ -256,19 +334,6 @@
       "date": "Ayer",
       "time": "20:59",
       "url": "https://www.futbolred.com/futbol-colombiano/liga-betplay/en-vivo-millonarios-visita-a-bucaramanga-y-busca-su-clasificacion-a-la-final-de-liga-betplay-276128"
-    },
-    {
-      "id": "22991abdecea2925",
-      "tag": "Partido",
-      "tipo": "noticia",
-      "title": "Post partido Bucaramanga vs Millonarios  - Cuadrangulares fecha 5 - Análisis en vivo Casa Azul Radio",
-      "source": "Casa Azul Radio TV",
-      "source_handle": "@CasaAzulRadioTV",
-      "source_type": "partidario",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "20:06",
-      "url": "https://www.youtube.com/watch?v=7GSZLRZ_7ek"
     },
     {
       "id": "ed23b6be809cbb51",
@@ -334,58 +399,6 @@
       "date": "Ayer",
       "time": "17:27",
       "url": "https://www.youtube.com/watch?v=6-W8I38rUk4"
-    },
-    {
-      "id": "671014f2a0af2ec6",
-      "tag": "Plantel",
-      "tipo": "noticia",
-      "title": "🪄⚽ ¡POLVITOS MÁGICOS PARA MILLONARIOS! ¿FUNCIONARÁ EL HECHIZO ANTE BUCARAMANGA?",
-      "source": "Barba Azul 1946",
-      "source_handle": "@BarbaAzul1946",
-      "source_type": "partidario",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "12:18",
-      "url": "https://www.youtube.com/watch?v=OK6mT1g4_Oc"
-    },
-    {
-      "id": "6c10be6cf598a03f",
-      "tag": "Partido",
-      "tipo": "noticia",
-      "title": "El día que Millonarios perdió una Libertadores (1989) 😱 #Shorts",
-      "source": "Noticias Millos",
-      "source_handle": "@NoticiasMillos",
-      "source_type": "partidario",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "12:00",
-      "url": "https://www.youtube.com/shorts/r2dCwK_GE_k"
-    },
-    {
-      "id": "8f0316c80b388e8d",
-      "tag": "Lesiones",
-      "tipo": "noticia",
-      "title": "LA PREVIA EMBAJADORA 🔵⚪️ Millonarios se prepara para enfrentar de visitante a Atlético Bucaramanga",
-      "source": "Casa Azul Radio TV",
-      "source_handle": "@CasaAzulRadioTV",
-      "source_type": "partidario",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "09:42",
-      "url": "https://www.youtube.com/shorts/dD7H2BwsuiE"
-    },
-    {
-      "id": "191aec74136755dc",
-      "tag": "Plantel",
-      "tipo": "noticia",
-      "title": "MILLONARIOS vs BUCARAMANGA - PREVIA, POSIBLE 11 Y ÚLTIMAS NOTICIAS | CASA AZUL RADIO TV",
-      "source": "Casa Azul Radio TV",
-      "source_handle": "@CasaAzulRadioTV",
-      "source_type": "partidario",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "02:17",
-      "url": "https://www.youtube.com/watch?v=-YzqLuSgRMs"
     }
   ],
   "rumors": [
@@ -426,26 +439,6 @@
           "url": "https://www.youtube.com/watch?v=nCwgj5RRdUY",
           "is_first": true,
           "when_label": "30 nov 13:08"
-        }
-      ]
-    },
-    {
-      "tema": "interes-tucu-contreras",
-      "titulo": "¿En qué va la negociación de Millonarios por el Tucu Contreras?",
-      "categoria": "Interes",
-      "status": "desarrollo",
-      "score": 62,
-      "first_source": "As",
-      "timeline": [
-        {
-          "source": "As",
-          "handle": "colombia.as.com",
-          "tier": 2,
-          "postura": "afirma",
-          "when": "2026-11-30T23:47:00-05:00",
-          "url": "https://colombia.as.com/audio/podcast/el-pulso-del-futbol/en-que-va-la-negociacion-de-millonarios-por-el-tucu-contreras-el-pulso-del-futbol-f202611-v/",
-          "is_first": true,
-          "when_label": "30 nov 23:47"
         }
       ]
     },
@@ -500,6 +493,26 @@
       ]
     },
     {
+      "tema": "llegada-las",
+      "titulo": "Las CUENTAS DE MILLONARIOS para LLEGAR A LA FINAL | Próximo partido HORA Y FECHA | ÚLTIMAS NOTICIAS",
+      "categoria": "Llegada",
+      "status": "desarrollo",
+      "score": 35,
+      "first_source": "Noticias Millonarios FC",
+      "timeline": [
+        {
+          "source": "Noticias Millonarios FC",
+          "handle": "@NoticiasMillonariosFC",
+          "tier": 3,
+          "postura": "afirma",
+          "when": "2026-12-06T16:00:30+00:00",
+          "url": "https://www.youtube.com/watch?v=i5uIPN5Y3A0",
+          "is_first": true,
+          "when_label": "Hoy 11:00"
+        }
+      ]
+    },
+    {
       "tema": "llegada-contreras",
       "titulo": "Contreras SANCIONADO 2 fechas | NUEVO JUGADOR Convocado | Previo Vs Bucaramanga",
       "categoria": "Llegada",
@@ -537,21 +550,6 @@
       "tier_earned": "Sin datos"
     },
     {
-      "handle": "colombia.as.com",
-      "name": "As",
-      "type": "prensa",
-      "tier": 2,
-      "n_claims": 1,
-      "hits": 0,
-      "misses": 0,
-      "scoops": 0,
-      "humo": 0,
-      "resolved": 0,
-      "accuracy": null,
-      "humo_rate": 0,
-      "tier_earned": "Sin datos"
-    },
-    {
       "handle": "@GuilloArango",
       "name": "Guillo Arango",
       "type": "periodista",
@@ -571,7 +569,7 @@
       "name": "Noticias Millonarios FC",
       "type": "partidario",
       "tier": 3,
-      "n_claims": 1,
+      "n_claims": 2,
       "hits": 0,
       "misses": 0,
       "scoops": 0,
