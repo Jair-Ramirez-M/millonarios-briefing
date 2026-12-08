@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-07T20:32:01.499206-05:00",
-  "shift": "tarde",
-  "shift_label": "Edicion Tarde",
+  "generated_at": "2026-12-08T04:33:43.685588-05:00",
+  "shift": "manana",
+  "shift_label": "Edicion Manana",
   "team": "Millonarios FC",
   "stats": {
-    "items": 38,
-    "sources": 16,
-    "rumors": 4
+    "items": 27,
+    "sources": 13,
+    "rumors": 5
   },
-  "summary": "Se procesaron 38 publicaciones de 18 fuentes en las ultimas horas sobre Millonarios FC. Lo mas reciente: Millonarios vs. Deportivo Cali: hora y dónde ver en vivo la última fecha de cuadrangular; Millonarios vs Deportivo Cali: Duelo crucial por la final de la Liga BetPlay Colombia; Millonarios tiene la final de la Liga BetPlay a 90 minutos: fecha, horario y canal de TV del decisivo partido contra el Deportivo Cali.",
+  "summary": "Se procesaron 27 publicaciones de 15 fuentes en las ultimas horas sobre Millonarios FC. Lo mas reciente: Millonarios vs. Deportivo Cali: hora y dónde ver en vivo la última fecha de cuadrangular; Millonarios no depende de sí mismo: cuentas del grupo B para llegar a la final; Millonarios busca la clasificación a la final de la Liga BetPlay: hora y cómo ver EN VIVO.",
   "items": [
     {
       "id": "3d23c0aaeb7c7c34",
@@ -20,8 +20,60 @@
       "source_type": "prensa",
       "cred": "media",
       "date": "Hoy",
-      "time": "20:32",
+      "time": "04:33",
       "url": "https://www.elespectador.com/deportes/futbol-colombiano/millonarios/millonarios-vs-cali-hora-en-vivo/"
+    },
+    {
+      "id": "7a8db3ea2816245f",
+      "tag": "Mercado",
+      "tipo": "noticia",
+      "title": "Millonarios no depende de sí mismo: cuentas del grupo B para llegar a la final",
+      "source": "Futbolred",
+      "source_handle": "futbolred.com",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Ayer",
+      "time": "23:45",
+      "url": "https://www.futbolred.com/futbol-colombiano/liga-betplay/todos-los-escenarios-y-probables-resultados-asi-se-clasifica-a-la-final-de-liga-ii-en-el-grupo-b-276218"
+    },
+    {
+      "id": "5cb760b4f41d3177",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "Millonarios busca la clasificación a la final de la Liga BetPlay: hora y cómo ver EN VIVO",
+      "source": "Futbolred",
+      "source_handle": "futbolred.com",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Ayer",
+      "time": "23:22",
+      "url": "https://www.futbolred.com/futbol-colombiano/liga-betplay/millonarios-busca-la-clasificacion-a-la-final-de-la-liga-betplay-recibe-al-cali-en-el-campin-276215"
+    },
+    {
+      "id": "bba85576a9e8d769",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "Atlético Bucaramanga se llena de ilusión; América de Cali se aferra al ‘punto invisible’ para luchar: horario y canal de TV del choque de la Liga",
+      "source": "El Tiempo Deportes",
+      "source_handle": "eltiempo.com",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Ayer",
+      "time": "21:05",
+      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/atletico-bucaramanga-se-llena-de-ilusion-america-de-cali-se-aferra-al-punto-invisible-para-luchar-horario-y-canal-de-tv-del-choque-de-la-liga-3607803"
+    },
+    {
+      "id": "ba352326a8f1119f",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "El Comité Disciplinario de la Dimayor fue implacable: anunció sanciones para jugadores de Millonarios, América, Bucaramanga y Medellín",
+      "source": "El Tiempo Deportes",
+      "source_handle": "eltiempo.com",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Ayer",
+      "time": "20:53",
+      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/el-comite-disciplinario-de-la-dimayor-fue-implacable-anuncio-sanciones-para-jugadores-de-millonarios-america-bucaramanga-y-medellin-3607823"
     },
     {
       "id": "7361f97df9636a4d",
@@ -32,7 +84,7 @@
       "source_handle": "futbolred.com",
       "source_type": "prensa",
       "cred": "media",
-      "date": "Hoy",
+      "date": "Ayer",
       "time": "20:20",
       "url": "https://www.futbolred.com/futbol-colombiano/liga-betplay/millonarios-vs-deportivo-cali-duelo-crucial-por-la-final-de-la-liga-betplay-colombia-276214"
     },
@@ -45,7 +97,7 @@
       "source_handle": "eltiempo.com",
       "source_type": "prensa",
       "cred": "media",
-      "date": "Hoy",
+      "date": "Ayer",
       "time": "19:44",
       "url": "https://www.eltiempo.com/deportes/futbol-colombiano/millonarios-tiene-la-final-de-la-liga-betplay-a-90-minutos-fecha-horario-y-canal-de-tv-del-decisivo-partido-contra-el-deportivo-cali-3607780"
     },
@@ -58,7 +110,7 @@
       "source_handle": "eltiempo.com",
       "source_type": "prensa",
       "cred": "media",
-      "date": "Hoy",
+      "date": "Ayer",
       "time": "19:39",
       "url": "https://www.eltiempo.com/deportes/futbol-colombiano/millonarios-confirmo-sus-23-convocados-para-enfrentar-al-deportivo-cali-y-buscar-la-clasificacion-a-la-final-de-la-liga-betplay-3607811"
     },
@@ -71,7 +123,7 @@
       "source_handle": "futbolred.com",
       "source_type": "prensa",
       "cred": "media",
-      "date": "Hoy",
+      "date": "Ayer",
       "time": "19:23",
       "url": "https://www.futbolred.com/futbol-colombiano/liga-betplay/millonarios-anuncio-sus-23-convocados-para-enfrentar-a-cali-en-la-ultima-fecha-de-los-cuadrangulares-276211"
     },
@@ -84,7 +136,7 @@
       "source_handle": "@LosMillonariosNetTV",
       "source_type": "partidario",
       "cred": "media",
-      "date": "Hoy",
+      "date": "Ayer",
       "time": "19:20",
       "url": "https://www.youtube.com/watch?v=xrxLL56KE3g"
     },
@@ -97,7 +149,7 @@
       "source_handle": "@Las5DeMillos",
       "source_type": "partidario",
       "cred": "media",
-      "date": "Hoy",
+      "date": "Ayer",
       "time": "19:19",
       "url": "https://www.youtube.com/watch?v=awTXfkYjXOE"
     },
@@ -110,7 +162,7 @@
       "source_handle": "@NoticiasMillonariosFC",
       "source_type": "partidario",
       "cred": "media",
-      "date": "Hoy",
+      "date": "Ayer",
       "time": "19:06",
       "url": "https://www.youtube.com/watch?v=o_ggsMzCZyU"
     },
@@ -123,7 +175,7 @@
       "source_handle": "futbolred.com",
       "source_type": "prensa",
       "cred": "media",
-      "date": "Hoy",
+      "date": "Ayer",
       "time": "17:49",
       "url": "https://www.futbolred.com/futbol-colombiano/liga-betplay/rodrigo-contreras-quedo-habilitado-para-jugar-con-millonarios-ante-cali-en-los-cuadrangulares-276206"
     },
@@ -136,7 +188,7 @@
       "source_handle": "colombia.com",
       "source_type": "prensa",
       "cred": "media",
-      "date": "Hoy",
+      "date": "Ayer",
       "time": "22:36",
       "url": "https://www.colombia.com/futbol/futbol-colombiano/millonarios-pide-que-rodrigo-contreras-pueda-jugar-ante-cali-615857"
     },
@@ -149,7 +201,7 @@
       "source_handle": "elcolombiano.com",
       "source_type": "prensa",
       "cred": "media",
-      "date": "Hoy",
+      "date": "Ayer",
       "time": "22:36",
       "url": "https://www.elcolombiano.com/deportes/futbol/cuentas-para-llegar-a-la-final-de-la-liga-betplay-AD44567601"
     },
@@ -162,22 +214,9 @@
       "source_handle": "colombia.as.com",
       "source_type": "prensa",
       "cred": "media",
-      "date": "Hoy",
+      "date": "Ayer",
       "time": "22:36",
       "url": "https://colombia.as.com/futbol/millonarios-deportivo-cali-tv-horario-y-como-ver-online-la-liga-betplay-f202612-n/"
-    },
-    {
-      "id": "5916f7cd89d8aaa1",
-      "tag": "Plantel",
-      "tipo": "noticia",
-      "title": "Millonarios sonríe: Rodrigo Contreras quedó habilitado para jugar contra Deportivo Cali tras resolución del Comité de la Dimayor",
-      "source": "El Tiempo Deportes",
-      "source_handle": "eltiempo.com",
-      "source_type": "prensa",
-      "cred": "media",
-      "date": "Hoy",
-      "time": "17:33",
-      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/millonarios-sonrie-rodrigo-contreras-quedo-habilitado-para-jugar-contra-deportivo-cali-tras-resolucion-del-comite-de-la-dimayor-3607771"
     },
     {
       "id": "98ef940a191fa629",
@@ -188,7 +227,7 @@
       "source_handle": "@CasaAzulRadioTV",
       "source_type": "partidario",
       "cred": "media",
-      "date": "Hoy",
+      "date": "Ayer",
       "time": "17:07",
       "url": "https://www.youtube.com/shorts/weCY_lKtgcc"
     },
@@ -201,7 +240,7 @@
       "source_handle": "@CasaAzulRadioTV",
       "source_type": "partidario",
       "cred": "media",
-      "date": "Hoy",
+      "date": "Ayer",
       "time": "16:11",
       "url": "https://www.youtube.com/shorts/AC9bVSYphKQ"
     },
@@ -214,7 +253,7 @@
       "source_handle": "@CasaAzulRadioTV",
       "source_type": "partidario",
       "cred": "media",
-      "date": "Hoy",
+      "date": "Ayer",
       "time": "15:25",
       "url": "https://www.youtube.com/shorts/L1VsOthZFs0"
     },
@@ -227,7 +266,7 @@
       "source_handle": "@BarbaAzul1946",
       "source_type": "partidario",
       "cred": "media",
-      "date": "Hoy",
+      "date": "Ayer",
       "time": "14:33",
       "url": "https://www.youtube.com/watch?v=tpsqX8T-ThQ"
     },
@@ -240,7 +279,7 @@
       "source_handle": "@CasaAzulRadioTV",
       "source_type": "partidario",
       "cred": "media",
-      "date": "Hoy",
+      "date": "Ayer",
       "time": "14:21",
       "url": "https://www.youtube.com/watch?v=q8hizSR6Im0"
     },
@@ -253,7 +292,7 @@
       "source_handle": "@pacheandrademultimedia",
       "source_type": "periodista",
       "cred": "media",
-      "date": "Hoy",
+      "date": "Ayer",
       "time": "13:29",
       "url": "https://www.youtube.com/watch?v=ZR6YeXo4gAA"
     },
@@ -266,7 +305,7 @@
       "source_handle": "@dimensionazul1946",
       "source_type": "partidario",
       "cred": "media",
-      "date": "Hoy",
+      "date": "Ayer",
       "time": "13:20",
       "url": "https://www.youtube.com/watch?v=FnBQtoABM_w"
     },
@@ -279,7 +318,7 @@
       "source_handle": "@EduardoLuisOficial",
       "source_type": "periodista",
       "cred": "media",
-      "date": "Hoy",
+      "date": "Ayer",
       "time": "13:15",
       "url": "https://www.youtube.com/watch?v=dMPyw1cVnLM"
     },
@@ -292,7 +331,7 @@
       "source_handle": "@EduardoLuisOficial",
       "source_type": "periodista",
       "cred": "media",
-      "date": "Hoy",
+      "date": "Ayer",
       "time": "13:15",
       "url": "https://www.youtube.com/watch?v=Zwkrn9aC_uQ"
     },
@@ -305,7 +344,7 @@
       "source_handle": "@dimensionazul1946",
       "source_type": "partidario",
       "cred": "media",
-      "date": "Hoy",
+      "date": "Ayer",
       "time": "10:17",
       "url": "https://www.youtube.com/watch?v=PLXVGX6TZY0"
     },
@@ -318,191 +357,9 @@
       "source_handle": "@CasaleSports",
       "source_type": "periodista",
       "cred": "media",
-      "date": "Hoy",
+      "date": "Ayer",
       "time": "08:00",
       "url": "https://www.youtube.com/shorts/TdidkmqCvvY"
-    },
-    {
-      "id": "c9959707f7d23d17",
-      "tag": "Mercado",
-      "tipo": "noticia",
-      "title": "SANTA FE VENCIÓ Y ELIMINÓ AL ONCE CALDAS Y PELEA LLEGAR A FINAL DE LIGA",
-      "source": "Eduardo Luis",
-      "source_handle": "@EduardoLuisOficial",
-      "source_type": "periodista",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "23:20",
-      "url": "https://www.youtube.com/watch?v=gY59vfBz-6E"
-    },
-    {
-      "id": "1692bf4d1192aede",
-      "tag": "Plantel",
-      "tipo": "noticia",
-      "title": "WILMAR ROLDÁN TERRIBLE EN EL CLÁSICO PAISA Y EL VAR LO DEJÓ MORIR",
-      "source": "Eduardo Luis",
-      "source_handle": "@EduardoLuisOficial",
-      "source_type": "periodista",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "22:48",
-      "url": "https://www.youtube.com/watch?v=AyopgcuS8dg"
-    },
-    {
-      "id": "dadf192e95091326",
-      "tag": "Plantel",
-      "tipo": "noticia",
-      "title": "ATL NACIONAL ELIMINADO DE LIGA. ESCÁNDALO Y FRACASO TOTAL. LUCAS ESTRELLÓ EL FERRARI",
-      "source": "Eduardo Luis",
-      "source_handle": "@EduardoLuisOficial",
-      "source_type": "periodista",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "22:47",
-      "url": "https://www.youtube.com/watch?v=SrUmZXCLwAI"
-    },
-    {
-      "id": "381729284fe36887",
-      "tag": "Plantel",
-      "tipo": "noticia",
-      "title": "Bucaramanga 1 Millonarios 0 - Cuadrangulares 2026-2: pese a las ausencias  no se jugó mal.",
-      "source": "Las 5 de Millos",
-      "source_handle": "@Las5DeMillos",
-      "source_type": "partidario",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "22:37",
-      "url": "https://www.youtube.com/watch?v=MMvdNpIV7Z8"
-    },
-    {
-      "id": "e1e5dd94e4aeca97",
-      "tag": "Plantel",
-      "tipo": "noticia",
-      "title": "Bucaramanga 1 Millonarios 0 - Cuadrangulares 2026-2: pese a las ausencias  no se jugó mal.",
-      "source": "Los Millonarios .NET TV",
-      "source_handle": "@LosMillonariosNetTV",
-      "source_type": "partidario",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "22:37",
-      "url": "https://www.youtube.com/watch?v=yJfQkRYS9Tg"
-    },
-    {
-      "id": "1b2c73137186603a",
-      "tag": "Plantel",
-      "tipo": "noticia",
-      "title": "EL PODEROSO DIM ELIMINÓ A NACIONAL Y HUBO ESCÁNDALO ARBITRAL EN EL CLÁSICO ANTIOQUEÑO",
-      "source": "Eduardo Luis",
-      "source_handle": "@EduardoLuisOficial",
-      "source_type": "periodista",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "22:08",
-      "url": "https://www.youtube.com/shorts/FZlyksqyudU"
-    },
-    {
-      "id": "611a328200f79a2e",
-      "tag": "Plantel",
-      "tipo": "noticia",
-      "title": "⛰️ DIM Y SANTA FE 🦁 POR UN CUPO A LA FINAL | 🟢❌ ATLÉTICO NACIONAL Y ONCE CALDAS ELIMINADOS",
-      "source": "Guillo Arango",
-      "source_handle": "@GuilloArango",
-      "source_type": "periodista",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "22:05",
-      "url": "https://www.youtube.com/watch?v=mwxZEsC1skM"
-    },
-    {
-      "id": "0955f2ea60358069",
-      "tag": "Plantel",
-      "tipo": "noticia",
-      "title": "IND MEDELLÍN ELIMINÓ A ATL NACIONAL CON HUEVOS Y HORRIBLE ARBITRAJE DE ROLDAN. STA FE O DIM",
-      "source": "Eduardo Luis",
-      "source_handle": "@EduardoLuisOficial",
-      "source_type": "periodista",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "22:04",
-      "url": "https://www.youtube.com/watch?v=84bXdC3ffzM"
-    },
-    {
-      "id": "99b98933991987fc",
-      "tag": "Partido",
-      "tipo": "noticia",
-      "title": "Millonarios perdió en Bucaramanga, pero sigue vivo: así quedó la tabla y el panorama ante el Cali",
-      "source": "Casale Sports",
-      "source_handle": "@CasaleSports",
-      "source_type": "periodista",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "21:46",
-      "url": "https://www.youtube.com/watch?v=0fFToNacDD0"
-    },
-    {
-      "id": "b8e903dfc1b1551c",
-      "tag": "Lesiones",
-      "tipo": "noticia",
-      "title": "Ⓜ️ FLASH EMBAJADOR 🔥Aquí le contamos las noticias que marcaron la semana de Millonarios.",
-      "source": "Casa Azul Radio TV",
-      "source_handle": "@CasaAzulRadioTV",
-      "source_type": "partidario",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "20:46",
-      "url": "https://www.youtube.com/shorts/z5LUZKESL6U"
-    },
-    {
-      "id": "e8893c839eeb4520",
-      "tag": "Plantel",
-      "tipo": "noticia",
-      "title": "Definición en el Grupo B: Millonarios busca la final ante Deportivo Cali",
-      "source": "Primer Tiempo",
-      "source_handle": "primertiempo.co",
-      "source_type": "prensa",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "23:22",
-      "url": "https://primertiempo.co/futbol/definicion-en-el-grupo-b-millonarios-busca-la-final-ante-deportivo-cali/"
-    },
-    {
-      "id": "b301a8448322fe57",
-      "tag": "Plantel",
-      "tipo": "noticia",
-      "title": "¡Final de infarto en el cuadrangular B! Bucaramanga tumbó a Millonarios y América se complica en Palmaseca",
-      "source": "Primer Tiempo",
-      "source_handle": "elcolombiano.com",
-      "source_type": "prensa",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "23:22",
-      "url": "https://www.elcolombiano.com/deportes/futbol/bucaramanga-millonarios-america-cali-grupo-b-cuadrangulares-como-quedo-AH44525243"
-    },
-    {
-      "id": "20bcefc2ae047570",
-      "tag": "Plantel",
-      "tipo": "noticia",
-      "title": "¿Deportivo Cali se dejaría ganar de Millonarios para eliminar al América de Cali? La pregunta que molestó a Rafael Dudamel",
-      "source": "El Pais Cali",
-      "source_handle": "elpais.com.co",
-      "source_type": "prensa",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "23:22",
-      "url": "https://www.elpais.com.co/deportes/deportivo-cali-se-dejaria-ganar-de-millonarios-para-eliminar-al-america-de-cali-la-pregunta-que-molesto-a-rafael-dudamel-0637.html"
-    },
-    {
-      "id": "1ef06c148daeac3c",
-      "tag": "Plantel",
-      "tipo": "noticia",
-      "title": "Bucaramanga vence a Millonarios y se ilusiona",
-      "source": "Primer Tiempo",
-      "source_handle": "colombia.as.com",
-      "source_type": "prensa",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "23:22",
-      "url": "https://colombia.as.com/futbol/bucaramanga-vence-a-millonarios-se-ilusiona-y-deja-vivo-el-grupo-b-f202612-n/"
     }
   ],
   "rumors": [
@@ -522,7 +379,7 @@
           "when": "2026-12-07T04:20:50+00:00",
           "url": "https://www.youtube.com/watch?v=gY59vfBz-6E",
           "is_first": true,
-          "when_label": "Ayer 23:20"
+          "when_label": "6 dic 23:20"
         }
       ]
     },
@@ -542,7 +399,7 @@
           "when": "2026-12-06T16:00:30+00:00",
           "url": "https://www.youtube.com/watch?v=i5uIPN5Y3A0",
           "is_first": true,
-          "when_label": "Ayer 11:00"
+          "when_label": "6 dic 11:00"
         },
         {
           "source": "El Espectador",
@@ -552,7 +409,27 @@
           "when": "2026-12-07T22:36:00-05:00",
           "url": "https://www.elcolombiano.com/deportes/futbol/cuentas-para-llegar-a-la-final-de-la-liga-betplay-AD44567601",
           "is_first": false,
-          "when_label": "Hoy 22:36"
+          "when_label": "Ayer 22:36"
+        }
+      ]
+    },
+    {
+      "tema": "llegada-millonarios-no-depende",
+      "titulo": "Millonarios no depende de sí mismo: cuentas del grupo B para llegar a la final",
+      "categoria": "Llegada",
+      "status": "desarrollo",
+      "score": 62,
+      "first_source": "Futbolred",
+      "timeline": [
+        {
+          "source": "Futbolred",
+          "handle": "futbolred.com",
+          "tier": 2,
+          "postura": "afirma",
+          "when": "2026-12-08T04:45:02+00:00",
+          "url": "https://www.futbolred.com/futbol-colombiano/liga-betplay/todos-los-escenarios-y-probables-resultados-asi-se-clasifica-a-la-final-de-liga-ii-en-el-grupo-b-276218",
+          "is_first": true,
+          "when_label": "Ayer 23:45"
         }
       ]
     },
@@ -613,6 +490,21 @@
       "name": "Eduardo Luis",
       "type": "periodista",
       "tier": 1,
+      "n_claims": 1,
+      "hits": 0,
+      "misses": 0,
+      "scoops": 0,
+      "humo": 0,
+      "resolved": 0,
+      "accuracy": null,
+      "humo_rate": 0,
+      "tier_earned": "Sin datos"
+    },
+    {
+      "handle": "futbolred.com",
+      "name": "Futbolred",
+      "type": "prensa",
+      "tier": 2,
       "n_claims": 1,
       "hits": 0,
       "misses": 0,
