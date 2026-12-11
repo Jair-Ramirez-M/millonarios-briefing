@@ -1,15 +1,41 @@
 {
-  "generated_at": "2026-12-11T00:30:51.150499-05:00",
+  "generated_at": "2026-12-11T08:21:15.529018-05:00",
   "shift": "manana",
   "shift_label": "Edicion Manana",
   "team": "Millonarios FC",
   "stats": {
-    "items": 23,
-    "sources": 11,
+    "items": 18,
+    "sources": 9,
     "rumors": 5
   },
-  "summary": "Se procesaron 23 publicaciones de 12 fuentes en las ultimas horas sobre Millonarios FC. Lo mas reciente: Willer Ditta, presente en final con Cruz Azul, en medio de su dolor por la muerte de su padre: club e hinchas se solidarizan con conmovedor gesto; Nacional, el fiasco; Millonarios y América, otros totazos de la temporada; ¿Por qué Millonarios irá con Bucaramanga en la final? 🐆 #Shorts.",
+  "summary": "Se procesaron 18 publicaciones de 10 fuentes en las ultimas horas sobre Millonarios FC. Lo mas reciente: Nacional, el fiasco; Millonarios y América, otros totazos de la temporada; MILLONARIOS HOY EN VIVO: EL FRACASO EN LIGA Y EL BALANCE DEL SEMESTRE Ⓜ️ | Jueves de Barras; Willer Ditta, presente en final con Cruz Azul, en medio de su dolor por la muerte de su padre: club e hinchas se solidarizan con conmovedor gesto.",
   "items": [
+    {
+      "id": "def74f3cd558a070",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "Nacional, el fiasco; Millonarios y América, otros totazos de la temporada",
+      "source": "El Tiempo Deportes",
+      "source_handle": "eltiempo.com",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "05:45",
+      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/nacional-el-fiasco-del-ano-millonarios-y-america-otros-totazos-de-la-temporada-3608524"
+    },
+    {
+      "id": "ff459affcb857258",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "MILLONARIOS HOY EN VIVO: EL FRACASO EN LIGA Y EL BALANCE DEL SEMESTRE Ⓜ️ | Jueves de Barras",
+      "source": "Casa Azul Radio TV",
+      "source_handle": "@CasaAzulRadioTV",
+      "source_type": "partidario",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "02:06",
+      "url": "https://www.youtube.com/watch?v=e0CeIckCJFU"
+    },
     {
       "id": "b671ecb87e0afd21",
       "tag": "Plantel",
@@ -22,19 +48,6 @@
       "date": "Ayer",
       "time": "21:20",
       "url": "https://www.eltiempo.com/deportes/futbol-internacional/willer-ditta-presente-en-final-con-cruz-azul-en-medio-de-su-dolor-por-la-muerte-de-su-padre-club-e-hinchas-se-solidarizan-con-conmovedor-gesto-3608536"
-    },
-    {
-      "id": "def74f3cd558a070",
-      "tag": "Plantel",
-      "tipo": "noticia",
-      "title": "Nacional, el fiasco; Millonarios y América, otros totazos de la temporada",
-      "source": "El Tiempo Deportes",
-      "source_handle": "eltiempo.com",
-      "source_type": "prensa",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "20:23",
-      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/nacional-el-fiasco-del-ano-millonarios-y-america-otros-totazos-de-la-temporada-3608524"
     },
     {
       "id": "8761fe16c1666e88",
@@ -63,19 +76,6 @@
       "url": "https://www.youtube.com/watch?v=hSvLCt0Zn24"
     },
     {
-      "id": "c778bc411b8319d7",
-      "tag": "Plantel",
-      "tipo": "noticia",
-      "title": "Padre de Willer Ditta falleció de un infarto y no alcanzó a verlo jugar final de Liga MX con Cruz Azul",
-      "source": "El Tiempo Deportes",
-      "source_handle": "eltiempo.com",
-      "source_type": "prensa",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "18:23",
-      "url": "https://www.eltiempo.com/deportes/futbol-internacional/padre-de-willer-ditta-fallecio-de-un-infarto-y-no-alcanzo-a-verlo-jugar-final-de-liga-mx-con-cruz-azul-3608506"
-    },
-    {
       "id": "3f55c9ae0524201d",
       "tag": "Plantel",
       "tipo": "noticia",
@@ -87,19 +87,6 @@
       "date": "Ayer",
       "time": "18:01",
       "url": "https://www.futbolred.com/futbol-colombiano/liga-betplay/juan-guillermo-cuadrado-confirma-que-sigue-en-millonarios-en-2027-276341"
-    },
-    {
-      "id": "31734c9199f19608",
-      "tag": "Plantel",
-      "tipo": "noticia",
-      "title": "Juan Guillermo Cuadrado reaparece tras eliminación y deja mensaje que esclarece su futuro en Millonarios",
-      "source": "El Tiempo Deportes",
-      "source_handle": "eltiempo.com",
-      "source_type": "prensa",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "17:56",
-      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/juan-guillermo-cuadrado-reaparece-tras-eliminacion-y-deja-mensaje-que-esclarece-su-futuro-en-millonarios-3608497"
     },
     {
       "id": "84f9f37751fcad5d",
@@ -232,19 +219,6 @@
       "url": "https://www.youtube.com/watch?v=U897wXMQTnY"
     },
     {
-      "id": "ff459affcb857258",
-      "tag": "Plantel",
-      "tipo": "noticia",
-      "title": "MILLONARIOS HOY EN VIVO: EL FRACASO EN LIGA Y EL BALANCE DEL SEMESTRE Ⓜ️ | Jueves de Barras",
-      "source": "Casa Azul Radio TV",
-      "source_handle": "@CasaAzulRadioTV",
-      "source_type": "partidario",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "11:58",
-      "url": "https://www.youtube.com/watch?v=e0CeIckCJFU"
-    },
-    {
       "id": "bd79875cc5a685a9",
       "tag": "Plantel",
       "tipo": "noticia",
@@ -269,45 +243,6 @@
       "date": "Ayer",
       "time": "10:07",
       "url": "https://www.youtube.com/shorts/Epq5QfVVn2Y"
-    },
-    {
-      "id": "08e60160dd9535c9",
-      "tag": "Plantel",
-      "tipo": "noticia",
-      "title": "Millonarios 2 Deportivo Cali 2 - Cuadrangualres 2026-2: El gen perdedor de Serpa y Gamero cobra",
-      "source": "Las 5 de Millos",
-      "source_handle": "@Las5DeMillos",
-      "source_type": "partidario",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "03:18",
-      "url": "https://www.youtube.com/watch?v=tloVSkSGybA"
-    },
-    {
-      "id": "983fd761f26c04c6",
-      "tag": "Plantel",
-      "tipo": "noticia",
-      "title": "Millonarios 2 Deportivo Cali 2 - Cuadrangualres 2026-2: El gen perdedor de Serpa y Gamero cobra",
-      "source": "Los Millonarios .NET TV",
-      "source_handle": "@LosMillonariosNetTV",
-      "source_type": "partidario",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "03:18",
-      "url": "https://www.youtube.com/watch?v=tAeDH6V61sk"
-    },
-    {
-      "id": "7c99c63704d9ca37",
-      "tag": "Partido",
-      "tipo": "noticia",
-      "title": "MILLONARIOS VS CALI EN VIVO: Análisis del empate y eliminación de liga | Mujeres Azules",
-      "source": "Casa Azul Radio TV",
-      "source_handle": "@CasaAzulRadioTV",
-      "source_type": "partidario",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "02:02",
-      "url": "https://www.youtube.com/watch?v=HihxSdTI2Yc"
     }
   ],
   "rumors": [
