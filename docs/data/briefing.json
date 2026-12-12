@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-12T00:25:25.377124-05:00",
+  "generated_at": "2026-12-12T08:26:09.211501-05:00",
   "shift": "manana",
   "shift_label": "Edicion Manana",
   "team": "Millonarios FC",
   "stats": {
-    "items": 17,
-    "sources": 9,
+    "items": 22,
+    "sources": 13,
     "rumors": 6
   },
-  "summary": "Se procesaron 17 publicaciones de 10 fuentes en las ultimas horas sobre Millonarios FC. Lo mas reciente: Carlos Darwin Quintero deja Millonarios: su futuro apunta al Pereira; Juan Guillermo Cuadrado seguirá en Millonarios en 2027; Millonarios anunció salidas: Santiago Giordana, Carlos D Quintero, Leonai Souza y Stiven Vega.",
+  "summary": "Se procesaron 22 publicaciones de 14 fuentes en las ultimas horas sobre Millonarios FC. Lo mas reciente: Carlos Darwin Quintero deja Millonarios: su futuro apunta al Pereira; Juan Guillermo Cuadrado seguirá en Millonarios en 2027; Millonarios anunció salidas: Santiago Giordana, Carlos D Quintero, Leonai Souza y Stiven Vega.",
   "items": [
     {
       "id": "308d3f84eee28e98",
@@ -20,7 +20,7 @@
       "source_type": "prensa",
       "cred": "media",
       "date": "Hoy",
-      "time": "00:25",
+      "time": "08:26",
       "url": "https://primertiempo.co/futbol/carlos-darwin-quintero-deja-millonarios-su-futuro-apunta-al-pereira/"
     },
     {
@@ -33,7 +33,7 @@
       "source_type": "prensa",
       "cred": "media",
       "date": "Hoy",
-      "time": "00:25",
+      "time": "08:26",
       "url": "https://primertiempo.co/futbol/juan-guillermo-cuadrado-seguira-en-millonarios-en-2027/"
     },
     {
@@ -48,6 +48,19 @@
       "date": "Ayer",
       "time": "23:34",
       "url": "https://www.youtube.com/watch?v=5eWx8Z9hSC4"
+    },
+    {
+      "id": "74b0bd53c5d08916",
+      "tag": "Mercado",
+      "tipo": "noticia",
+      "title": "Millonarios anunció salidas: Santiago Giordana, Carlos D Quintero, Leonai Souza y Stiven Vega",
+      "source": "Los Millonarios .NET TV",
+      "source_handle": "@LosMillonariosNetTV",
+      "source_type": "partidario",
+      "cred": "media",
+      "date": "Ayer",
+      "time": "23:32",
+      "url": "https://www.youtube.com/watch?v=5lWJ2Jo6nX8"
     },
     {
       "id": "ccaeabb4404e56e0",
@@ -206,6 +219,32 @@
       "url": "https://www.youtube.com/shorts/NR9y6GTCAn4"
     },
     {
+      "id": "8ef174736714f67f",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "EN VIVO: HINCHADA AZUL SIN FILTRO - MICRÓFONOS ABIERTOS | El fracaso de Millonarios en 2026",
+      "source": "Casa Azul Radio TV",
+      "source_handle": "@CasaAzulRadioTV",
+      "source_type": "partidario",
+      "cred": "media",
+      "date": "Ayer",
+      "time": "14:10",
+      "url": "https://www.youtube.com/watch?v=svKtTSHTV3o"
+    },
+    {
+      "id": "f81a702d9ad0c703",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "🔴 LUCAS DEBE SEGUIR EN NACIONAL? SANTA FE-B/MANGA ¿CUÁL ES EL FAVORITO? MILLOS DEJA IR A UN ÍDOLO?",
+      "source": "Eduardo Luis",
+      "source_handle": "@EduardoLuisOficial",
+      "source_type": "periodista",
+      "cred": "media",
+      "date": "Ayer",
+      "time": "13:15",
+      "url": "https://www.youtube.com/watch?v=mUIXIdQjgQs"
+    },
+    {
       "id": "6e98d4da6c56e655",
       "tag": "Mercado",
       "tipo": "noticia",
@@ -230,6 +269,32 @@
       "date": "Ayer",
       "time": "12:14",
       "url": "https://www.futbolred.com/futbol-colombiano/liga-betplay/millonarios-fc-prepara-barrida-ocho-jugadores-salen-para-2027-decisiones-de-alberto-gamero-276359"
+    },
+    {
+      "id": "fce7173bfc330df4",
+      "tag": "Mercado",
+      "tipo": "noticia",
+      "title": "🔵 CONFIRMADO: LOS PRIMEROS 4 JUGADORES QUE SALEN DE MILLOS ¿SERÁ EL FIN A LA ERA MACALISTER?",
+      "source": "Eduardo Luis",
+      "source_handle": "@EduardoLuisOficial",
+      "source_type": "periodista",
+      "cred": "media",
+      "date": "Ayer",
+      "time": "11:14",
+      "url": "https://www.youtube.com/watch?v=3QebBbhQp0s"
+    },
+    {
+      "id": "8011d089f9f9adbe",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "Henry Rojas Day: la final que Millos le ganó a Santa Fe 🏆 #Shorts",
+      "source": "Noticias Millos",
+      "source_handle": "@NoticiasMillos",
+      "source_type": "partidario",
+      "cred": "media",
+      "date": "Ayer",
+      "time": "11:14",
+      "url": "https://www.youtube.com/shorts/HtanLgCVOeo"
     }
   ],
   "rumors": [
@@ -276,10 +341,10 @@
           "handle": "primertiempo.co",
           "tier": 2,
           "postura": "afirma",
-          "when": "2026-12-12T05:25:25.224568+00:00",
+          "when": "2026-12-12T13:26:09.080458+00:00",
           "url": "https://primertiempo.co/futbol/carlos-darwin-quintero-deja-millonarios-su-futuro-apunta-al-pereira/",
           "is_first": true,
-          "when_label": "Hoy 00:25"
+          "when_label": "Hoy 08:26"
         }
       ]
     },
