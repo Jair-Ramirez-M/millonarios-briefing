@@ -1,0 +1,260 @@
+{
+  "generated_at": "2026-12-14T07:05:47.192047-05:00",
+  "shift": "manana",
+  "shift_label": "Edicion Manana",
+  "team": "Millonarios FC",
+  "stats": {
+    "items": 4,
+    "sources": 2,
+    "rumors": 6
+  },
+  "summary": "Se procesaron 4 publicaciones de 2 fuentes en las ultimas horas sobre Millonarios FC. Lo mas reciente: 🐆 ZARPAZO BÚCARO EN EL CAMPÍN | 🦁 SANTA FE 0-2 BUCARAMANGA 🟡; 🐆 ¡ZARPAZO BÚCARO EN BOGOTÁ! | 🦁 Santa Fe 0-2 Bucaramanga 🟡; SANTA FE 0 BUCARAMANGA 2 EL LEOPARDO ACARICIA SU SEGUNDA ESTRELLA. ESTÁ LIQUIDADA LA FINAL? NO.",
+  "items": [
+    {
+      "id": "2392174323b4804a",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "🐆 ZARPAZO BÚCARO EN EL CAMPÍN | 🦁 SANTA FE 0-2 BUCARAMANGA 🟡",
+      "source": "Guillo Arango",
+      "source_handle": "@GuilloArango",
+      "source_type": "periodista",
+      "cred": "media",
+      "date": "Ayer",
+      "time": "22:37",
+      "url": "https://www.youtube.com/shorts/3-qwJoLf7LM"
+    },
+    {
+      "id": "c58ffb45bce45f9b",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "🐆 ¡ZARPAZO BÚCARO EN BOGOTÁ! | 🦁 Santa Fe 0-2 Bucaramanga 🟡",
+      "source": "Guillo Arango",
+      "source_handle": "@GuilloArango",
+      "source_type": "periodista",
+      "cred": "media",
+      "date": "Ayer",
+      "time": "21:33",
+      "url": "https://www.youtube.com/watch?v=5x-Bw1yA42I"
+    },
+    {
+      "id": "6bd6186bcb090fbd",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "SANTA FE 0 BUCARAMANGA 2 EL LEOPARDO ACARICIA SU SEGUNDA ESTRELLA. ESTÁ LIQUIDADA LA FINAL? NO",
+      "source": "Eduardo Luis",
+      "source_handle": "@EduardoLuisOficial",
+      "source_type": "periodista",
+      "cred": "media",
+      "date": "Ayer",
+      "time": "21:29",
+      "url": "https://www.youtube.com/watch?v=nObGxQyFNXE"
+    },
+    {
+      "id": "a2f76ba815d676f7",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "SANTA FE 0 BUCARAMANGA 2 EL LEOPARDO ACARICIA SU SEGUNDA ESTRELLA. ESTÁ LIQUIDADA LA FINAL? NO",
+      "source": "Eduardo Luis",
+      "source_handle": "@EduardoLuisOficial",
+      "source_type": "periodista",
+      "cred": "media",
+      "date": "Ayer",
+      "time": "21:24",
+      "url": "https://www.youtube.com/watch?v=TAWm8hMmmGI"
+    }
+  ],
+  "rumors": [
+    {
+      "tema": "llegada-las",
+      "titulo": "Las cuentas de Medellín, Santa Fe, Millonarios, Bucaramanga y América para llegar a la final",
+      "categoria": "Llegada",
+      "status": "desarrollo",
+      "score": 67,
+      "first_source": "Noticias Millonarios FC",
+      "timeline": [
+        {
+          "source": "Noticias Millonarios FC",
+          "handle": "@NoticiasMillonariosFC",
+          "tier": 3,
+          "postura": "afirma",
+          "when": "2026-12-06T16:00:30+00:00",
+          "url": "https://www.youtube.com/watch?v=i5uIPN5Y3A0",
+          "is_first": true,
+          "when_label": "6 dic 11:00"
+        },
+        {
+          "source": "El Espectador",
+          "handle": "elcolombiano.com",
+          "tier": 2,
+          "postura": "afirma",
+          "when": "2026-12-07T22:36:00-05:00",
+          "url": "https://www.elcolombiano.com/deportes/futbol/cuentas-para-llegar-a-la-final-de-la-liga-betplay-AD44567601",
+          "is_first": false,
+          "when_label": "7 dic 22:36"
+        }
+      ]
+    },
+    {
+      "tema": "interes-carlos-darwin-quintero",
+      "titulo": "Carlos Darwin Quintero deja Millonarios: su futuro apunta al Pereira",
+      "categoria": "Interes",
+      "status": "desarrollo",
+      "score": 62,
+      "first_source": "Primer Tiempo",
+      "timeline": [
+        {
+          "source": "Primer Tiempo",
+          "handle": "primertiempo.co",
+          "tier": 2,
+          "postura": "afirma",
+          "when": "2026-12-12T20:27:00-05:00",
+          "url": "https://primertiempo.co/futbol/carlos-darwin-quintero-deja-millonarios-su-futuro-apunta-al-pereira/",
+          "is_first": true,
+          "when_label": "12 dic 20:27"
+        }
+      ]
+    },
+    {
+      "tema": "renovacion-millonarios-prepara-renovacin",
+      "titulo": "Millonarios prepara renovación de su plantilla: estos son los jugadores que salen para 2027",
+      "categoria": "Renovacion",
+      "status": "desarrollo",
+      "score": 62,
+      "first_source": "El Espectador",
+      "timeline": [
+        {
+          "source": "El Espectador",
+          "handle": "elespectador.com",
+          "tier": 2,
+          "postura": "afirma",
+          "when": "2026-12-11T23:47:00-05:00",
+          "url": "https://www.elespectador.com/deportes/futbol-colombiano/millonarios/millonarios-prepara-renovacion-de-su-plantilla-estos-son-los-jugadores-que-salen-para-2027/",
+          "is_first": true,
+          "when_label": "11 dic 23:47"
+        }
+      ]
+    },
+    {
+      "tema": "salida-dudamel",
+      "titulo": "Dudamel anunció su salida del Deportivo Cali tras el empate con Millonarios",
+      "categoria": "Salida",
+      "status": "desarrollo",
+      "score": 62,
+      "first_source": "As",
+      "timeline": [
+        {
+          "source": "As",
+          "handle": "elcolombiano.com",
+          "tier": 2,
+          "postura": "afirma",
+          "when": "2026-12-09T19:36:00-05:00",
+          "url": "https://www.elcolombiano.com/deportes/futbol/rafael-dudamel-se-despide-tecnico-deportivo-cali-2027-empate-millonarios-MG44609104",
+          "is_first": true,
+          "when_label": "9 dic 19:36"
+        }
+      ]
+    },
+    {
+      "tema": "salida-sergio-mosquera",
+      "titulo": "Sergio Mosquera SE VA DE MILLONARIOS | Jesús Rivas EN LA MIRA | SORTEO CAMISETA DE CUADRADO",
+      "categoria": "Salida",
+      "status": "desarrollo",
+      "score": 35,
+      "first_source": "Noticias Millonarios FC",
+      "timeline": [
+        {
+          "source": "Noticias Millonarios FC",
+          "handle": "@NoticiasMillonariosFC",
+          "tier": 3,
+          "postura": "afirma",
+          "when": "2026-12-11T00:20:59+00:00",
+          "url": "https://www.youtube.com/watch?v=hSvLCt0Zn24",
+          "is_first": true,
+          "when_label": "10 dic 19:20"
+        }
+      ]
+    },
+    {
+      "tema": "llegada-contreras",
+      "titulo": "Contreras SANCIONADO 2 fechas | NUEVO JUGADOR Convocado | Previo Vs Bucaramanga",
+      "categoria": "Llegada",
+      "status": "desarrollo",
+      "score": 35,
+      "first_source": "Noticias Millonarios FC",
+      "timeline": [
+        {
+          "source": "Noticias Millonarios FC",
+          "handle": "@NoticiasMillonariosFC",
+          "tier": 3,
+          "postura": "afirma",
+          "when": "2026-12-04T23:33:44+00:00",
+          "url": "https://www.youtube.com/watch?v=lDL6qzlhaFY",
+          "is_first": true,
+          "when_label": "4 dic 18:33"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "handle": "primertiempo.co",
+      "name": "Primer Tiempo",
+      "type": "prensa",
+      "tier": 2,
+      "n_claims": 1,
+      "hits": 0,
+      "misses": 0,
+      "scoops": 0,
+      "humo": 0,
+      "resolved": 0,
+      "accuracy": null,
+      "humo_rate": 0,
+      "tier_earned": "Sin datos"
+    },
+    {
+      "handle": "elespectador.com",
+      "name": "El Espectador",
+      "type": "prensa",
+      "tier": 2,
+      "n_claims": 1,
+      "hits": 0,
+      "misses": 0,
+      "scoops": 0,
+      "humo": 0,
+      "resolved": 0,
+      "accuracy": null,
+      "humo_rate": 0,
+      "tier_earned": "Sin datos"
+    },
+    {
+      "handle": "elcolombiano.com",
+      "name": "As",
+      "type": "prensa",
+      "tier": 2,
+      "n_claims": 2,
+      "hits": 0,
+      "misses": 0,
+      "scoops": 0,
+      "humo": 0,
+      "resolved": 0,
+      "accuracy": null,
+      "humo_rate": 0,
+      "tier_earned": "Sin datos"
+    },
+    {
+      "handle": "@NoticiasMillonariosFC",
+      "name": "Noticias Millonarios FC",
+      "type": "partidario",
+      "tier": 3,
+      "n_claims": 3,
+      "hits": 0,
+      "misses": 0,
+      "scoops": 0,
+      "humo": 0,
+      "resolved": 0,
+      "accuracy": null,
+      "humo_rate": 0,
+      "tier_earned": "Sin datos"
+    }
+  ]
+}

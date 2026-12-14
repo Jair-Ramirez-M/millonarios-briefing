@@ -1,15 +1,28 @@
 {
-  "generated_at": "2026-12-13T22:28:35.225892-05:00",
-  "shift": "tarde",
-  "shift_label": "Edicion Tarde",
+  "generated_at": "2026-12-14T07:05:47.192047-05:00",
+  "shift": "manana",
+  "shift_label": "Edicion Manana",
   "team": "Millonarios FC",
   "stats": {
-    "items": 3,
+    "items": 4,
     "sources": 2,
     "rumors": 6
   },
-  "summary": "Se procesaron 3 publicaciones de 2 fuentes en las ultimas horas sobre Millonarios FC. Lo mas reciente: 🐆 ¡ZARPAZO BÚCARO EN BOGOTÁ! | 🦁 Santa Fe 0-2 Bucaramanga 🟡; SANTA FE 0 BUCARAMANGA 2 EL LEOPARDO ACARICIA SU SEGUNDA ESTRELLA. ESTÁ LIQUIDADA LA FINAL? NO; SANTA FE 0 BUCARAMANGA 2 EL LEOPARDO ACARICIA SU SEGUNDA ESTRELLA. ESTÁ LIQUIDADA LA FINAL? NO.",
+  "summary": "Se procesaron 4 publicaciones de 2 fuentes en las ultimas horas sobre Millonarios FC. Lo mas reciente: 🐆 ZARPAZO BÚCARO EN EL CAMPÍN | 🦁 SANTA FE 0-2 BUCARAMANGA 🟡; 🐆 ¡ZARPAZO BÚCARO EN BOGOTÁ! | 🦁 Santa Fe 0-2 Bucaramanga 🟡; SANTA FE 0 BUCARAMANGA 2 EL LEOPARDO ACARICIA SU SEGUNDA ESTRELLA. ESTÁ LIQUIDADA LA FINAL? NO.",
   "items": [
+    {
+      "id": "2392174323b4804a",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "🐆 ZARPAZO BÚCARO EN EL CAMPÍN | 🦁 SANTA FE 0-2 BUCARAMANGA 🟡",
+      "source": "Guillo Arango",
+      "source_handle": "@GuilloArango",
+      "source_type": "periodista",
+      "cred": "media",
+      "date": "Ayer",
+      "time": "22:37",
+      "url": "https://www.youtube.com/shorts/3-qwJoLf7LM"
+    },
     {
       "id": "c58ffb45bce45f9b",
       "tag": "Plantel",
@@ -19,7 +32,7 @@
       "source_handle": "@GuilloArango",
       "source_type": "periodista",
       "cred": "media",
-      "date": "Hoy",
+      "date": "Ayer",
       "time": "21:33",
       "url": "https://www.youtube.com/watch?v=5x-Bw1yA42I"
     },
@@ -32,7 +45,7 @@
       "source_handle": "@EduardoLuisOficial",
       "source_type": "periodista",
       "cred": "media",
-      "date": "Hoy",
+      "date": "Ayer",
       "time": "21:29",
       "url": "https://www.youtube.com/watch?v=nObGxQyFNXE"
     },
@@ -45,7 +58,7 @@
       "source_handle": "@EduardoLuisOficial",
       "source_type": "periodista",
       "cred": "media",
-      "date": "Hoy",
+      "date": "Ayer",
       "time": "21:24",
       "url": "https://www.youtube.com/watch?v=TAWm8hMmmGI"
     }
@@ -97,7 +110,7 @@
           "when": "2026-12-12T20:27:00-05:00",
           "url": "https://primertiempo.co/futbol/carlos-darwin-quintero-deja-millonarios-su-futuro-apunta-al-pereira/",
           "is_first": true,
-          "when_label": "Ayer 20:27"
+          "when_label": "12 dic 20:27"
         }
       ]
     },
