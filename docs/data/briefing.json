@@ -1,15 +1,28 @@
 {
-  "generated_at": "2026-12-15T04:43:26.785271-05:00",
-  "shift": "manana",
-  "shift_label": "Edicion Manana",
+  "generated_at": "2026-12-15T13:00:20.981021-05:00",
+  "shift": "tarde",
+  "shift_label": "Edicion Tarde",
   "team": "Millonarios FC",
   "stats": {
-    "items": 20,
-    "sources": 8,
-    "rumors": 10
+    "items": 23,
+    "sources": 9,
+    "rumors": 11
   },
-  "summary": "Se procesaron 20 publicaciones de 8 fuentes en las ultimas horas sobre Millonarios FC. Lo mas reciente: Deportes Tolima se mete en la pelea con Millonarios, Santa Fe y Nacional por Harold Santiago Mosquera; Jhoan Hernández regresará a Millonarios tras finalizar su préstamo con Botafogo; Millonarios busca fichar a Franco Cristaldo, mediocampista que jugó en Boca Juniors y Gremio.",
+  "summary": "Se procesaron 23 publicaciones de 9 fuentes en las ultimas horas sobre Millonarios FC. Lo mas reciente: Millonarios busca a jugador de selección Venezuela para 2027; Deportes Tolima se mete en la pelea con Millonarios, Santa Fe y Nacional por Harold Santiago Mosquera; Jhoan Hernández regresará a Millonarios tras finalizar su préstamo con Botafogo.",
   "items": [
+    {
+      "id": "5eb508143d6a84e1",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "Millonarios busca a jugador de selección Venezuela para 2027",
+      "source": "Colombia.com",
+      "source_handle": "colombia.com",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "13:00",
+      "url": "https://www.colombia.com/futbol/liga-colombiana/juan-david-sanchez-a-millonarios-en-2027-lo-que-se-sabe-hoy-616782"
+    },
     {
       "id": "76c571bdf3e4281a",
       "tag": "Plantel",
@@ -20,7 +33,7 @@
       "source_type": "prensa",
       "cred": "media",
       "date": "Hoy",
-      "time": "04:43",
+      "time": "13:00",
       "url": "https://primertiempo.co/futbol/deportes-tolima-se-mete-en-la-pelea-con-millonarios-santa-fe-y-nacional-por-harold-santiago-mosquera/"
     },
     {
@@ -33,7 +46,7 @@
       "source_type": "prensa",
       "cred": "media",
       "date": "Hoy",
-      "time": "04:43",
+      "time": "13:00",
       "url": "https://primertiempo.co/futbol/jhoan-hernandez-regresara-a-millonarios-tras-finalizar-su-prestamo-con-botafogo/"
     },
     {
@@ -46,8 +59,73 @@
       "source_type": "prensa",
       "cred": "media",
       "date": "Hoy",
-      "time": "04:43",
+      "time": "13:00",
       "url": "https://primertiempo.co/futbol/millonarios-busca-fichar-a-franco-cristaldo-mediocampista-que-jugo-en-boca-juniors-y-gremio/"
+    },
+    {
+      "id": "36f3d00d29006c49",
+      "tag": "Mercado",
+      "tipo": "noticia",
+      "title": "Santiago Giordana interesaría a Deportes Tolima tras su salida de Millonarios",
+      "source": "Futbolred",
+      "source_handle": "futbolred.com",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "12:44",
+      "url": "https://www.futbolred.com/futbol-colombiano/liga-betplay/santiago-giordana-interesaria-a-deportes-tolima-tras-su-salida-de-millonarios-276480"
+    },
+    {
+      "id": "031ba70decc75fff",
+      "tag": "Mercado",
+      "tipo": "noticia",
+      "title": "EN VIVO: RUMORES DE FICHAJES EN MILLONARIOS | ÚLTIMA SEMANA DE ENTRENAMIENTOS",
+      "source": "Casa Azul Radio TV",
+      "source_handle": "@CasaAzulRadioTV",
+      "source_type": "partidario",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "12:43",
+      "url": "https://www.youtube.com/watch?v=msxXKb5xX8I"
+    },
+    {
+      "id": "f0e9511ffc94789c",
+      "tag": "Mercado",
+      "tipo": "noticia",
+      "title": "Santiago Giordana tiene opciones de seguir en el fútbol colombiano: este equipo que buscaría ficharlo a tras su salida de Millonarios",
+      "source": "El Tiempo Deportes",
+      "source_handle": "eltiempo.com",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "12:41",
+      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/santiago-giordana-tiene-opciones-de-seguir-en-el-futbol-colombiano-este-equipo-que-buscaria-ficharlo-a-tras-su-salida-de-millonarios-3609532"
+    },
+    {
+      "id": "ed489be414b7a003",
+      "tag": "Mercado",
+      "tipo": "noticia",
+      "title": "🚨 SI AMÉRICA NO GANA LA COPA, ES FRACASO? ONCE CALDAS LLEGA MEJOR? | SANTA FE ALISTA PLAN REMONTADA",
+      "source": "Eduardo Luis",
+      "source_handle": "@EduardoLuisOficial",
+      "source_type": "periodista",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "11:14",
+      "url": "https://www.youtube.com/watch?v=UxfDaTLSleU"
+    },
+    {
+      "id": "5ebb6635e54fc582",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "Los diciembres azules: Las estrellas de Millonarios 🔵 #Shorts",
+      "source": "Noticias Millos",
+      "source_handle": "@NoticiasMillos",
+      "source_type": "partidario",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "11:06",
+      "url": "https://www.youtube.com/shorts/M5yvgddluiA"
     },
     {
       "id": "13390d753cb30b0f",
@@ -61,19 +139,6 @@
       "date": "Ayer",
       "time": "22:19",
       "url": "https://www.youtube.com/watch?v=lB0IbkD1wNg"
-    },
-    {
-      "id": "cc8980c27a679fd1",
-      "tag": "Plantel",
-      "tipo": "noticia",
-      "title": "Kevin Mier tendría nuevo destino: LAFC lo buscaría para suplir a Hugo Lloris",
-      "source": "El Tiempo Deportes",
-      "source_handle": "eltiempo.com",
-      "source_type": "prensa",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "18:16",
-      "url": "https://www.eltiempo.com/deportes/futbol-internacional/kevin-mier-tendria-nuevo-destino-lafc-lo-buscaria-para-suplir-a-hugo-lloris-3609340"
     },
     {
       "id": "d5b6d2e93647a883",
@@ -193,19 +258,6 @@
       "url": "https://www.futbolred.com/futbol-colombiano/liga-betplay/millonarios-presentaria-oferta-por-franco-cristaldo-como-primer-fichaje-para-2027-urgen-refuerzos-276456"
     },
     {
-      "id": "0243a0de3b905b16",
-      "tag": "Mercado",
-      "tipo": "noticia",
-      "title": "Millonarios estudiaría presentar oferta por Franco Cristaldo como fichaje para 2027: esto se sabe",
-      "source": "El Tiempo Deportes",
-      "source_handle": "eltiempo.com",
-      "source_type": "prensa",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "16:19",
-      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/millonarios-estudiaria-presentar-oferta-por-franco-cristaldo-como-fichaje-para-2027-esto-se-sabe-3609317"
-    },
-    {
       "id": "4deaf9eebc7ca5c2",
       "tag": "Renovacion",
       "tipo": "noticia",
@@ -256,26 +308,13 @@
       "date": "Ayer",
       "time": "13:07",
       "url": "https://www.youtube.com/watch?v=xx2_H6jtUqY"
-    },
-    {
-      "id": "16f0710235bb4ff2",
-      "tag": "Plantel",
-      "tipo": "noticia",
-      "title": "🔵 DON BARREDORA: ASÍ VA LA PODA EN MILLONARIOS ¿QUIÉNES SIGUEN? CABRAL Y ZAPIOLA, EN EL RADAR?",
-      "source": "Eduardo Luis",
-      "source_handle": "@EduardoLuisOficial",
-      "source_type": "periodista",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "11:17",
-      "url": "https://www.youtube.com/watch?v=oKgVTZCGyIw"
     }
   ],
   "rumors": [
     {
-      "tema": "interes-franco-cristaldo",
-      "titulo": "Millonarios estudia una oferta por Franco Cristaldo",
-      "categoria": "Interes",
+      "tema": "salida-santiago-giordana",
+      "titulo": "Santiago Giordana interesaría a Deportes Tolima tras su salida de Millonarios",
+      "categoria": "Salida",
       "status": "desarrollo",
       "score": 77,
       "first_source": "El Tiempo Deportes",
@@ -285,20 +324,20 @@
           "handle": "eltiempo.com",
           "tier": 2,
           "postura": "afirma",
-          "when": "2026-12-14T21:19:31+00:00",
-          "url": "https://www.eltiempo.com/deportes/futbol-colombiano/millonarios-estudiaria-presentar-oferta-por-franco-cristaldo-como-fichaje-para-2027-esto-se-sabe-3609317",
+          "when": "2026-12-15T17:41:57+00:00",
+          "url": "https://www.eltiempo.com/deportes/futbol-colombiano/santiago-giordana-tiene-opciones-de-seguir-en-el-futbol-colombiano-este-equipo-que-buscaria-ficharlo-a-tras-su-salida-de-millonarios-3609532",
           "is_first": true,
-          "when_label": "Ayer 16:19"
+          "when_label": "Hoy 12:41"
         },
         {
-          "source": "Primer Tiempo",
-          "handle": "primertiempo.co",
+          "source": "Futbolred",
+          "handle": "futbolred.com",
           "tier": 2,
           "postura": "afirma",
-          "when": "2026-12-14T21:32:00-05:00",
-          "url": "https://primertiempo.co/futbol/millonarios-estudia-una-oferta-por-franco-cristaldo/",
+          "when": "2026-12-15T17:44:00+00:00",
+          "url": "https://www.futbolred.com/futbol-colombiano/liga-betplay/santiago-giordana-interesaria-a-deportes-tolima-tras-su-salida-de-millonarios-276480",
           "is_first": false,
-          "when_label": "Ayer 21:32"
+          "when_label": "Hoy 12:44"
         }
       ]
     },
@@ -329,6 +368,26 @@
           "url": "https://www.elcolombiano.com/deportes/futbol/cuentas-para-llegar-a-la-final-de-la-liga-betplay-AD44567601",
           "is_first": false,
           "when_label": "7 dic 22:36"
+        }
+      ]
+    },
+    {
+      "tema": "interes-franco-cristaldo",
+      "titulo": "Millonarios estudia una oferta por Franco Cristaldo",
+      "categoria": "Interes",
+      "status": "desarrollo",
+      "score": 62,
+      "first_source": "Primer Tiempo",
+      "timeline": [
+        {
+          "source": "Primer Tiempo",
+          "handle": "primertiempo.co",
+          "tier": 2,
+          "postura": "afirma",
+          "when": "2026-12-14T21:32:00-05:00",
+          "url": "https://primertiempo.co/futbol/millonarios-estudia-una-oferta-por-franco-cristaldo/",
+          "is_first": true,
+          "when_label": "Ayer 21:32"
         }
       ]
     },
@@ -495,6 +554,36 @@
   ],
   "sources": [
     {
+      "handle": "futbolred.com",
+      "name": "Futbolred",
+      "type": "prensa",
+      "tier": 2,
+      "n_claims": 1,
+      "hits": 0,
+      "misses": 0,
+      "scoops": 0,
+      "humo": 0,
+      "resolved": 0,
+      "accuracy": null,
+      "humo_rate": 0,
+      "tier_earned": "Sin datos"
+    },
+    {
+      "handle": "eltiempo.com",
+      "name": "El Tiempo Deportes",
+      "type": "prensa",
+      "tier": 2,
+      "n_claims": 1,
+      "hits": 0,
+      "misses": 0,
+      "scoops": 0,
+      "humo": 0,
+      "resolved": 0,
+      "accuracy": null,
+      "humo_rate": 0,
+      "tier_earned": "Sin datos"
+    },
+    {
       "handle": "primertiempo.co",
       "name": "Primer Tiempo",
       "type": "prensa",
@@ -512,21 +601,6 @@
     {
       "handle": "colombia.com",
       "name": "Colombia.com",
-      "type": "prensa",
-      "tier": 2,
-      "n_claims": 1,
-      "hits": 0,
-      "misses": 0,
-      "scoops": 0,
-      "humo": 0,
-      "resolved": 0,
-      "accuracy": null,
-      "humo_rate": 0,
-      "tier_earned": "Sin datos"
-    },
-    {
-      "handle": "eltiempo.com",
-      "name": "El Tiempo Deportes",
       "type": "prensa",
       "tier": 2,
       "n_claims": 1,
