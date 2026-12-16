@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-16T00:41:38.996844-05:00",
+  "generated_at": "2026-12-16T05:51:49.930181-05:00",
   "shift": "manana",
   "shift_label": "Edicion Manana",
   "team": "Millonarios FC",
   "stats": {
-    "items": 7,
-    "sources": 4,
-    "rumors": 8
+    "items": 11,
+    "sources": 8,
+    "rumors": 12
   },
-  "summary": "Se procesaron 7 publicaciones de 4 fuentes en las ultimas horas sobre Millonarios FC. Lo mas reciente: Millonarios y el nuevo plan con David Silva; Santiago Giordana interesaría a Deportes Tolima tras su salida de Millonarios; Millonarios busca a jugador de selección Venezuela para 2027.",
+  "summary": "Se procesaron 11 publicaciones de 8 fuentes en las ultimas horas sobre Millonarios FC. Lo mas reciente: Millonarios y el nuevo plan con David Silva; ⚽️ UN SOLO GOL PARA TANTA EMOCIÓN | 👹América 1-0 Once Caldas ⚪️; El central COLOMBO VENEZOLANO que QUIERE MILLOS | Fagúndez SE VA DE SANTA FE | FICHAJES Y SALIDAS.",
   "items": [
     {
       "id": "f71b2e39876a9924",
@@ -20,8 +20,60 @@
       "source_type": "prensa",
       "cred": "media",
       "date": "Hoy",
-      "time": "00:41",
+      "time": "05:51",
       "url": "https://www.colombia.com/futbol/liga-colombiana/la-nueva-oferta-que-millonarios-le-haria-a-david-silva-616861"
+    },
+    {
+      "id": "50686632e4465def",
+      "tag": "Partido",
+      "tipo": "noticia",
+      "title": "⚽️ UN SOLO GOL PARA TANTA EMOCIÓN | 👹América 1-0 Once Caldas ⚪️",
+      "source": "Guillo Arango",
+      "source_handle": "@GuilloArango",
+      "source_type": "periodista",
+      "cred": "media",
+      "date": "Ayer",
+      "time": "22:52",
+      "url": "https://www.youtube.com/watch?v=Q9cEtSMMLlE"
+    },
+    {
+      "id": "6b5024b5374bed27",
+      "tag": "Mercado",
+      "tipo": "noticia",
+      "title": "El central COLOMBO VENEZOLANO que QUIERE MILLOS | Fagúndez SE VA DE SANTA FE | FICHAJES Y SALIDAS",
+      "source": "Noticias Millonarios FC",
+      "source_handle": "@NoticiasMillonariosFC",
+      "source_type": "partidario",
+      "cred": "media",
+      "date": "Ayer",
+      "time": "17:15",
+      "url": "https://www.youtube.com/watch?v=KrFr9jf_fAQ"
+    },
+    {
+      "id": "031ba70decc75fff",
+      "tag": "Mercado",
+      "tipo": "noticia",
+      "title": "EN VIVO: RUMORES DE FICHAJES EN MILLONARIOS | ÚLTIMA SEMANA DE ENTRENAMIENTOS",
+      "source": "Casa Azul Radio TV",
+      "source_handle": "@CasaAzulRadioTV",
+      "source_type": "partidario",
+      "cred": "media",
+      "date": "Ayer",
+      "time": "16:07",
+      "url": "https://www.youtube.com/watch?v=msxXKb5xX8I"
+    },
+    {
+      "id": "ed489be414b7a003",
+      "tag": "Mercado",
+      "tipo": "noticia",
+      "title": "🚨 SI AMÉRICA NO GANA LA COPA, ES FRACASO? ONCE CALDAS LLEGA MEJOR? | SANTA FE ALISTA PLAN REMONTADA",
+      "source": "Eduardo Luis",
+      "source_handle": "@EduardoLuisOficial",
+      "source_type": "periodista",
+      "cred": "media",
+      "date": "Ayer",
+      "time": "13:04",
+      "url": "https://www.youtube.com/watch?v=UxfDaTLSleU"
     },
     {
       "id": "36f3d00d29006c49",
@@ -103,6 +155,36 @@
     }
   ],
   "rumors": [
+    {
+      "tema": "llegada-las",
+      "titulo": "Las cuentas de Medellín, Santa Fe, Millonarios, Bucaramanga y América para llegar a la final",
+      "categoria": "Llegada",
+      "status": "desarrollo",
+      "score": 67,
+      "first_source": "Noticias Millonarios FC",
+      "timeline": [
+        {
+          "source": "Noticias Millonarios FC",
+          "handle": "@NoticiasMillonariosFC",
+          "tier": 3,
+          "postura": "afirma",
+          "when": "2026-12-06T16:00:30+00:00",
+          "url": "https://www.youtube.com/watch?v=i5uIPN5Y3A0",
+          "is_first": true,
+          "when_label": "6 dic 11:00"
+        },
+        {
+          "source": "El Espectador",
+          "handle": "elcolombiano.com",
+          "tier": 2,
+          "postura": "afirma",
+          "when": "2026-12-07T22:36:00-05:00",
+          "url": "https://www.elcolombiano.com/deportes/futbol/cuentas-para-llegar-a-la-final-de-la-liga-betplay-AD44567601",
+          "is_first": false,
+          "when_label": "7 dic 22:36"
+        }
+      ]
+    },
     {
       "tema": "salida-santiago-giordana",
       "titulo": "Santiago Giordana interesaría a Deportes Tolima tras su salida de Millonarios",
@@ -244,22 +326,82 @@
       ]
     },
     {
-      "tema": "llegada-las",
-      "titulo": "Las cuentas de Medellín, Santa Fe, Millonarios, Bucaramanga y América para llegar a la final",
-      "categoria": "Llegada",
+      "tema": "salida-fagúndez",
+      "titulo": "El central COLOMBO VENEZOLANO que QUIERE MILLOS | Fagúndez SE VA DE SANTA FE | FICHAJES Y SALIDAS",
+      "categoria": "Salida",
       "status": "desarrollo",
-      "score": 62,
-      "first_source": "El Espectador",
+      "score": 35,
+      "first_source": "Noticias Millonarios FC",
       "timeline": [
         {
-          "source": "El Espectador",
-          "handle": "elcolombiano.com",
-          "tier": 2,
+          "source": "Noticias Millonarios FC",
+          "handle": "@NoticiasMillonariosFC",
+          "tier": 3,
           "postura": "afirma",
-          "when": "2026-12-07T22:36:00-05:00",
-          "url": "https://www.elcolombiano.com/deportes/futbol/cuentas-para-llegar-a-la-final-de-la-liga-betplay-AD44567601",
+          "when": "2026-12-15T22:15:25+00:00",
+          "url": "https://www.youtube.com/watch?v=KrFr9jf_fAQ",
           "is_first": true,
-          "when_label": "7 dic 22:36"
+          "when_label": "Ayer 17:15"
+        }
+      ]
+    },
+    {
+      "tema": "renovacion-renovacin-o-ciclo",
+      "titulo": "🔵⚪ ¿RENOVACIÓN O CICLO CUMPLIDO PARA SERGIO MOSQUERA?",
+      "categoria": "Renovacion",
+      "status": "desarrollo",
+      "score": 35,
+      "first_source": "Casa Azul Radio TV",
+      "timeline": [
+        {
+          "source": "Casa Azul Radio TV",
+          "handle": "@CasaAzulRadioTV",
+          "tier": 3,
+          "postura": "afirma",
+          "when": "2026-12-14T21:04:00+00:00",
+          "url": "https://www.youtube.com/shorts/wxD9Rqa9kW0",
+          "is_first": true,
+          "when_label": "14 dic 16:04"
+        }
+      ]
+    },
+    {
+      "tema": "salida-sergio-mosquera",
+      "titulo": "Sergio Mosquera SE VA DE MILLONARIOS | Jesús Rivas EN LA MIRA | SORTEO CAMISETA DE CUADRADO",
+      "categoria": "Salida",
+      "status": "desarrollo",
+      "score": 35,
+      "first_source": "Noticias Millonarios FC",
+      "timeline": [
+        {
+          "source": "Noticias Millonarios FC",
+          "handle": "@NoticiasMillonariosFC",
+          "tier": 3,
+          "postura": "afirma",
+          "when": "2026-12-11T00:20:59+00:00",
+          "url": "https://www.youtube.com/watch?v=hSvLCt0Zn24",
+          "is_first": true,
+          "when_label": "10 dic 19:20"
+        }
+      ]
+    },
+    {
+      "tema": "llegada-contreras",
+      "titulo": "Contreras SANCIONADO 2 fechas | NUEVO JUGADOR Convocado | Previo Vs Bucaramanga",
+      "categoria": "Llegada",
+      "status": "desarrollo",
+      "score": 35,
+      "first_source": "Noticias Millonarios FC",
+      "timeline": [
+        {
+          "source": "Noticias Millonarios FC",
+          "handle": "@NoticiasMillonariosFC",
+          "tier": 3,
+          "postura": "afirma",
+          "when": "2026-12-04T23:33:44+00:00",
+          "url": "https://www.youtube.com/watch?v=lDL6qzlhaFY",
+          "is_first": true,
+          "when_label": "4 dic 18:33"
         }
       ]
     }
@@ -331,6 +473,36 @@
       "type": "prensa",
       "tier": 2,
       "n_claims": 2,
+      "hits": 0,
+      "misses": 0,
+      "scoops": 0,
+      "humo": 0,
+      "resolved": 0,
+      "accuracy": null,
+      "humo_rate": 0,
+      "tier_earned": "Sin datos"
+    },
+    {
+      "handle": "@NoticiasMillonariosFC",
+      "name": "Noticias Millonarios FC",
+      "type": "partidario",
+      "tier": 3,
+      "n_claims": 4,
+      "hits": 0,
+      "misses": 0,
+      "scoops": 0,
+      "humo": 0,
+      "resolved": 0,
+      "accuracy": null,
+      "humo_rate": 0,
+      "tier_earned": "Sin datos"
+    },
+    {
+      "handle": "@CasaAzulRadioTV",
+      "name": "Casa Azul Radio TV",
+      "type": "partidario",
+      "tier": 3,
+      "n_claims": 1,
       "hits": 0,
       "misses": 0,
       "scoops": 0,
