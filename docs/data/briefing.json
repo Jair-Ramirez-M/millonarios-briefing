@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-16T05:51:49.930181-05:00",
-  "shift": "manana",
-  "shift_label": "Edicion Manana",
+  "generated_at": "2026-12-16T15:52:59.585091-05:00",
+  "shift": "tarde",
+  "shift_label": "Edicion Tarde",
   "team": "Millonarios FC",
   "stats": {
-    "items": 11,
-    "sources": 8,
-    "rumors": 12
+    "items": 12,
+    "sources": 7,
+    "rumors": 13
   },
-  "summary": "Se procesaron 11 publicaciones de 8 fuentes en las ultimas horas sobre Millonarios FC. Lo mas reciente: Millonarios y el nuevo plan con David Silva; ⚽️ UN SOLO GOL PARA TANTA EMOCIÓN | 👹América 1-0 Once Caldas ⚪️; El central COLOMBO VENEZOLANO que QUIERE MILLOS | Fagúndez SE VA DE SANTA FE | FICHAJES Y SALIDAS.",
+  "summary": "Se procesaron 12 publicaciones de 7 fuentes en las ultimas horas sobre Millonarios FC. Lo mas reciente: Millonarios y el nuevo plan con David Silva; #TemporadaDeHumo2 | YA ESTÁN LOS NOMBRES Y ES CUESTIÓN DE NEGOCIAR; AMÉRICA PEGÓ PRIMERO EN COPA. ROBARON AL ONCE? EL GRAN DÍA! SE BUSCA CAMPEÓN: BUCARAMANGA O SANTA FE.",
   "items": [
     {
       "id": "f71b2e39876a9924",
@@ -20,8 +20,60 @@
       "source_type": "prensa",
       "cred": "media",
       "date": "Hoy",
-      "time": "05:51",
+      "time": "15:52",
       "url": "https://www.colombia.com/futbol/liga-colombiana/la-nueva-oferta-que-millonarios-le-haria-a-david-silva-616861"
+    },
+    {
+      "id": "0341f589ede98d75",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "#TemporadaDeHumo2 | YA ESTÁN LOS NOMBRES Y ES CUESTIÓN DE NEGOCIAR",
+      "source": "Dimension Azul 1946",
+      "source_handle": "@dimensionazul1946",
+      "source_type": "partidario",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "14:12",
+      "url": "https://www.youtube.com/watch?v=XQj65xMVlfs"
+    },
+    {
+      "id": "a95edfbedf80948a",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "AMÉRICA PEGÓ PRIMERO EN COPA. ROBARON AL ONCE? EL GRAN DÍA! SE BUSCA CAMPEÓN: BUCARAMANGA O SANTA FE",
+      "source": "Eduardo Luis",
+      "source_handle": "@EduardoLuisOficial",
+      "source_type": "periodista",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "13:07",
+      "url": "https://www.youtube.com/watch?v=WNztla6LzRk"
+    },
+    {
+      "id": "8dbd7e13cc90f8ab",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "🔵 LAS POSICIONES QUE MILLONARIOS PRIORIZA PARA BUSCAR REFUEROS. YA HAY NOMBRES ¿HUMO O REALIDAD?",
+      "source": "Eduardo Luis",
+      "source_handle": "@EduardoLuisOficial",
+      "source_type": "periodista",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "11:10",
+      "url": "https://www.youtube.com/watch?v=vWQiMmy7WXM"
+    },
+    {
+      "id": "7f7faca8722c428e",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "CASA AZUL RADIO: MILLONARIOS: ¿ QUÉ VIENE AHORA? | MUJERES AZULES | EN VIVO",
+      "source": "Casa Azul Radio TV",
+      "source_handle": "@CasaAzulRadioTV",
+      "source_type": "partidario",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "10:00",
+      "url": "https://www.youtube.com/watch?v=SDMWTlnCF2w"
     },
     {
       "id": "50686632e4465def",
@@ -61,32 +113,6 @@
       "date": "Ayer",
       "time": "16:07",
       "url": "https://www.youtube.com/watch?v=msxXKb5xX8I"
-    },
-    {
-      "id": "ed489be414b7a003",
-      "tag": "Mercado",
-      "tipo": "noticia",
-      "title": "🚨 SI AMÉRICA NO GANA LA COPA, ES FRACASO? ONCE CALDAS LLEGA MEJOR? | SANTA FE ALISTA PLAN REMONTADA",
-      "source": "Eduardo Luis",
-      "source_handle": "@EduardoLuisOficial",
-      "source_type": "periodista",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "13:04",
-      "url": "https://www.youtube.com/watch?v=UxfDaTLSleU"
-    },
-    {
-      "id": "36f3d00d29006c49",
-      "tag": "Mercado",
-      "tipo": "noticia",
-      "title": "Santiago Giordana interesaría a Deportes Tolima tras su salida de Millonarios",
-      "source": "Futbolred",
-      "source_handle": "futbolred.com",
-      "source_type": "prensa",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "12:44",
-      "url": "https://www.futbolred.com/futbol-colombiano/liga-betplay/santiago-giordana-interesaria-a-deportes-tolima-tras-su-salida-de-millonarios-276480"
     },
     {
       "id": "5eb508143d6a84e1",
@@ -139,19 +165,6 @@
       "date": "Ayer",
       "time": "17:35",
       "url": "https://primertiempo.co/futbol/millonarios-busca-fichar-a-franco-cristaldo-mediocampista-que-jugo-en-boca-juniors-y-gremio/"
-    },
-    {
-      "id": "5ebb6635e54fc582",
-      "tag": "Plantel",
-      "tipo": "noticia",
-      "title": "Los diciembres azules: Las estrellas de Millonarios 🔵 #Shorts",
-      "source": "Noticias Millos",
-      "source_handle": "@NoticiasMillos",
-      "source_type": "partidario",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "11:06",
-      "url": "https://www.youtube.com/shorts/M5yvgddluiA"
     }
   ],
   "rumors": [
@@ -326,6 +339,26 @@
       ]
     },
     {
+      "tema": "interes-temporadadehumo2-ya-estn",
+      "titulo": "#TemporadaDeHumo2 | YA ESTÁN LOS NOMBRES Y ES CUESTIÓN DE NEGOCIAR",
+      "categoria": "Interes",
+      "status": "desarrollo",
+      "score": 35,
+      "first_source": "Dimension Azul 1946",
+      "timeline": [
+        {
+          "source": "Dimension Azul 1946",
+          "handle": "@dimensionazul1946",
+          "tier": 3,
+          "postura": "afirma",
+          "when": "2026-12-16T19:12:54+00:00",
+          "url": "https://www.youtube.com/watch?v=XQj65xMVlfs",
+          "is_first": true,
+          "when_label": "Hoy 14:12"
+        }
+      ]
+    },
+    {
       "tema": "salida-fagúndez",
       "titulo": "El central COLOMBO VENEZOLANO que QUIERE MILLOS | Fagúndez SE VA DE SANTA FE | FICHAJES Y SALIDAS",
       "categoria": "Salida",
@@ -473,6 +506,21 @@
       "type": "prensa",
       "tier": 2,
       "n_claims": 2,
+      "hits": 0,
+      "misses": 0,
+      "scoops": 0,
+      "humo": 0,
+      "resolved": 0,
+      "accuracy": null,
+      "humo_rate": 0,
+      "tier_earned": "Sin datos"
+    },
+    {
+      "handle": "@dimensionazul1946",
+      "name": "Dimension Azul 1946",
+      "type": "partidario",
+      "tier": 3,
+      "n_claims": 1,
       "hits": 0,
       "misses": 0,
       "scoops": 0,
