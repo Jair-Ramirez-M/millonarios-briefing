@@ -1,15 +1,41 @@
 {
-  "generated_at": "2026-12-15T13:00:20.981021-05:00",
-  "shift": "tarde",
-  "shift_label": "Edicion Tarde",
+  "generated_at": "2026-12-16T00:41:38.996844-05:00",
+  "shift": "manana",
+  "shift_label": "Edicion Manana",
   "team": "Millonarios FC",
   "stats": {
-    "items": 23,
-    "sources": 9,
-    "rumors": 11
+    "items": 7,
+    "sources": 4,
+    "rumors": 8
   },
-  "summary": "Se procesaron 23 publicaciones de 9 fuentes en las ultimas horas sobre Millonarios FC. Lo mas reciente: Millonarios busca a jugador de selección Venezuela para 2027; Deportes Tolima se mete en la pelea con Millonarios, Santa Fe y Nacional por Harold Santiago Mosquera; Jhoan Hernández regresará a Millonarios tras finalizar su préstamo con Botafogo.",
+  "summary": "Se procesaron 7 publicaciones de 4 fuentes en las ultimas horas sobre Millonarios FC. Lo mas reciente: Millonarios y el nuevo plan con David Silva; Santiago Giordana interesaría a Deportes Tolima tras su salida de Millonarios; Millonarios busca a jugador de selección Venezuela para 2027.",
   "items": [
+    {
+      "id": "f71b2e39876a9924",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "Millonarios y el nuevo plan con David Silva",
+      "source": "Colombia.com",
+      "source_handle": "colombia.com",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "00:41",
+      "url": "https://www.colombia.com/futbol/liga-colombiana/la-nueva-oferta-que-millonarios-le-haria-a-david-silva-616861"
+    },
+    {
+      "id": "36f3d00d29006c49",
+      "tag": "Mercado",
+      "tipo": "noticia",
+      "title": "Santiago Giordana interesaría a Deportes Tolima tras su salida de Millonarios",
+      "source": "Futbolred",
+      "source_handle": "futbolred.com",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Ayer",
+      "time": "12:44",
+      "url": "https://www.futbolred.com/futbol-colombiano/liga-betplay/santiago-giordana-interesaria-a-deportes-tolima-tras-su-salida-de-millonarios-276480"
+    },
     {
       "id": "5eb508143d6a84e1",
       "tag": "Plantel",
@@ -19,8 +45,8 @@
       "source_handle": "colombia.com",
       "source_type": "prensa",
       "cred": "media",
-      "date": "Hoy",
-      "time": "13:00",
+      "date": "Ayer",
+      "time": "17:35",
       "url": "https://www.colombia.com/futbol/liga-colombiana/juan-david-sanchez-a-millonarios-en-2027-lo-que-se-sabe-hoy-616782"
     },
     {
@@ -32,8 +58,8 @@
       "source_handle": "primertiempo.co",
       "source_type": "prensa",
       "cred": "media",
-      "date": "Hoy",
-      "time": "13:00",
+      "date": "Ayer",
+      "time": "17:35",
       "url": "https://primertiempo.co/futbol/deportes-tolima-se-mete-en-la-pelea-con-millonarios-santa-fe-y-nacional-por-harold-santiago-mosquera/"
     },
     {
@@ -45,8 +71,8 @@
       "source_handle": "primertiempo.co",
       "source_type": "prensa",
       "cred": "media",
-      "date": "Hoy",
-      "time": "13:00",
+      "date": "Ayer",
+      "time": "17:35",
       "url": "https://primertiempo.co/futbol/jhoan-hernandez-regresara-a-millonarios-tras-finalizar-su-prestamo-con-botafogo/"
     },
     {
@@ -58,61 +84,9 @@
       "source_handle": "primertiempo.co",
       "source_type": "prensa",
       "cred": "media",
-      "date": "Hoy",
-      "time": "13:00",
+      "date": "Ayer",
+      "time": "17:35",
       "url": "https://primertiempo.co/futbol/millonarios-busca-fichar-a-franco-cristaldo-mediocampista-que-jugo-en-boca-juniors-y-gremio/"
-    },
-    {
-      "id": "36f3d00d29006c49",
-      "tag": "Mercado",
-      "tipo": "noticia",
-      "title": "Santiago Giordana interesaría a Deportes Tolima tras su salida de Millonarios",
-      "source": "Futbolred",
-      "source_handle": "futbolred.com",
-      "source_type": "prensa",
-      "cred": "media",
-      "date": "Hoy",
-      "time": "12:44",
-      "url": "https://www.futbolred.com/futbol-colombiano/liga-betplay/santiago-giordana-interesaria-a-deportes-tolima-tras-su-salida-de-millonarios-276480"
-    },
-    {
-      "id": "031ba70decc75fff",
-      "tag": "Mercado",
-      "tipo": "noticia",
-      "title": "EN VIVO: RUMORES DE FICHAJES EN MILLONARIOS | ÚLTIMA SEMANA DE ENTRENAMIENTOS",
-      "source": "Casa Azul Radio TV",
-      "source_handle": "@CasaAzulRadioTV",
-      "source_type": "partidario",
-      "cred": "media",
-      "date": "Hoy",
-      "time": "12:43",
-      "url": "https://www.youtube.com/watch?v=msxXKb5xX8I"
-    },
-    {
-      "id": "f0e9511ffc94789c",
-      "tag": "Mercado",
-      "tipo": "noticia",
-      "title": "Santiago Giordana tiene opciones de seguir en el fútbol colombiano: este equipo que buscaría ficharlo a tras su salida de Millonarios",
-      "source": "El Tiempo Deportes",
-      "source_handle": "eltiempo.com",
-      "source_type": "prensa",
-      "cred": "media",
-      "date": "Hoy",
-      "time": "12:41",
-      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/santiago-giordana-tiene-opciones-de-seguir-en-el-futbol-colombiano-este-equipo-que-buscaria-ficharlo-a-tras-su-salida-de-millonarios-3609532"
-    },
-    {
-      "id": "ed489be414b7a003",
-      "tag": "Mercado",
-      "tipo": "noticia",
-      "title": "🚨 SI AMÉRICA NO GANA LA COPA, ES FRACASO? ONCE CALDAS LLEGA MEJOR? | SANTA FE ALISTA PLAN REMONTADA",
-      "source": "Eduardo Luis",
-      "source_handle": "@EduardoLuisOficial",
-      "source_type": "periodista",
-      "cred": "media",
-      "date": "Hoy",
-      "time": "11:14",
-      "url": "https://www.youtube.com/watch?v=UxfDaTLSleU"
     },
     {
       "id": "5ebb6635e54fc582",
@@ -123,191 +97,9 @@
       "source_handle": "@NoticiasMillos",
       "source_type": "partidario",
       "cred": "media",
-      "date": "Hoy",
+      "date": "Ayer",
       "time": "11:06",
       "url": "https://www.youtube.com/shorts/M5yvgddluiA"
-    },
-    {
-      "id": "13390d753cb30b0f",
-      "tag": "Plantel",
-      "tipo": "noticia",
-      "title": "#CharlaAlbiazul 📺 | Capítulo 40 | Sexta Temporada",
-      "source": "Dimension Azul 1946",
-      "source_handle": "@dimensionazul1946",
-      "source_type": "partidario",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "22:19",
-      "url": "https://www.youtube.com/watch?v=lB0IbkD1wNg"
-    },
-    {
-      "id": "d5b6d2e93647a883",
-      "tag": "Mercado",
-      "tipo": "noticia",
-      "title": "El VOLANTE ARGENTINO que quiere MILLONARIOS | ¿Vuelve KEVIN PALACIOS? | FICHAJES Y SALIDAS 20027",
-      "source": "Noticias Millonarios FC",
-      "source_handle": "@NoticiasMillonariosFC",
-      "source_type": "partidario",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "17:15",
-      "url": "https://www.youtube.com/watch?v=Z7Nsp4Ct3OM"
-    },
-    {
-      "id": "564099b4b8e2954a",
-      "tag": "Plantel",
-      "tipo": "noticia",
-      "title": "Millonarios busca ‘10’: Ya habría preguntado por ex Boca Juniors",
-      "source": "Colombia.com",
-      "source_handle": "colombia.com",
-      "source_type": "prensa",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "21:32",
-      "url": "https://www.colombia.com/futbol/liga-colombiana/millonarios-estaria-interesado-en-el-volante-franco-cristaldo-616663"
-    },
-    {
-      "id": "542e63a61f59c15b",
-      "tag": "Mercado",
-      "tipo": "noticia",
-      "title": "Millonarios estudia una oferta por Franco Cristaldo",
-      "source": "Primer Tiempo",
-      "source_handle": "primertiempo.co",
-      "source_type": "prensa",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "21:32",
-      "url": "https://primertiempo.co/futbol/millonarios-estudia-una-oferta-por-franco-cristaldo/"
-    },
-    {
-      "id": "9b4d2c2c260f188f",
-      "tag": "Mercado",
-      "tipo": "noticia",
-      "title": "Los dos fichajes que haría Santa Fe provenientes de Millonarios",
-      "source": "Colombia.com",
-      "source_handle": "colombia.com",
-      "source_type": "prensa",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "21:32",
-      "url": "https://www.colombia.com/futbol/liga-colombiana/stiven-vega-y-banguero-a-santa-fe-que-se-sabe-del-interes-616633"
-    },
-    {
-      "id": "0b5d467391de1834",
-      "tag": "Mercado",
-      "tipo": "noticia",
-      "title": "El primer fichaje de Millonarios para 2027",
-      "source": "Colombia.com",
-      "source_handle": "colombia.com",
-      "source_type": "prensa",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "21:32",
-      "url": "https://www.colombia.com/futbol/liga-colombiana/millonarios-2027-jhoan-hernandez-regresaria-desde-botafogo-616574"
-    },
-    {
-      "id": "01aa31b7f7da84aa",
-      "tag": "Plantel",
-      "tipo": "noticia",
-      "title": "Millonarios busca un campeón argentino: Franco Zapiola está en carpeta para 2027",
-      "source": "Primer Tiempo",
-      "source_handle": "primertiempo.co",
-      "source_type": "prensa",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "21:32",
-      "url": "https://primertiempo.co/futbol/millonarios-busca-un-campeon-argentino-franco-zapiola-esta-en-carpeta-para-2027/"
-    },
-    {
-      "id": "fb1736e02d212478",
-      "tag": "Plantel",
-      "tipo": "noticia",
-      "title": "Millonarios, Medellín y Nacional se pelean por Jesús Rivas: Junior puso condiciones para dejarlo salir",
-      "source": "Primer Tiempo",
-      "source_handle": "primertiempo.co",
-      "source_type": "prensa",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "21:32",
-      "url": "https://primertiempo.co/futbol/millonarios-medellin-y-nacional-se-pelean-por-jesus-rivas-junior-puso-condiciones-para-dejarlo-salir/"
-    },
-    {
-      "id": "b3a9d4b4e1bbcc3d",
-      "tag": "Mercado",
-      "tipo": "noticia",
-      "title": "Millonarios confirmó cuatro salidas y prepara una profunda renovación para 2027",
-      "source": "Primer Tiempo",
-      "source_handle": "primertiempo.co",
-      "source_type": "prensa",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "21:32",
-      "url": "https://primertiempo.co/futbol/millonarios-confirmo-cuatro-salidas-y-prepara-una-profunda-renovacion-para-2027/"
-    },
-    {
-      "id": "2f21369b8e24f371",
-      "tag": "Mercado",
-      "tipo": "noticia",
-      "title": "¿Quién es el refuerzo que Millonarios tendría entre ceja y ceja? Perfil del argentino",
-      "source": "Futbolred",
-      "source_handle": "futbolred.com",
-      "source_type": "prensa",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "16:28",
-      "url": "https://www.futbolred.com/futbol-colombiano/liga-betplay/millonarios-presentaria-oferta-por-franco-cristaldo-como-primer-fichaje-para-2027-urgen-refuerzos-276456"
-    },
-    {
-      "id": "4deaf9eebc7ca5c2",
-      "tag": "Renovacion",
-      "tipo": "noticia",
-      "title": "🔵⚪ ¿RENOVACIÓN O CICLO CUMPLIDO PARA SERGIO MOSQUERA?",
-      "source": "Casa Azul Radio TV",
-      "source_handle": "@CasaAzulRadioTV",
-      "source_type": "partidario",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "16:04",
-      "url": "https://www.youtube.com/shorts/wxD9Rqa9kW0"
-    },
-    {
-      "id": "e7ca4c2ea770a4a8",
-      "tag": "Plantel",
-      "tipo": "noticia",
-      "title": "14 de diciembre de 2026",
-      "source": "Casa Azul Radio TV",
-      "source_handle": "@CasaAzulRadioTV",
-      "source_type": "partidario",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "15:47",
-      "url": "https://www.youtube.com/shorts/8uFxcRzRwtQ"
-    },
-    {
-      "id": "dd5c3d47d87f77f4",
-      "tag": "Mercado",
-      "tipo": "noticia",
-      "title": "EN VIVO: MILLONARIOS CONFIRMA SALIDAS | MILLONARIOS VA CERRANDO EL 2026",
-      "source": "Casa Azul Radio TV",
-      "source_handle": "@CasaAzulRadioTV",
-      "source_type": "partidario",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "14:17",
-      "url": "https://www.youtube.com/watch?v=nArloMgjzbE"
-    },
-    {
-      "id": "fc0a8ed016f4950c",
-      "tag": "Plantel",
-      "tipo": "noticia",
-      "title": "🚨 BATACAZO EN LA FINAL! ¿FUE PAPELÓN DE SANTA FE? 🌟BUCARAMANGA A UN PASITO DE SER CAMPEÓN | MTF",
-      "source": "Eduardo Luis",
-      "source_handle": "@EduardoLuisOficial",
-      "source_type": "periodista",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "13:07",
-      "url": "https://www.youtube.com/watch?v=xx2_H6jtUqY"
     }
   ],
   "rumors": [
@@ -316,19 +108,9 @@
       "titulo": "Santiago Giordana interesaría a Deportes Tolima tras su salida de Millonarios",
       "categoria": "Salida",
       "status": "desarrollo",
-      "score": 77,
-      "first_source": "El Tiempo Deportes",
+      "score": 62,
+      "first_source": "Futbolred",
       "timeline": [
-        {
-          "source": "El Tiempo Deportes",
-          "handle": "eltiempo.com",
-          "tier": 2,
-          "postura": "afirma",
-          "when": "2026-12-15T17:41:57+00:00",
-          "url": "https://www.eltiempo.com/deportes/futbol-colombiano/santiago-giordana-tiene-opciones-de-seguir-en-el-futbol-colombiano-este-equipo-que-buscaria-ficharlo-a-tras-su-salida-de-millonarios-3609532",
-          "is_first": true,
-          "when_label": "Hoy 12:41"
-        },
         {
           "source": "Futbolred",
           "handle": "futbolred.com",
@@ -336,38 +118,8 @@
           "postura": "afirma",
           "when": "2026-12-15T17:44:00+00:00",
           "url": "https://www.futbolred.com/futbol-colombiano/liga-betplay/santiago-giordana-interesaria-a-deportes-tolima-tras-su-salida-de-millonarios-276480",
-          "is_first": false,
-          "when_label": "Hoy 12:44"
-        }
-      ]
-    },
-    {
-      "tema": "llegada-las",
-      "titulo": "Las cuentas de Medellín, Santa Fe, Millonarios, Bucaramanga y América para llegar a la final",
-      "categoria": "Llegada",
-      "status": "desarrollo",
-      "score": 67,
-      "first_source": "Noticias Millonarios FC",
-      "timeline": [
-        {
-          "source": "Noticias Millonarios FC",
-          "handle": "@NoticiasMillonariosFC",
-          "tier": 3,
-          "postura": "afirma",
-          "when": "2026-12-06T16:00:30+00:00",
-          "url": "https://www.youtube.com/watch?v=i5uIPN5Y3A0",
           "is_first": true,
-          "when_label": "6 dic 11:00"
-        },
-        {
-          "source": "El Espectador",
-          "handle": "elcolombiano.com",
-          "tier": 2,
-          "postura": "afirma",
-          "when": "2026-12-07T22:36:00-05:00",
-          "url": "https://www.elcolombiano.com/deportes/futbol/cuentas-para-llegar-a-la-final-de-la-liga-betplay-AD44567601",
-          "is_first": false,
-          "when_label": "7 dic 22:36"
+          "when_label": "Ayer 12:44"
         }
       ]
     },
@@ -387,7 +139,7 @@
           "when": "2026-12-14T21:32:00-05:00",
           "url": "https://primertiempo.co/futbol/millonarios-estudia-una-oferta-por-franco-cristaldo/",
           "is_first": true,
-          "when_label": "Ayer 21:32"
+          "when_label": "14 dic 21:32"
         }
       ]
     },
@@ -407,7 +159,7 @@
           "when": "2026-12-14T21:32:00-05:00",
           "url": "https://www.colombia.com/futbol/liga-colombiana/millonarios-2027-jhoan-hernandez-regresaria-desde-botafogo-616574",
           "is_first": true,
-          "when_label": "Ayer 21:32"
+          "when_label": "14 dic 21:32"
         }
       ]
     },
@@ -427,7 +179,7 @@
           "when": "2026-12-14T21:32:00-05:00",
           "url": "https://primertiempo.co/futbol/millonarios-confirmo-cuatro-salidas-y-prepara-una-profunda-renovacion-para-2027/",
           "is_first": true,
-          "when_label": "Ayer 21:32"
+          "when_label": "14 dic 21:32"
         }
       ]
     },
@@ -492,62 +244,22 @@
       ]
     },
     {
-      "tema": "renovacion-renovacin-o-ciclo",
-      "titulo": "🔵⚪ ¿RENOVACIÓN O CICLO CUMPLIDO PARA SERGIO MOSQUERA?",
-      "categoria": "Renovacion",
-      "status": "desarrollo",
-      "score": 35,
-      "first_source": "Casa Azul Radio TV",
-      "timeline": [
-        {
-          "source": "Casa Azul Radio TV",
-          "handle": "@CasaAzulRadioTV",
-          "tier": 3,
-          "postura": "afirma",
-          "when": "2026-12-14T21:04:00+00:00",
-          "url": "https://www.youtube.com/shorts/wxD9Rqa9kW0",
-          "is_first": true,
-          "when_label": "Ayer 16:04"
-        }
-      ]
-    },
-    {
-      "tema": "salida-sergio-mosquera",
-      "titulo": "Sergio Mosquera SE VA DE MILLONARIOS | Jesús Rivas EN LA MIRA | SORTEO CAMISETA DE CUADRADO",
-      "categoria": "Salida",
-      "status": "desarrollo",
-      "score": 35,
-      "first_source": "Noticias Millonarios FC",
-      "timeline": [
-        {
-          "source": "Noticias Millonarios FC",
-          "handle": "@NoticiasMillonariosFC",
-          "tier": 3,
-          "postura": "afirma",
-          "when": "2026-12-11T00:20:59+00:00",
-          "url": "https://www.youtube.com/watch?v=hSvLCt0Zn24",
-          "is_first": true,
-          "when_label": "10 dic 19:20"
-        }
-      ]
-    },
-    {
-      "tema": "llegada-contreras",
-      "titulo": "Contreras SANCIONADO 2 fechas | NUEVO JUGADOR Convocado | Previo Vs Bucaramanga",
+      "tema": "llegada-las",
+      "titulo": "Las cuentas de Medellín, Santa Fe, Millonarios, Bucaramanga y América para llegar a la final",
       "categoria": "Llegada",
       "status": "desarrollo",
-      "score": 35,
-      "first_source": "Noticias Millonarios FC",
+      "score": 62,
+      "first_source": "El Espectador",
       "timeline": [
         {
-          "source": "Noticias Millonarios FC",
-          "handle": "@NoticiasMillonariosFC",
-          "tier": 3,
+          "source": "El Espectador",
+          "handle": "elcolombiano.com",
+          "tier": 2,
           "postura": "afirma",
-          "when": "2026-12-04T23:33:44+00:00",
-          "url": "https://www.youtube.com/watch?v=lDL6qzlhaFY",
+          "when": "2026-12-07T22:36:00-05:00",
+          "url": "https://www.elcolombiano.com/deportes/futbol/cuentas-para-llegar-a-la-final-de-la-liga-betplay-AD44567601",
           "is_first": true,
-          "when_label": "4 dic 18:33"
+          "when_label": "7 dic 22:36"
         }
       ]
     }
@@ -556,21 +268,6 @@
     {
       "handle": "futbolred.com",
       "name": "Futbolred",
-      "type": "prensa",
-      "tier": 2,
-      "n_claims": 1,
-      "hits": 0,
-      "misses": 0,
-      "scoops": 0,
-      "humo": 0,
-      "resolved": 0,
-      "accuracy": null,
-      "humo_rate": 0,
-      "tier_earned": "Sin datos"
-    },
-    {
-      "handle": "eltiempo.com",
-      "name": "El Tiempo Deportes",
       "type": "prensa",
       "tier": 2,
       "n_claims": 1,
@@ -634,36 +331,6 @@
       "type": "prensa",
       "tier": 2,
       "n_claims": 2,
-      "hits": 0,
-      "misses": 0,
-      "scoops": 0,
-      "humo": 0,
-      "resolved": 0,
-      "accuracy": null,
-      "humo_rate": 0,
-      "tier_earned": "Sin datos"
-    },
-    {
-      "handle": "@CasaAzulRadioTV",
-      "name": "Casa Azul Radio TV",
-      "type": "partidario",
-      "tier": 3,
-      "n_claims": 1,
-      "hits": 0,
-      "misses": 0,
-      "scoops": 0,
-      "humo": 0,
-      "resolved": 0,
-      "accuracy": null,
-      "humo_rate": 0,
-      "tier_earned": "Sin datos"
-    },
-    {
-      "handle": "@NoticiasMillonariosFC",
-      "name": "Noticias Millonarios FC",
-      "type": "partidario",
-      "tier": 3,
-      "n_claims": 3,
       "hits": 0,
       "misses": 0,
       "scoops": 0,
