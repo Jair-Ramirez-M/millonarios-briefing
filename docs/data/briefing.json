@@ -1,15 +1,41 @@
 {
-  "generated_at": "2026-12-17T22:42:55.634323-05:00",
-  "shift": "tarde",
-  "shift_label": "Edicion Tarde",
+  "generated_at": "2026-12-18T12:30:21.790101-05:00",
+  "shift": "manana",
+  "shift_label": "Edicion Manana",
   "team": "Millonarios FC",
   "stats": {
-    "items": 21,
-    "sources": 12,
-    "rumors": 18
+    "items": 18,
+    "sources": 11,
+    "rumors": 21
   },
-  "summary": "Se procesaron 21 publicaciones de 12 fuentes en las ultimas horas sobre Millonarios FC. Lo mas reciente: La respuesta de Millonarios a oferta por Ureña; El campeón con Santa Fe que se burló de Millonarios; Emerson Rivaldo le cobró a Millonarios: dardo en plena fiesta de Santa Fe.",
+  "summary": "Se procesaron 18 publicaciones de 11 fuentes en las ultimas horas sobre Millonarios FC. Lo mas reciente: Los equipos que quieren a David Silva si se va de Millonarios; Millonarios confirmó una nueva salida de cara a 2027: ya son seis los que se van; La respuesta de Millonarios a oferta por Ureña.",
   "items": [
+    {
+      "id": "92af12033797652d",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "Los equipos que quieren a David Silva si se va de Millonarios",
+      "source": "Colombia.com",
+      "source_handle": "colombia.com",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "12:30",
+      "url": "https://www.colombia.com/futbol/liga-colombiana/david-silva-2027-los-dos-equipos-que-lo-quieren-en-la-liga-617194"
+    },
+    {
+      "id": "4a44f6d5dfd8150a",
+      "tag": "Mercado",
+      "tipo": "noticia",
+      "title": "Millonarios confirmó una nueva salida de cara a 2027: ya son seis los que se van",
+      "source": "El Espectador",
+      "source_handle": "elespectador.com",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "12:30",
+      "url": "https://www.elespectador.com/deportes/futbol-colombiano/millonarios/millonarios-confirmo-una-nueva-salida-de-cara-a-2027-ya-son-seis-los-que-se-van/"
+    },
     {
       "id": "4f431af39f115c60",
       "tag": "Mercado",
@@ -20,7 +46,7 @@
       "source_type": "prensa",
       "cred": "media",
       "date": "Hoy",
-      "time": "22:42",
+      "time": "12:30",
       "url": "https://www.colombia.com/futbol/liga-colombiana/millonarios-2027-que-le-respondio-a-universitario-por-urena-617178"
     },
     {
@@ -33,8 +59,73 @@
       "source_type": "prensa",
       "cred": "media",
       "date": "Hoy",
-      "time": "22:42",
+      "time": "12:30",
       "url": "https://www.colombia.com/futbol/liga-colombiana/emerson-rivaldo-se-burlo-de-millonarios-tras-titulo-con-santa-fe-617160"
+    },
+    {
+      "id": "a30864ea624ccb4c",
+      "tag": "Mercado",
+      "tipo": "noticia",
+      "title": "Millonarios activa su maquinaria: habría enviado oferta por Juan Pablo Patiño",
+      "source": "Futbolred",
+      "source_handle": "futbolred.com",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "12:25",
+      "url": "https://www.futbolred.com/futbol-colombiano/liga-betplay/millonarios-formaliza-oferta-por-juan-pablo-patino-para-reforzar-el-lateral-izquierdo-276577"
+    },
+    {
+      "id": "9d59a212216b9cbb",
+      "tag": "Mercado",
+      "tipo": "noticia",
+      "title": "Millonarios se empieza a mover en el mercado: busca a Juan Pablo Patiño para el lateral izquerdo y ya habría oferta",
+      "source": "El Tiempo Deportes",
+      "source_handle": "eltiempo.com",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "12:20",
+      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/millonarios-se-empieza-a-mover-en-el-mercado-busca-a-juan-pablo-patino-para-el-lateral-izquerdo-y-ya-habria-oferta-3610408"
+    },
+    {
+      "id": "5443ffb9d16ca4a6",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "CASA AZUL RADIO TV: MILLONARIOS CIERRA EL AÑO - ÚLTIMO PROGRAMA DEL AÑO 2026 - VIERNES DE OYENTES",
+      "source": "Casa Azul Radio TV",
+      "source_handle": "@CasaAzulRadioTV",
+      "source_type": "partidario",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "11:09",
+      "url": "https://www.youtube.com/watch?v=zWQkSwz7FH0"
+    },
+    {
+      "id": "2df0bec9547c7c96",
+      "tag": "Mercado",
+      "tipo": "noticia",
+      "title": "🚨 ONCE-AMÉRICA, POR LA COPA ¿HABRÁ REMONTADA? NACIONAL: LISTOS 2 REFUERZOS | EQUIPO IDEAL DEL 2026",
+      "source": "Eduardo Luis",
+      "source_handle": "@EduardoLuisOficial",
+      "source_type": "periodista",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "10:59",
+      "url": "https://www.youtube.com/watch?v=gEIN3JJxItU"
+    },
+    {
+      "id": "34db8f42a8a96b0e",
+      "tag": "Partido",
+      "tipo": "noticia",
+      "title": "🏆 LIBERTADORES 2027 | Así son los rivales de Atl Nacional y América: Sport Huancayo 🇵🇪 y Coquimbo 🇨🇱",
+      "source": "Guillo Arango",
+      "source_handle": "@GuilloArango",
+      "source_type": "periodista",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "00:53",
+      "url": "https://www.youtube.com/watch?v=D2gcMyzF4gA"
     },
     {
       "id": "598742a6e838724f",
@@ -45,22 +136,9 @@
       "source_handle": "futbolred.com",
       "source_type": "prensa",
       "cred": "media",
-      "date": "Hoy",
+      "date": "Ayer",
       "time": "17:47",
       "url": "https://www.futbolred.com/futbol-colombiano/liga-betplay/emerson-rivaldo-rodriguez-lanzo-dardo-a-millonarios-tras-ser-campeon-con-santa-fe-video-viral-276559"
-    },
-    {
-      "id": "fcc4fd6039088326",
-      "tag": "Partido",
-      "tipo": "noticia",
-      "title": "Emerson Rivaldo, delantero de Santa Fe, lanzó indirecta a Millonarios tras celebrar la estrella: 'Me tocó cambiarme de bando para ser campeón'",
-      "source": "El Tiempo Deportes",
-      "source_handle": "eltiempo.com",
-      "source_type": "prensa",
-      "cred": "media",
-      "date": "Hoy",
-      "time": "17:42",
-      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/emerson-rivaldo-delantero-de-santa-fe-lanzo-indirecta-a-millonarios-tras-celebrar-la-estrella-me-toco-cambiarme-de-bando-para-ser-campeon-3610202"
     },
     {
       "id": "ee7b4cbd7dac5616",
@@ -71,7 +149,7 @@
       "source_handle": "@CasaAzulRadioTV",
       "source_type": "partidario",
       "cred": "media",
-      "date": "Hoy",
+      "date": "Ayer",
       "time": "14:32",
       "url": "https://www.youtube.com/watch?v=vTdVyz-jYf8"
     },
@@ -84,7 +162,7 @@
       "source_handle": "@EduardoLuisOficial",
       "source_type": "periodista",
       "cred": "media",
-      "date": "Hoy",
+      "date": "Ayer",
       "time": "13:08",
       "url": "https://www.youtube.com/watch?v=Z4ybzFKhcsI"
     },
@@ -97,7 +175,7 @@
       "source_handle": "@LosMillonariosNetTV",
       "source_type": "partidario",
       "cred": "media",
-      "date": "Hoy",
+      "date": "Ayer",
       "time": "12:41",
       "url": "https://www.youtube.com/watch?v=rxVwEOaqYSI"
     },
@@ -110,7 +188,7 @@
       "source_handle": "@Las5DeMillos",
       "source_type": "partidario",
       "cred": "media",
-      "date": "Hoy",
+      "date": "Ayer",
       "time": "12:40",
       "url": "https://www.youtube.com/watch?v=JdES9YXusWE"
     },
@@ -123,7 +201,7 @@
       "source_handle": "@NoticiasMillonariosFC",
       "source_type": "partidario",
       "cred": "media",
-      "date": "Hoy",
+      "date": "Ayer",
       "time": "12:30",
       "url": "https://www.youtube.com/watch?v=jQbWEda1Rlo"
     },
@@ -136,7 +214,7 @@
       "source_handle": "primertiempo.co",
       "source_type": "prensa",
       "cred": "media",
-      "date": "Hoy",
+      "date": "Ayer",
       "time": "15:22",
       "url": "https://primertiempo.co/futbol/millonarios-confirma-la-salida-de-julian-angulo-su-quinta-baja/"
     },
@@ -149,7 +227,7 @@
       "source_handle": "primertiempo.co",
       "source_type": "prensa",
       "cred": "media",
-      "date": "Hoy",
+      "date": "Ayer",
       "time": "15:22",
       "url": "https://primertiempo.co/futbol/millonarios-fc-historia-titulos-y-el-camino-del-embajador-en-el-futbol-colombiano/"
     },
@@ -162,129 +240,52 @@
       "source_handle": "elespectador.com",
       "source_type": "prensa",
       "cred": "media",
-      "date": "Hoy",
+      "date": "Ayer",
       "time": "15:22",
       "url": "https://www.elespectador.com/deportes/futbol-colombiano/millonarios/millonarios-sigue-renovando-su-plantilla-confirmo-su-quinta-salida-para-2027/"
-    },
-    {
-      "id": "cc338cf64619513b",
-      "tag": "Mercado",
-      "tipo": "noticia",
-      "title": "Universitario busca el regreso de Rodrigo Ureña y Millonarios habría rechazado oferta",
-      "source": "Futbolred",
-      "source_handle": "futbolred.com",
-      "source_type": "prensa",
-      "cred": "media",
-      "date": "Hoy",
-      "time": "10:04",
-      "url": "https://www.futbolred.com/futbol-colombiano/liga-betplay/universitario-busca-el-regreso-de-rodrigo-urena-y-millonarios-rechaza-la-oferta-inicial-276542"
-    },
-    {
-      "id": "0341f589ede98d75",
-      "tag": "Plantel",
-      "tipo": "noticia",
-      "title": "#TemporadaDeHumo2 | YA ESTÁN LOS NOMBRES Y ES CUESTIÓN DE NEGOCIAR",
-      "source": "Dimension Azul 1946",
-      "source_handle": "@dimensionazul1946",
-      "source_type": "partidario",
-      "cred": "media",
-      "date": "Hoy",
-      "time": "04:30",
-      "url": "https://www.youtube.com/watch?v=XQj65xMVlfs"
-    },
-    {
-      "id": "7f7faca8722c428e",
-      "tag": "Plantel",
-      "tipo": "noticia",
-      "title": "CASA AZUL RADIO: MILLONARIOS: ¿ QUÉ VIENE AHORA? | MUJERES AZULES | EN VIVO",
-      "source": "Casa Azul Radio TV",
-      "source_handle": "@CasaAzulRadioTV",
-      "source_type": "partidario",
-      "cred": "media",
-      "date": "Hoy",
-      "time": "02:10",
-      "url": "https://www.youtube.com/watch?v=SDMWTlnCF2w"
-    },
-    {
-      "id": "157aa90b609faa6a",
-      "tag": "Plantel",
-      "tipo": "noticia",
-      "title": "🦁 ¡SANTA FE, CAMPEÓN ÉPICO! ⭐ La remontada de la estrella 11",
-      "source": "Guillo Arango",
-      "source_handle": "@GuilloArango",
-      "source_type": "periodista",
-      "cred": "media",
-      "date": "Hoy",
-      "time": "01:07",
-      "url": "https://www.youtube.com/shorts/ID4G4qOSqP0"
-    },
-    {
-      "id": "e9c8ea42365398a7",
-      "tag": "Plantel",
-      "tipo": "noticia",
-      "title": "🦁 INDEPENDIENTE SANTA FE: EL CAMPEÓN ÉPICO 🔴 ⭐️⭐️⭐️⭐️⭐️⭐️⭐️⭐️⭐️⭐️⭐️",
-      "source": "Guillo Arango",
-      "source_handle": "@GuilloArango",
-      "source_type": "periodista",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "23:49",
-      "url": "https://www.youtube.com/watch?v=dCDoLJeb1f4"
-    },
-    {
-      "id": "b19de87e89171eac",
-      "tag": "Plantel",
-      "tipo": "noticia",
-      "title": "IND SANTA FE CAMPEÓN DEL FUTBOL COLOMBIANO DE FORMA ÉPICA. MIS RESPETOS LEÓN",
-      "source": "Eduardo Luis",
-      "source_handle": "@EduardoLuisOficial",
-      "source_type": "periodista",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "22:54",
-      "url": "https://www.youtube.com/watch?v=seYPHE8vRZs"
-    },
-    {
-      "id": "6c2453f79ede0518",
-      "tag": "Plantel",
-      "tipo": "noticia",
-      "title": "Rodrigo Ureña: Universitario buscaría negociar con Millonarios",
-      "source": "Primer Tiempo",
-      "source_handle": "primertiempo.co",
-      "source_type": "prensa",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "23:26",
-      "url": "https://primertiempo.co/futbol/rodrigo-urena-universitario-buscaria-negociar-con-millonarios/"
-    },
-    {
-      "id": "dd8a9900f0e341a3",
-      "tag": "Mercado",
-      "tipo": "noticia",
-      "title": "Jesús Rivas: Nacional subiría su oferta, ¿y Millonarios?",
-      "source": "Primer Tiempo",
-      "source_handle": "primertiempo.co",
-      "source_type": "prensa",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "23:26",
-      "url": "https://primertiempo.co/futbol/jesus-rivas-nacional-subiria-su-oferta-y-millonarios/"
-    },
-    {
-      "id": "f71b2e39876a9924",
-      "tag": "Plantel",
-      "tipo": "noticia",
-      "title": "Millonarios y el nuevo plan con David Silva",
-      "source": "Colombia.com",
-      "source_handle": "colombia.com",
-      "source_type": "prensa",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "23:26",
-      "url": "https://www.colombia.com/futbol/liga-colombiana/la-nueva-oferta-que-millonarios-le-haria-a-david-silva-616861"
     }
   ],
   "rumors": [
+    {
+      "tema": "salida-los",
+      "titulo": "Los equipos que quieren a David Silva si se va de Millonarios",
+      "categoria": "Salida",
+      "status": "desarrollo",
+      "score": 62,
+      "first_source": "Colombia.com",
+      "timeline": [
+        {
+          "source": "Colombia.com",
+          "handle": "colombia.com",
+          "tier": 2,
+          "postura": "afirma",
+          "when": "2026-12-18T17:30:21.720522+00:00",
+          "url": "https://www.colombia.com/futbol/liga-colombiana/david-silva-2027-los-dos-equipos-que-lo-quieren-en-la-liga-617194",
+          "is_first": true,
+          "when_label": "Hoy 12:30"
+        }
+      ]
+    },
+    {
+      "tema": "salida-millonarios-confirm-una",
+      "titulo": "Millonarios confirmó una nueva salida de cara a 2027: ya son seis los que se van",
+      "categoria": "Salida",
+      "status": "desarrollo",
+      "score": 62,
+      "first_source": "El Espectador",
+      "timeline": [
+        {
+          "source": "El Espectador",
+          "handle": "elespectador.com",
+          "tier": 2,
+          "postura": "afirma",
+          "when": "2026-12-18T17:30:21.720522+00:00",
+          "url": "https://www.elespectador.com/deportes/futbol-colombiano/millonarios/millonarios-confirmo-una-nueva-salida-de-cara-a-2027-ya-son-seis-los-que-se-van/",
+          "is_first": true,
+          "when_label": "Hoy 12:30"
+        }
+      ]
+    },
     {
       "tema": "interes-ureña",
       "titulo": "La respuesta de Millonarios a oferta por Ureña",
@@ -298,10 +299,30 @@
           "handle": "colombia.com",
           "tier": 2,
           "postura": "afirma",
-          "when": "2026-12-18T03:42:55.524621+00:00",
+          "when": "2026-12-18T17:30:21.720522+00:00",
           "url": "https://www.colombia.com/futbol/liga-colombiana/millonarios-2027-que-le-respondio-a-universitario-por-urena-617178",
           "is_first": true,
-          "when_label": "Hoy 22:42"
+          "when_label": "Hoy 12:30"
+        }
+      ]
+    },
+    {
+      "tema": "interes-juan-pablo-patiño",
+      "titulo": "Millonarios activa su maquinaria: habría enviado oferta por Juan Pablo Patiño",
+      "categoria": "Interes",
+      "status": "desarrollo",
+      "score": 62,
+      "first_source": "Futbolred",
+      "timeline": [
+        {
+          "source": "Futbolred",
+          "handle": "futbolred.com",
+          "tier": 2,
+          "postura": "afirma",
+          "when": "2026-12-18T17:25:58+00:00",
+          "url": "https://www.futbolred.com/futbol-colombiano/liga-betplay/millonarios-formaliza-oferta-por-juan-pablo-patino-para-reforzar-el-lateral-izquierdo-276577",
+          "is_first": true,
+          "when_label": "Hoy 12:25"
         }
       ]
     },
@@ -321,7 +342,7 @@
           "when": "2026-12-17T15:22:00-05:00",
           "url": "https://primertiempo.co/futbol/millonarios-confirma-la-salida-de-julian-angulo-su-quinta-baja/",
           "is_first": true,
-          "when_label": "Hoy 15:22"
+          "when_label": "Ayer 15:22"
         }
       ]
     },
@@ -341,7 +362,7 @@
           "when": "2026-12-17T15:22:00-05:00",
           "url": "https://www.elespectador.com/deportes/futbol-colombiano/millonarios/millonarios-sigue-renovando-su-plantilla-confirmo-su-quinta-salida-para-2027/",
           "is_first": true,
-          "when_label": "Hoy 15:22"
+          "when_label": "Ayer 15:22"
         }
       ]
     },
@@ -361,7 +382,7 @@
           "when": "2026-12-16T23:26:00-05:00",
           "url": "https://primertiempo.co/futbol/rodrigo-urena-universitario-buscaria-negociar-con-millonarios/",
           "is_first": true,
-          "when_label": "Ayer 23:26"
+          "when_label": "16 dic 23:26"
         }
       ]
     },
@@ -501,7 +522,7 @@
           "when": "2026-12-17T17:30:23+00:00",
           "url": "https://www.youtube.com/watch?v=jQbWEda1Rlo",
           "is_first": true,
-          "when_label": "Hoy 12:30"
+          "when_label": "Ayer 12:30"
         }
       ]
     },
@@ -521,7 +542,7 @@
           "when": "2026-12-17T09:30:26+00:00",
           "url": "https://www.youtube.com/watch?v=XQj65xMVlfs",
           "is_first": true,
-          "when_label": "Hoy 04:30"
+          "when_label": "Ayer 04:30"
         }
       ]
     },
@@ -541,7 +562,7 @@
           "when": "2026-12-16T22:15:30+00:00",
           "url": "https://www.youtube.com/watch?v=uV6MTmciL-c",
           "is_first": true,
-          "when_label": "Ayer 17:15"
+          "when_label": "16 dic 17:15"
         }
       ]
     },
@@ -652,7 +673,37 @@
       "name": "Colombia.com",
       "type": "prensa",
       "tier": 2,
-      "n_claims": 2,
+      "n_claims": 3,
+      "hits": 0,
+      "misses": 0,
+      "scoops": 0,
+      "humo": 0,
+      "resolved": 0,
+      "accuracy": null,
+      "humo_rate": 0,
+      "tier_earned": "Sin datos"
+    },
+    {
+      "handle": "elespectador.com",
+      "name": "El Espectador",
+      "type": "prensa",
+      "tier": 2,
+      "n_claims": 3,
+      "hits": 0,
+      "misses": 0,
+      "scoops": 0,
+      "humo": 0,
+      "resolved": 0,
+      "accuracy": null,
+      "humo_rate": 0,
+      "tier_earned": "Sin datos"
+    },
+    {
+      "handle": "futbolred.com",
+      "name": "Futbolred",
+      "type": "prensa",
+      "tier": 2,
+      "n_claims": 1,
       "hits": 0,
       "misses": 0,
       "scoops": 0,
@@ -668,21 +719,6 @@
       "type": "prensa",
       "tier": 2,
       "n_claims": 5,
-      "hits": 0,
-      "misses": 0,
-      "scoops": 0,
-      "humo": 0,
-      "resolved": 0,
-      "accuracy": null,
-      "humo_rate": 0,
-      "tier_earned": "Sin datos"
-    },
-    {
-      "handle": "elespectador.com",
-      "name": "El Espectador",
-      "type": "prensa",
-      "tier": 2,
-      "n_claims": 2,
       "hits": 0,
       "misses": 0,
       "scoops": 0,
