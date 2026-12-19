@@ -1,15 +1,106 @@
 {
-  "generated_at": "2026-12-18T12:30:21.790101-05:00",
-  "shift": "manana",
-  "shift_label": "Edicion Manana",
+  "generated_at": "2026-12-18T22:39:09.240205-05:00",
+  "shift": "tarde",
+  "shift_label": "Edicion Tarde",
   "team": "Millonarios FC",
   "stats": {
-    "items": 18,
-    "sources": 11,
-    "rumors": 21
+    "items": 14,
+    "sources": 8,
+    "rumors": 22
   },
-  "summary": "Se procesaron 18 publicaciones de 11 fuentes en las ultimas horas sobre Millonarios FC. Lo mas reciente: Los equipos que quieren a David Silva si se va de Millonarios; Millonarios confirmó una nueva salida de cara a 2027: ya son seis los que se van; La respuesta de Millonarios a oferta por Ureña.",
+  "summary": "Se procesaron 14 publicaciones de 8 fuentes en las ultimas horas sobre Millonarios FC. Lo mas reciente: Este es el equipo que quiere sacar a Leo Castro de Millonarios; Émerson Rivaldo se disculpa con la hinchada de Millonarios tras polémica celebración; Rivaldo Rodríguez salió a pedir perdón a la hinchada de Millonarios tras su frase en la celebración en la estrella 11 de Santa Fe.",
   "items": [
+    {
+      "id": "f0f529101d739457",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "Este es el equipo que quiere sacar a Leo Castro de Millonarios",
+      "source": "Colombia.com",
+      "source_handle": "colombia.com",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "22:39",
+      "url": "https://www.colombia.com/futbol/liga-colombiana/leonardo-castro-podria-salir-de-millonarios-hacia-universitario-617358"
+    },
+    {
+      "id": "6d682158e6718185",
+      "tag": "Partido",
+      "tipo": "noticia",
+      "title": "Émerson Rivaldo se disculpa con la hinchada de Millonarios tras polémica celebración",
+      "source": "Futbolred",
+      "source_handle": "futbolred.com",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "21:03",
+      "url": "https://www.futbolred.com/futbol-colombiano/liga-betplay/emerson-rivaldo-se-disculpa-con-la-hinchada-de-millonarios-tras-polemica-celebracion-276602"
+    },
+    {
+      "id": "93c6dfd505fc726e",
+      "tag": "Partido",
+      "tipo": "noticia",
+      "title": "Rivaldo Rodríguez salió a pedir perdón a la hinchada de Millonarios tras su frase en la celebración en la estrella 11 de Santa Fe",
+      "source": "El Tiempo Deportes",
+      "source_handle": "eltiempo.com",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "20:25",
+      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/rivaldo-rodriguez-salio-a-pedir-perdon-a-la-hinchada-de-millonarios-tras-su-frase-en-la-celebracion-en-la-estrella-11-de-santa-fe-3610558"
+    },
+    {
+      "id": "cc708f183713ef01",
+      "tag": "Partido",
+      "tipo": "noticia",
+      "title": "'Shirra' Mosquera se unió a Emerson Rivaldo tras polémico comentario sobre Millonarios",
+      "source": "Futbolred",
+      "source_handle": "futbolred.com",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "15:42",
+      "url": "https://www.futbolred.com/futbol-colombiano/liga-betplay/edwin-shirra-mosquera-respaldo-polemico-comentario-de-emerson-rivaldo-sobre-millonarios-276589"
+    },
+    {
+      "id": "abbb89e90511a8f2",
+      "tag": "Mercado",
+      "tipo": "noticia",
+      "title": "Millonarios OFERTÓ por ESTE REFUERZO | Mosquera ¿RENOVARÁ? | FICHAJES Y SALIDAS 2027",
+      "source": "Noticias Millonarios FC",
+      "source_handle": "@NoticiasMillonariosFC",
+      "source_type": "partidario",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "13:29",
+      "url": "https://www.youtube.com/watch?v=MdJ7SNFi1zc"
+    },
+    {
+      "id": "2df0bec9547c7c96",
+      "tag": "Mercado",
+      "tipo": "noticia",
+      "title": "🚨 ONCE-AMÉRICA, POR LA COPA ¿HABRÁ REMONTADA? NACIONAL: LISTOS 2 REFUERZOS | EQUIPO IDEAL DEL 2026",
+      "source": "Eduardo Luis",
+      "source_handle": "@EduardoLuisOficial",
+      "source_type": "periodista",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "13:06",
+      "url": "https://www.youtube.com/watch?v=gEIN3JJxItU"
+    },
+    {
+      "id": "296de98e6a8153e5",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "Millonarios 2027: Juan Carlos Pereira se va y otro jugador seguiría sus pasos",
+      "source": "Colombia.com",
+      "source_handle": "colombia.com",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "17:27",
+      "url": "https://www.colombia.com/futbol/liga-colombiana/millonarios-2027-juan-carlos-pereira-se-va-y-la-otra-salida-617254"
+    },
     {
       "id": "92af12033797652d",
       "tag": "Plantel",
@@ -20,7 +111,7 @@
       "source_type": "prensa",
       "cred": "media",
       "date": "Hoy",
-      "time": "12:30",
+      "time": "17:27",
       "url": "https://www.colombia.com/futbol/liga-colombiana/david-silva-2027-los-dos-equipos-que-lo-quieren-en-la-liga-617194"
     },
     {
@@ -33,7 +124,7 @@
       "source_type": "prensa",
       "cred": "media",
       "date": "Hoy",
-      "time": "12:30",
+      "time": "17:27",
       "url": "https://www.elespectador.com/deportes/futbol-colombiano/millonarios/millonarios-confirmo-una-nueva-salida-de-cara-a-2027-ya-son-seis-los-que-se-van/"
     },
     {
@@ -46,7 +137,7 @@
       "source_type": "prensa",
       "cred": "media",
       "date": "Hoy",
-      "time": "12:30",
+      "time": "17:27",
       "url": "https://www.colombia.com/futbol/liga-colombiana/millonarios-2027-que-le-respondio-a-universitario-por-urena-617178"
     },
     {
@@ -59,7 +150,7 @@
       "source_type": "prensa",
       "cred": "media",
       "date": "Hoy",
-      "time": "12:30",
+      "time": "17:27",
       "url": "https://www.colombia.com/futbol/liga-colombiana/emerson-rivaldo-se-burlo-de-millonarios-tras-titulo-con-santa-fe-617160"
     },
     {
@@ -76,19 +167,6 @@
       "url": "https://www.futbolred.com/futbol-colombiano/liga-betplay/millonarios-formaliza-oferta-por-juan-pablo-patino-para-reforzar-el-lateral-izquierdo-276577"
     },
     {
-      "id": "9d59a212216b9cbb",
-      "tag": "Mercado",
-      "tipo": "noticia",
-      "title": "Millonarios se empieza a mover en el mercado: busca a Juan Pablo Patiño para el lateral izquerdo y ya habría oferta",
-      "source": "El Tiempo Deportes",
-      "source_handle": "eltiempo.com",
-      "source_type": "prensa",
-      "cred": "media",
-      "date": "Hoy",
-      "time": "12:20",
-      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/millonarios-se-empieza-a-mover-en-el-mercado-busca-a-juan-pablo-patino-para-el-lateral-izquerdo-y-ya-habria-oferta-3610408"
-    },
-    {
       "id": "5443ffb9d16ca4a6",
       "tag": "Plantel",
       "tipo": "noticia",
@@ -102,19 +180,6 @@
       "url": "https://www.youtube.com/watch?v=zWQkSwz7FH0"
     },
     {
-      "id": "2df0bec9547c7c96",
-      "tag": "Mercado",
-      "tipo": "noticia",
-      "title": "🚨 ONCE-AMÉRICA, POR LA COPA ¿HABRÁ REMONTADA? NACIONAL: LISTOS 2 REFUERZOS | EQUIPO IDEAL DEL 2026",
-      "source": "Eduardo Luis",
-      "source_handle": "@EduardoLuisOficial",
-      "source_type": "periodista",
-      "cred": "media",
-      "date": "Hoy",
-      "time": "10:59",
-      "url": "https://www.youtube.com/watch?v=gEIN3JJxItU"
-    },
-    {
       "id": "34db8f42a8a96b0e",
       "tag": "Partido",
       "tipo": "noticia",
@@ -126,123 +191,6 @@
       "date": "Hoy",
       "time": "00:53",
       "url": "https://www.youtube.com/watch?v=D2gcMyzF4gA"
-    },
-    {
-      "id": "598742a6e838724f",
-      "tag": "Partido",
-      "tipo": "noticia",
-      "title": "Emerson Rivaldo le cobró a Millonarios: dardo en plena fiesta de Santa Fe",
-      "source": "Futbolred",
-      "source_handle": "futbolred.com",
-      "source_type": "prensa",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "17:47",
-      "url": "https://www.futbolred.com/futbol-colombiano/liga-betplay/emerson-rivaldo-rodriguez-lanzo-dardo-a-millonarios-tras-ser-campeon-con-santa-fe-video-viral-276559"
-    },
-    {
-      "id": "ee7b4cbd7dac5616",
-      "tag": "Plantel",
-      "tipo": "noticia",
-      "title": "EN VIVO: MILLONARIOS: ¿UREÑA SE VA? | CONTINÚA LA TEMPORADA DE HUMO",
-      "source": "Casa Azul Radio TV",
-      "source_handle": "@CasaAzulRadioTV",
-      "source_type": "partidario",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "14:32",
-      "url": "https://www.youtube.com/watch?v=vTdVyz-jYf8"
-    },
-    {
-      "id": "71083ce6abcadc40",
-      "tag": "Partido",
-      "tipo": "noticia",
-      "title": "🏆CAMPEÓN SANTA FE! LA REMONTADA DE TODOS LOS TIEMPOS: 3 GOLES EN 45 MIN. LISTAS LAS LLAVES DE COPAS",
-      "source": "Eduardo Luis",
-      "source_handle": "@EduardoLuisOficial",
-      "source_type": "periodista",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "13:08",
-      "url": "https://www.youtube.com/watch?v=Z4ybzFKhcsI"
-    },
-    {
-      "id": "70ce3ea3c5e6f056",
-      "tag": "Mercado",
-      "tipo": "noticia",
-      "title": "TEMPORARA DE HUMO MILLONARIOS 2027-1 No 1: comienza la busqueda de refuerzos, solo sirve ser campeón",
-      "source": "Los Millonarios .NET TV",
-      "source_handle": "@LosMillonariosNetTV",
-      "source_type": "partidario",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "12:41",
-      "url": "https://www.youtube.com/watch?v=rxVwEOaqYSI"
-    },
-    {
-      "id": "8cb6b22447b630d4",
-      "tag": "Mercado",
-      "tipo": "noticia",
-      "title": "TEMPORARA DE HUMO MILLONARIOS 2027-1 No 1: comienza la busqueda de refuerzos, solo sirve ser campeón",
-      "source": "Las 5 de Millos",
-      "source_handle": "@Las5DeMillos",
-      "source_type": "partidario",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "12:40",
-      "url": "https://www.youtube.com/watch?v=JdES9YXusWE"
-    },
-    {
-      "id": "723e88ce0a78a098",
-      "tag": "Mercado",
-      "tipo": "noticia",
-      "title": "Rodrigo Ureña SE VA DE MILLONARIOS? | El NUEVO REFUERZO que quiere | FICHAJES Y SALIDAS 2027",
-      "source": "Noticias Millonarios FC",
-      "source_handle": "@NoticiasMillonariosFC",
-      "source_type": "partidario",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "12:30",
-      "url": "https://www.youtube.com/watch?v=jQbWEda1Rlo"
-    },
-    {
-      "id": "94eebd00101069cb",
-      "tag": "Mercado",
-      "tipo": "noticia",
-      "title": "Millonarios confirma la salida de Julián Angulo, su quinta baja",
-      "source": "Primer Tiempo",
-      "source_handle": "primertiempo.co",
-      "source_type": "prensa",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "15:22",
-      "url": "https://primertiempo.co/futbol/millonarios-confirma-la-salida-de-julian-angulo-su-quinta-baja/"
-    },
-    {
-      "id": "1a97bdde7af032f7",
-      "tag": "Lesiones",
-      "tipo": "noticia",
-      "title": "Millonarios FC: historia, títulos y el camino del Embajador en el fútbol colombiano",
-      "source": "Primer Tiempo",
-      "source_handle": "primertiempo.co",
-      "source_type": "prensa",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "15:22",
-      "url": "https://primertiempo.co/futbol/millonarios-fc-historia-titulos-y-el-camino-del-embajador-en-el-futbol-colombiano/"
-    },
-    {
-      "id": "8073298af5ad7e4f",
-      "tag": "Mercado",
-      "tipo": "noticia",
-      "title": "Millonarios sigue renovando su plantilla: confirmó su quinta salida para 2027",
-      "source": "El Espectador",
-      "source_handle": "elespectador.com",
-      "source_type": "prensa",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "15:22",
-      "url": "https://www.elespectador.com/deportes/futbol-colombiano/millonarios/millonarios-sigue-renovando-su-plantilla-confirmo-su-quinta-salida-para-2027/"
     }
   ],
   "rumors": [
@@ -259,10 +207,10 @@
           "handle": "colombia.com",
           "tier": 2,
           "postura": "afirma",
-          "when": "2026-12-18T17:30:21.720522+00:00",
+          "when": "2026-12-18T17:27:00-05:00",
           "url": "https://www.colombia.com/futbol/liga-colombiana/david-silva-2027-los-dos-equipos-que-lo-quieren-en-la-liga-617194",
           "is_first": true,
-          "when_label": "Hoy 12:30"
+          "when_label": "Hoy 17:27"
         }
       ]
     },
@@ -279,10 +227,10 @@
           "handle": "elespectador.com",
           "tier": 2,
           "postura": "afirma",
-          "when": "2026-12-18T17:30:21.720522+00:00",
+          "when": "2026-12-18T17:27:00-05:00",
           "url": "https://www.elespectador.com/deportes/futbol-colombiano/millonarios/millonarios-confirmo-una-nueva-salida-de-cara-a-2027-ya-son-seis-los-que-se-van/",
           "is_first": true,
-          "when_label": "Hoy 12:30"
+          "when_label": "Hoy 17:27"
         }
       ]
     },
@@ -299,10 +247,10 @@
           "handle": "colombia.com",
           "tier": 2,
           "postura": "afirma",
-          "when": "2026-12-18T17:30:21.720522+00:00",
+          "when": "2026-12-18T17:27:00-05:00",
           "url": "https://www.colombia.com/futbol/liga-colombiana/millonarios-2027-que-le-respondio-a-universitario-por-urena-617178",
           "is_first": true,
-          "when_label": "Hoy 12:30"
+          "when_label": "Hoy 17:27"
         }
       ]
     },
@@ -503,6 +451,26 @@
           "url": "https://www.elcolombiano.com/deportes/futbol/rafael-dudamel-se-despide-tecnico-deportivo-cali-2027-empate-millonarios-MG44609104",
           "is_first": true,
           "when_label": "9 dic 19:36"
+        }
+      ]
+    },
+    {
+      "tema": "renovacion-mosquera",
+      "titulo": "Millonarios OFERTÓ por ESTE REFUERZO | Mosquera ¿RENOVARÁ? | FICHAJES Y SALIDAS 2027",
+      "categoria": "Renovacion",
+      "status": "desarrollo",
+      "score": 35,
+      "first_source": "Noticias Millonarios FC",
+      "timeline": [
+        {
+          "source": "Noticias Millonarios FC",
+          "handle": "@NoticiasMillonariosFC",
+          "tier": 3,
+          "postura": "afirma",
+          "when": "2026-12-18T18:29:06+00:00",
+          "url": "https://www.youtube.com/watch?v=MdJ7SNFi1zc",
+          "is_first": true,
+          "when_label": "Hoy 13:29"
         }
       ]
     },
@@ -748,7 +716,7 @@
       "name": "Noticias Millonarios FC",
       "type": "partidario",
       "tier": 3,
-      "n_claims": 6,
+      "n_claims": 7,
       "hits": 0,
       "misses": 0,
       "scoops": 0,
