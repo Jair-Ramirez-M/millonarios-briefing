@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-18T22:39:09.240205-05:00",
-  "shift": "tarde",
-  "shift_label": "Edicion Tarde",
+  "generated_at": "2026-12-19T11:42:26.126349-05:00",
+  "shift": "manana",
+  "shift_label": "Edicion Manana",
   "team": "Millonarios FC",
   "stats": {
-    "items": 14,
-    "sources": 8,
+    "items": 12,
+    "sources": 6,
     "rumors": 22
   },
-  "summary": "Se procesaron 14 publicaciones de 8 fuentes en las ultimas horas sobre Millonarios FC. Lo mas reciente: Este es el equipo que quiere sacar a Leo Castro de Millonarios; Émerson Rivaldo se disculpa con la hinchada de Millonarios tras polémica celebración; Rivaldo Rodríguez salió a pedir perdón a la hinchada de Millonarios tras su frase en la celebración en la estrella 11 de Santa Fe.",
+  "summary": "Se procesaron 12 publicaciones de 6 fuentes en las ultimas horas sobre Millonarios FC. Lo mas reciente: Este es el equipo que quiere sacar a Leo Castro de Millonarios; Émerson Rivaldo se disculpa con la hinchada de Millonarios tras polémica celebración; CASA AZUL RADIO TV: MILLONARIOS CIERRA EL AÑO - ÚLTIMO PROGRAMA DEL AÑO 2026 - VIERNES DE OYENTES.",
   "items": [
     {
       "id": "f0f529101d739457",
@@ -20,7 +20,7 @@
       "source_type": "prensa",
       "cred": "media",
       "date": "Hoy",
-      "time": "22:39",
+      "time": "11:42",
       "url": "https://www.colombia.com/futbol/liga-colombiana/leonardo-castro-podria-salir-de-millonarios-hacia-universitario-617358"
     },
     {
@@ -33,21 +33,21 @@
       "source_type": "prensa",
       "cred": "media",
       "date": "Hoy",
-      "time": "21:03",
+      "time": "07:24",
       "url": "https://www.futbolred.com/futbol-colombiano/liga-betplay/emerson-rivaldo-se-disculpa-con-la-hinchada-de-millonarios-tras-polemica-celebracion-276602"
     },
     {
-      "id": "93c6dfd505fc726e",
-      "tag": "Partido",
+      "id": "5443ffb9d16ca4a6",
+      "tag": "Plantel",
       "tipo": "noticia",
-      "title": "Rivaldo Rodríguez salió a pedir perdón a la hinchada de Millonarios tras su frase en la celebración en la estrella 11 de Santa Fe",
-      "source": "El Tiempo Deportes",
-      "source_handle": "eltiempo.com",
-      "source_type": "prensa",
+      "title": "CASA AZUL RADIO TV: MILLONARIOS CIERRA EL AÑO - ÚLTIMO PROGRAMA DEL AÑO 2026 - VIERNES DE OYENTES",
+      "source": "Casa Azul Radio TV",
+      "source_handle": "@CasaAzulRadioTV",
+      "source_type": "partidario",
       "cred": "media",
       "date": "Hoy",
-      "time": "20:25",
-      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/rivaldo-rodriguez-salio-a-pedir-perdon-a-la-hinchada-de-millonarios-tras-su-frase-en-la-celebracion-en-la-estrella-11-de-santa-fe-3610558"
+      "time": "02:06",
+      "url": "https://www.youtube.com/watch?v=zWQkSwz7FH0"
     },
     {
       "id": "cc708f183713ef01",
@@ -58,7 +58,7 @@
       "source_handle": "futbolred.com",
       "source_type": "prensa",
       "cred": "media",
-      "date": "Hoy",
+      "date": "Ayer",
       "time": "15:42",
       "url": "https://www.futbolred.com/futbol-colombiano/liga-betplay/edwin-shirra-mosquera-respaldo-polemico-comentario-de-emerson-rivaldo-sobre-millonarios-276589"
     },
@@ -71,7 +71,7 @@
       "source_handle": "@NoticiasMillonariosFC",
       "source_type": "partidario",
       "cred": "media",
-      "date": "Hoy",
+      "date": "Ayer",
       "time": "13:29",
       "url": "https://www.youtube.com/watch?v=MdJ7SNFi1zc"
     },
@@ -84,7 +84,7 @@
       "source_handle": "@EduardoLuisOficial",
       "source_type": "periodista",
       "cred": "media",
-      "date": "Hoy",
+      "date": "Ayer",
       "time": "13:06",
       "url": "https://www.youtube.com/watch?v=gEIN3JJxItU"
     },
@@ -97,7 +97,7 @@
       "source_handle": "colombia.com",
       "source_type": "prensa",
       "cred": "media",
-      "date": "Hoy",
+      "date": "Ayer",
       "time": "17:27",
       "url": "https://www.colombia.com/futbol/liga-colombiana/millonarios-2027-juan-carlos-pereira-se-va-y-la-otra-salida-617254"
     },
@@ -110,7 +110,7 @@
       "source_handle": "colombia.com",
       "source_type": "prensa",
       "cred": "media",
-      "date": "Hoy",
+      "date": "Ayer",
       "time": "17:27",
       "url": "https://www.colombia.com/futbol/liga-colombiana/david-silva-2027-los-dos-equipos-que-lo-quieren-en-la-liga-617194"
     },
@@ -123,7 +123,7 @@
       "source_handle": "elespectador.com",
       "source_type": "prensa",
       "cred": "media",
-      "date": "Hoy",
+      "date": "Ayer",
       "time": "17:27",
       "url": "https://www.elespectador.com/deportes/futbol-colombiano/millonarios/millonarios-confirmo-una-nueva-salida-de-cara-a-2027-ya-son-seis-los-que-se-van/"
     },
@@ -136,7 +136,7 @@
       "source_handle": "colombia.com",
       "source_type": "prensa",
       "cred": "media",
-      "date": "Hoy",
+      "date": "Ayer",
       "time": "17:27",
       "url": "https://www.colombia.com/futbol/liga-colombiana/millonarios-2027-que-le-respondio-a-universitario-por-urena-617178"
     },
@@ -149,7 +149,7 @@
       "source_handle": "colombia.com",
       "source_type": "prensa",
       "cred": "media",
-      "date": "Hoy",
+      "date": "Ayer",
       "time": "17:27",
       "url": "https://www.colombia.com/futbol/liga-colombiana/emerson-rivaldo-se-burlo-de-millonarios-tras-titulo-con-santa-fe-617160"
     },
@@ -162,35 +162,9 @@
       "source_handle": "futbolred.com",
       "source_type": "prensa",
       "cred": "media",
-      "date": "Hoy",
+      "date": "Ayer",
       "time": "12:25",
       "url": "https://www.futbolred.com/futbol-colombiano/liga-betplay/millonarios-formaliza-oferta-por-juan-pablo-patino-para-reforzar-el-lateral-izquierdo-276577"
-    },
-    {
-      "id": "5443ffb9d16ca4a6",
-      "tag": "Plantel",
-      "tipo": "noticia",
-      "title": "CASA AZUL RADIO TV: MILLONARIOS CIERRA EL AÑO - ÚLTIMO PROGRAMA DEL AÑO 2026 - VIERNES DE OYENTES",
-      "source": "Casa Azul Radio TV",
-      "source_handle": "@CasaAzulRadioTV",
-      "source_type": "partidario",
-      "cred": "media",
-      "date": "Hoy",
-      "time": "11:09",
-      "url": "https://www.youtube.com/watch?v=zWQkSwz7FH0"
-    },
-    {
-      "id": "34db8f42a8a96b0e",
-      "tag": "Partido",
-      "tipo": "noticia",
-      "title": "🏆 LIBERTADORES 2027 | Así son los rivales de Atl Nacional y América: Sport Huancayo 🇵🇪 y Coquimbo 🇨🇱",
-      "source": "Guillo Arango",
-      "source_handle": "@GuilloArango",
-      "source_type": "periodista",
-      "cred": "media",
-      "date": "Hoy",
-      "time": "00:53",
-      "url": "https://www.youtube.com/watch?v=D2gcMyzF4gA"
     }
   ],
   "rumors": [
@@ -210,7 +184,7 @@
           "when": "2026-12-18T17:27:00-05:00",
           "url": "https://www.colombia.com/futbol/liga-colombiana/david-silva-2027-los-dos-equipos-que-lo-quieren-en-la-liga-617194",
           "is_first": true,
-          "when_label": "Hoy 17:27"
+          "when_label": "Ayer 17:27"
         }
       ]
     },
@@ -230,7 +204,7 @@
           "when": "2026-12-18T17:27:00-05:00",
           "url": "https://www.elespectador.com/deportes/futbol-colombiano/millonarios/millonarios-confirmo-una-nueva-salida-de-cara-a-2027-ya-son-seis-los-que-se-van/",
           "is_first": true,
-          "when_label": "Hoy 17:27"
+          "when_label": "Ayer 17:27"
         }
       ]
     },
@@ -250,7 +224,7 @@
           "when": "2026-12-18T17:27:00-05:00",
           "url": "https://www.colombia.com/futbol/liga-colombiana/millonarios-2027-que-le-respondio-a-universitario-por-urena-617178",
           "is_first": true,
-          "when_label": "Hoy 17:27"
+          "when_label": "Ayer 17:27"
         }
       ]
     },
@@ -270,7 +244,7 @@
           "when": "2026-12-18T17:25:58+00:00",
           "url": "https://www.futbolred.com/futbol-colombiano/liga-betplay/millonarios-formaliza-oferta-por-juan-pablo-patino-para-reforzar-el-lateral-izquierdo-276577",
           "is_first": true,
-          "when_label": "Hoy 12:25"
+          "when_label": "Ayer 12:25"
         }
       ]
     },
@@ -290,7 +264,7 @@
           "when": "2026-12-17T15:22:00-05:00",
           "url": "https://primertiempo.co/futbol/millonarios-confirma-la-salida-de-julian-angulo-su-quinta-baja/",
           "is_first": true,
-          "when_label": "Ayer 15:22"
+          "when_label": "17 dic 15:22"
         }
       ]
     },
@@ -310,7 +284,7 @@
           "when": "2026-12-17T15:22:00-05:00",
           "url": "https://www.elespectador.com/deportes/futbol-colombiano/millonarios/millonarios-sigue-renovando-su-plantilla-confirmo-su-quinta-salida-para-2027/",
           "is_first": true,
-          "when_label": "Ayer 15:22"
+          "when_label": "17 dic 15:22"
         }
       ]
     },
@@ -470,7 +444,7 @@
           "when": "2026-12-18T18:29:06+00:00",
           "url": "https://www.youtube.com/watch?v=MdJ7SNFi1zc",
           "is_first": true,
-          "when_label": "Hoy 13:29"
+          "when_label": "Ayer 13:29"
         }
       ]
     },
@@ -490,7 +464,7 @@
           "when": "2026-12-17T17:30:23+00:00",
           "url": "https://www.youtube.com/watch?v=jQbWEda1Rlo",
           "is_first": true,
-          "when_label": "Ayer 12:30"
+          "when_label": "17 dic 12:30"
         }
       ]
     },
@@ -510,7 +484,7 @@
           "when": "2026-12-17T09:30:26+00:00",
           "url": "https://www.youtube.com/watch?v=XQj65xMVlfs",
           "is_first": true,
-          "when_label": "Ayer 04:30"
+          "when_label": "17 dic 04:30"
         }
       ]
     },
