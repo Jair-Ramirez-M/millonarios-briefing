@@ -1,15 +1,132 @@
 {
-  "generated_at": "2026-12-19T11:42:26.126349-05:00",
-  "shift": "manana",
-  "shift_label": "Edicion Manana",
+  "generated_at": "2026-12-19T22:23:15.768784-05:00",
+  "shift": "tarde",
+  "shift_label": "Edicion Tarde",
   "team": "Millonarios FC",
   "stats": {
     "items": 12,
-    "sources": 6,
-    "rumors": 22
+    "sources": 7,
+    "rumors": 20
   },
-  "summary": "Se procesaron 12 publicaciones de 6 fuentes en las ultimas horas sobre Millonarios FC. Lo mas reciente: Este es el equipo que quiere sacar a Leo Castro de Millonarios; Émerson Rivaldo se disculpa con la hinchada de Millonarios tras polémica celebración; CASA AZUL RADIO TV: MILLONARIOS CIERRA EL AÑO - ÚLTIMO PROGRAMA DEL AÑO 2026 - VIERNES DE OYENTES.",
+  "summary": "Se procesaron 12 publicaciones de 8 fuentes en las ultimas horas sobre Millonarios FC. Lo mas reciente: Rodrigo Contreras se fue de Colombia y hay preocupación en Millonarios; Rodrigo Ureña en Millonarios: Gamero aclaró qué hablaron; Nacional de Uruguay rechaza la primera oferta de Millonarios por Juan Pablo Patiño.",
   "items": [
+    {
+      "id": "7d03d86eaf90f5c9",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "Rodrigo Contreras se fue de Colombia y hay preocupación en Millonarios",
+      "source": "Colombia.com",
+      "source_handle": "colombia.com",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "22:23",
+      "url": "https://www.colombia.com/futbol/liga-colombiana/rodrigo-contreras-se-fue-de-colombia-sin-renovar-con-millonarios-617464"
+    },
+    {
+      "id": "543fc10511aa72dc",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "Rodrigo Ureña en Millonarios: Gamero aclaró qué hablaron",
+      "source": "Primer Tiempo",
+      "source_handle": "primertiempo.co",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "22:23",
+      "url": "https://primertiempo.co/futbol/rodrigo-urena-en-millonarios-gamero-aclaro-que-hablaron/"
+    },
+    {
+      "id": "1b3eade6886e18c4",
+      "tag": "Mercado",
+      "tipo": "noticia",
+      "title": "Nacional de Uruguay rechaza la primera oferta de Millonarios por Juan Pablo Patiño",
+      "source": "Primer Tiempo",
+      "source_handle": "primertiempo.co",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "22:23",
+      "url": "https://primertiempo.co/futbol/nacional-de-uruguay-rechaza-la-primera-oferta-de-millonarios-por-juan-pablo-patino/"
+    },
+    {
+      "id": "1e80ab71a85ab089",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "ONCE CALDAS GRAN CAMPEÓN DE LA COPA CON JERARQUÍA. AMÉRICA DEFRAUDANTE HOY",
+      "source": "Eduardo Luis",
+      "source_handle": "@EduardoLuisOficial",
+      "source_type": "periodista",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "21:16",
+      "url": "https://www.youtube.com/watch?v=FvtOZXg2gfY"
+    },
+    {
+      "id": "1954bd67a49db4ca",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "⚪️🟢 ¡ONCE CALDAS CAMPEÓN! ¡FIN A 16 AÑOS DE SEQUÍA!",
+      "source": "Guillo Arango",
+      "source_handle": "@GuilloArango",
+      "source_type": "periodista",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "21:08",
+      "url": "https://www.youtube.com/watch?v=AKR1tfstt6E"
+    },
+    {
+      "id": "cfd8d10156add561",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "Emerson Rodríguez pidió disculpas a Millonarios por su polémica celebración del título",
+      "source": "El Espectador",
+      "source_handle": "elespectador.com",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "22:30",
+      "url": "https://www.elespectador.com/deportes/futbol-colombiano/emerson-rodriguez-pidio-disculpas-a-millonarios-por-su-polemica-celebracion-del-titulo/"
+    },
+    {
+      "id": "fb9edad36e40a7a4",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "Emerson Rodríguez le pidió disculpas a la hinchada de Millonarios",
+      "source": "Primer Tiempo",
+      "source_handle": "primertiempo.co",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "22:30",
+      "url": "https://primertiempo.co/futbol/emerson-rodriguez-le-pidio-disculpas-a-la-hinchada-de-millonarios/"
+    },
+    {
+      "id": "3c62f4eeaeff8f36",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "Emerson se disculpa con Millonarios",
+      "source": "El Espectador",
+      "source_handle": "colombia.as.com",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "22:30",
+      "url": "https://colombia.as.com/futbol/emerson-se-disculpa-con-millonarios-me-deje-llevar-por-la-emocion-del-momento-f202612-n/"
+    },
+    {
+      "id": "8bc49463cb16a18a",
+      "tag": "Mercado",
+      "tipo": "noticia",
+      "title": "Millonarios ya tendría a su primer refuerzo: hay una oferta formal",
+      "source": "Colombia.com",
+      "source_handle": "colombia.com",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "22:30",
+      "url": "https://www.colombia.com/futbol/futbol-colombiano/millonarios-juan-pablo-patino-llegaria-a-prestamo-para-2027-617410"
+    },
     {
       "id": "f0f529101d739457",
       "tag": "Plantel",
@@ -20,7 +137,7 @@
       "source_type": "prensa",
       "cred": "media",
       "date": "Hoy",
-      "time": "11:42",
+      "time": "22:30",
       "url": "https://www.colombia.com/futbol/liga-colombiana/leonardo-castro-podria-salir-de-millonarios-hacia-universitario-617358"
     },
     {
@@ -48,123 +165,6 @@
       "date": "Hoy",
       "time": "02:06",
       "url": "https://www.youtube.com/watch?v=zWQkSwz7FH0"
-    },
-    {
-      "id": "cc708f183713ef01",
-      "tag": "Partido",
-      "tipo": "noticia",
-      "title": "'Shirra' Mosquera se unió a Emerson Rivaldo tras polémico comentario sobre Millonarios",
-      "source": "Futbolred",
-      "source_handle": "futbolred.com",
-      "source_type": "prensa",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "15:42",
-      "url": "https://www.futbolred.com/futbol-colombiano/liga-betplay/edwin-shirra-mosquera-respaldo-polemico-comentario-de-emerson-rivaldo-sobre-millonarios-276589"
-    },
-    {
-      "id": "abbb89e90511a8f2",
-      "tag": "Mercado",
-      "tipo": "noticia",
-      "title": "Millonarios OFERTÓ por ESTE REFUERZO | Mosquera ¿RENOVARÁ? | FICHAJES Y SALIDAS 2027",
-      "source": "Noticias Millonarios FC",
-      "source_handle": "@NoticiasMillonariosFC",
-      "source_type": "partidario",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "13:29",
-      "url": "https://www.youtube.com/watch?v=MdJ7SNFi1zc"
-    },
-    {
-      "id": "2df0bec9547c7c96",
-      "tag": "Mercado",
-      "tipo": "noticia",
-      "title": "🚨 ONCE-AMÉRICA, POR LA COPA ¿HABRÁ REMONTADA? NACIONAL: LISTOS 2 REFUERZOS | EQUIPO IDEAL DEL 2026",
-      "source": "Eduardo Luis",
-      "source_handle": "@EduardoLuisOficial",
-      "source_type": "periodista",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "13:06",
-      "url": "https://www.youtube.com/watch?v=gEIN3JJxItU"
-    },
-    {
-      "id": "296de98e6a8153e5",
-      "tag": "Plantel",
-      "tipo": "noticia",
-      "title": "Millonarios 2027: Juan Carlos Pereira se va y otro jugador seguiría sus pasos",
-      "source": "Colombia.com",
-      "source_handle": "colombia.com",
-      "source_type": "prensa",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "17:27",
-      "url": "https://www.colombia.com/futbol/liga-colombiana/millonarios-2027-juan-carlos-pereira-se-va-y-la-otra-salida-617254"
-    },
-    {
-      "id": "92af12033797652d",
-      "tag": "Plantel",
-      "tipo": "noticia",
-      "title": "Los equipos que quieren a David Silva si se va de Millonarios",
-      "source": "Colombia.com",
-      "source_handle": "colombia.com",
-      "source_type": "prensa",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "17:27",
-      "url": "https://www.colombia.com/futbol/liga-colombiana/david-silva-2027-los-dos-equipos-que-lo-quieren-en-la-liga-617194"
-    },
-    {
-      "id": "4a44f6d5dfd8150a",
-      "tag": "Mercado",
-      "tipo": "noticia",
-      "title": "Millonarios confirmó una nueva salida de cara a 2027: ya son seis los que se van",
-      "source": "El Espectador",
-      "source_handle": "elespectador.com",
-      "source_type": "prensa",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "17:27",
-      "url": "https://www.elespectador.com/deportes/futbol-colombiano/millonarios/millonarios-confirmo-una-nueva-salida-de-cara-a-2027-ya-son-seis-los-que-se-van/"
-    },
-    {
-      "id": "4f431af39f115c60",
-      "tag": "Mercado",
-      "tipo": "noticia",
-      "title": "La respuesta de Millonarios a oferta por Ureña",
-      "source": "Colombia.com",
-      "source_handle": "colombia.com",
-      "source_type": "prensa",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "17:27",
-      "url": "https://www.colombia.com/futbol/liga-colombiana/millonarios-2027-que-le-respondio-a-universitario-por-urena-617178"
-    },
-    {
-      "id": "5200fb649553bcbd",
-      "tag": "Plantel",
-      "tipo": "noticia",
-      "title": "El campeón con Santa Fe que se burló de Millonarios",
-      "source": "Colombia.com",
-      "source_handle": "colombia.com",
-      "source_type": "prensa",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "17:27",
-      "url": "https://www.colombia.com/futbol/liga-colombiana/emerson-rivaldo-se-burlo-de-millonarios-tras-titulo-con-santa-fe-617160"
-    },
-    {
-      "id": "a30864ea624ccb4c",
-      "tag": "Mercado",
-      "tipo": "noticia",
-      "title": "Millonarios activa su maquinaria: habría enviado oferta por Juan Pablo Patiño",
-      "source": "Futbolred",
-      "source_handle": "futbolred.com",
-      "source_type": "prensa",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "12:25",
-      "url": "https://www.futbolred.com/futbol-colombiano/liga-betplay/millonarios-formaliza-oferta-por-juan-pablo-patino-para-reforzar-el-lateral-izquierdo-276577"
     }
   ],
   "rumors": [
@@ -225,26 +225,6 @@
           "url": "https://www.colombia.com/futbol/liga-colombiana/millonarios-2027-que-le-respondio-a-universitario-por-urena-617178",
           "is_first": true,
           "when_label": "Ayer 17:27"
-        }
-      ]
-    },
-    {
-      "tema": "interes-juan-pablo-patiño",
-      "titulo": "Millonarios activa su maquinaria: habría enviado oferta por Juan Pablo Patiño",
-      "categoria": "Interes",
-      "status": "desarrollo",
-      "score": 62,
-      "first_source": "Futbolred",
-      "timeline": [
-        {
-          "source": "Futbolred",
-          "handle": "futbolred.com",
-          "tier": 2,
-          "postura": "afirma",
-          "when": "2026-12-18T17:25:58+00:00",
-          "url": "https://www.futbolred.com/futbol-colombiano/liga-betplay/millonarios-formaliza-oferta-por-juan-pablo-patino-para-reforzar-el-lateral-izquierdo-276577",
-          "is_first": true,
-          "when_label": "Ayer 12:25"
         }
       ]
     },
@@ -405,26 +385,6 @@
           "url": "https://www.elespectador.com/deportes/futbol-colombiano/millonarios/millonarios-prepara-renovacion-de-su-plantilla-estos-son-los-jugadores-que-salen-para-2027/",
           "is_first": true,
           "when_label": "11 dic 23:47"
-        }
-      ]
-    },
-    {
-      "tema": "salida-dudamel",
-      "titulo": "Dudamel anunció su salida del Deportivo Cali tras el empate con Millonarios",
-      "categoria": "Salida",
-      "status": "desarrollo",
-      "score": 62,
-      "first_source": "As",
-      "timeline": [
-        {
-          "source": "As",
-          "handle": "elcolombiano.com",
-          "tier": 2,
-          "postura": "afirma",
-          "when": "2026-12-09T19:36:00-05:00",
-          "url": "https://www.elcolombiano.com/deportes/futbol/rafael-dudamel-se-despide-tecnico-deportivo-cali-2027-empate-millonarios-MG44609104",
-          "is_first": true,
-          "when_label": "9 dic 19:36"
         }
       ]
     },
@@ -641,41 +601,11 @@
       "tier_earned": "Sin datos"
     },
     {
-      "handle": "futbolred.com",
-      "name": "Futbolred",
-      "type": "prensa",
-      "tier": 2,
-      "n_claims": 1,
-      "hits": 0,
-      "misses": 0,
-      "scoops": 0,
-      "humo": 0,
-      "resolved": 0,
-      "accuracy": null,
-      "humo_rate": 0,
-      "tier_earned": "Sin datos"
-    },
-    {
       "handle": "primertiempo.co",
       "name": "Primer Tiempo",
       "type": "prensa",
       "tier": 2,
       "n_claims": 5,
-      "hits": 0,
-      "misses": 0,
-      "scoops": 0,
-      "humo": 0,
-      "resolved": 0,
-      "accuracy": null,
-      "humo_rate": 0,
-      "tier_earned": "Sin datos"
-    },
-    {
-      "handle": "elcolombiano.com",
-      "name": "As",
-      "type": "prensa",
-      "tier": 2,
-      "n_claims": 1,
       "hits": 0,
       "misses": 0,
       "scoops": 0,
