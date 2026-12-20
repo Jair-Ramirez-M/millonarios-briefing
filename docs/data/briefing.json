@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-19T22:23:15.768784-05:00",
-  "shift": "tarde",
-  "shift_label": "Edicion Tarde",
+  "generated_at": "2026-12-20T11:59:34.559091-05:00",
+  "shift": "manana",
+  "shift_label": "Edicion Manana",
   "team": "Millonarios FC",
   "stats": {
-    "items": 12,
-    "sources": 7,
+    "items": 10,
+    "sources": 5,
     "rumors": 20
   },
-  "summary": "Se procesaron 12 publicaciones de 8 fuentes en las ultimas horas sobre Millonarios FC. Lo mas reciente: Rodrigo Contreras se fue de Colombia y hay preocupación en Millonarios; Rodrigo Ureña en Millonarios: Gamero aclaró qué hablaron; Nacional de Uruguay rechaza la primera oferta de Millonarios por Juan Pablo Patiño.",
+  "summary": "Se procesaron 10 publicaciones de 6 fuentes en las ultimas horas sobre Millonarios FC. Lo mas reciente: Rodrigo Contreras se fue de Colombia y hay preocupación en Millonarios; Rodrigo Ureña en Millonarios: Gamero aclaró qué hablaron; Nacional de Uruguay rechaza la primera oferta de Millonarios por Juan Pablo Patiño.",
   "items": [
     {
       "id": "7d03d86eaf90f5c9",
@@ -20,7 +20,7 @@
       "source_type": "prensa",
       "cred": "media",
       "date": "Hoy",
-      "time": "22:23",
+      "time": "11:59",
       "url": "https://www.colombia.com/futbol/liga-colombiana/rodrigo-contreras-se-fue-de-colombia-sin-renovar-con-millonarios-617464"
     },
     {
@@ -33,7 +33,7 @@
       "source_type": "prensa",
       "cred": "media",
       "date": "Hoy",
-      "time": "22:23",
+      "time": "11:59",
       "url": "https://primertiempo.co/futbol/rodrigo-urena-en-millonarios-gamero-aclaro-que-hablaron/"
     },
     {
@@ -46,7 +46,7 @@
       "source_type": "prensa",
       "cred": "media",
       "date": "Hoy",
-      "time": "22:23",
+      "time": "11:59",
       "url": "https://primertiempo.co/futbol/nacional-de-uruguay-rechaza-la-primera-oferta-de-millonarios-por-juan-pablo-patino/"
     },
     {
@@ -58,7 +58,7 @@
       "source_handle": "@EduardoLuisOficial",
       "source_type": "periodista",
       "cred": "media",
-      "date": "Hoy",
+      "date": "Ayer",
       "time": "21:16",
       "url": "https://www.youtube.com/watch?v=FvtOZXg2gfY"
     },
@@ -71,7 +71,7 @@
       "source_handle": "@GuilloArango",
       "source_type": "periodista",
       "cred": "media",
-      "date": "Hoy",
+      "date": "Ayer",
       "time": "21:08",
       "url": "https://www.youtube.com/watch?v=AKR1tfstt6E"
     },
@@ -84,7 +84,7 @@
       "source_handle": "elespectador.com",
       "source_type": "prensa",
       "cred": "media",
-      "date": "Hoy",
+      "date": "Ayer",
       "time": "22:30",
       "url": "https://www.elespectador.com/deportes/futbol-colombiano/emerson-rodriguez-pidio-disculpas-a-millonarios-por-su-polemica-celebracion-del-titulo/"
     },
@@ -97,7 +97,7 @@
       "source_handle": "primertiempo.co",
       "source_type": "prensa",
       "cred": "media",
-      "date": "Hoy",
+      "date": "Ayer",
       "time": "22:30",
       "url": "https://primertiempo.co/futbol/emerson-rodriguez-le-pidio-disculpas-a-la-hinchada-de-millonarios/"
     },
@@ -110,7 +110,7 @@
       "source_handle": "colombia.as.com",
       "source_type": "prensa",
       "cred": "media",
-      "date": "Hoy",
+      "date": "Ayer",
       "time": "22:30",
       "url": "https://colombia.as.com/futbol/emerson-se-disculpa-con-millonarios-me-deje-llevar-por-la-emocion-del-momento-f202612-n/"
     },
@@ -123,7 +123,7 @@
       "source_handle": "colombia.com",
       "source_type": "prensa",
       "cred": "media",
-      "date": "Hoy",
+      "date": "Ayer",
       "time": "22:30",
       "url": "https://www.colombia.com/futbol/futbol-colombiano/millonarios-juan-pablo-patino-llegaria-a-prestamo-para-2027-617410"
     },
@@ -136,35 +136,9 @@
       "source_handle": "colombia.com",
       "source_type": "prensa",
       "cred": "media",
-      "date": "Hoy",
+      "date": "Ayer",
       "time": "22:30",
       "url": "https://www.colombia.com/futbol/liga-colombiana/leonardo-castro-podria-salir-de-millonarios-hacia-universitario-617358"
-    },
-    {
-      "id": "6d682158e6718185",
-      "tag": "Partido",
-      "tipo": "noticia",
-      "title": "Émerson Rivaldo se disculpa con la hinchada de Millonarios tras polémica celebración",
-      "source": "Futbolred",
-      "source_handle": "futbolred.com",
-      "source_type": "prensa",
-      "cred": "media",
-      "date": "Hoy",
-      "time": "07:24",
-      "url": "https://www.futbolred.com/futbol-colombiano/liga-betplay/emerson-rivaldo-se-disculpa-con-la-hinchada-de-millonarios-tras-polemica-celebracion-276602"
-    },
-    {
-      "id": "5443ffb9d16ca4a6",
-      "tag": "Plantel",
-      "tipo": "noticia",
-      "title": "CASA AZUL RADIO TV: MILLONARIOS CIERRA EL AÑO - ÚLTIMO PROGRAMA DEL AÑO 2026 - VIERNES DE OYENTES",
-      "source": "Casa Azul Radio TV",
-      "source_handle": "@CasaAzulRadioTV",
-      "source_type": "partidario",
-      "cred": "media",
-      "date": "Hoy",
-      "time": "02:06",
-      "url": "https://www.youtube.com/watch?v=zWQkSwz7FH0"
     }
   ],
   "rumors": [
@@ -184,7 +158,7 @@
           "when": "2026-12-18T17:27:00-05:00",
           "url": "https://www.colombia.com/futbol/liga-colombiana/david-silva-2027-los-dos-equipos-que-lo-quieren-en-la-liga-617194",
           "is_first": true,
-          "when_label": "Ayer 17:27"
+          "when_label": "18 dic 17:27"
         }
       ]
     },
@@ -204,7 +178,7 @@
           "when": "2026-12-18T17:27:00-05:00",
           "url": "https://www.elespectador.com/deportes/futbol-colombiano/millonarios/millonarios-confirmo-una-nueva-salida-de-cara-a-2027-ya-son-seis-los-que-se-van/",
           "is_first": true,
-          "when_label": "Ayer 17:27"
+          "when_label": "18 dic 17:27"
         }
       ]
     },
@@ -224,7 +198,7 @@
           "when": "2026-12-18T17:27:00-05:00",
           "url": "https://www.colombia.com/futbol/liga-colombiana/millonarios-2027-que-le-respondio-a-universitario-por-urena-617178",
           "is_first": true,
-          "when_label": "Ayer 17:27"
+          "when_label": "18 dic 17:27"
         }
       ]
     },
@@ -404,7 +378,7 @@
           "when": "2026-12-18T18:29:06+00:00",
           "url": "https://www.youtube.com/watch?v=MdJ7SNFi1zc",
           "is_first": true,
-          "when_label": "Ayer 13:29"
+          "when_label": "18 dic 13:29"
         }
       ]
     },
