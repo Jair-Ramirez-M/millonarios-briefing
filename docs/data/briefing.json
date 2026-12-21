@@ -1,15 +1,28 @@
 {
-  "generated_at": "2026-12-20T22:43:16.595280-05:00",
+  "generated_at": "2026-12-21T15:54:39.832952-05:00",
   "shift": "tarde",
   "shift_label": "Edicion Tarde",
   "team": "Millonarios FC",
   "stats": {
-    "items": 5,
-    "sources": 4,
-    "rumors": 11
+    "items": 12,
+    "sources": 7,
+    "rumors": 23
   },
-  "summary": "Se procesaron 5 publicaciones de 4 fuentes en las ultimas horas sobre Millonarios FC. Lo mas reciente: ¿Se queda? Contreras y un emotivo mensaje a Millonarios; Rodrigo Conteras rompe silencio y da señales sobre su futuro en Millonarios; Rodrigo Contreras se fue de Colombia y hay preocupación en Millonarios.",
+  "summary": "Se procesaron 12 publicaciones de 7 fuentes en las ultimas horas sobre Millonarios FC. Lo mas reciente: Rodrigo Contreras quiere ser campeón con Millonarios: ¿qué falta para su renovación?; ¿Se queda? Contreras y un emotivo mensaje a Millonarios; 🚨ONCE CALDAS CAMPEÓN TRAS 16 AÑOS! DAVID GONZÁLEZ DEBE SEGUIR EN AMÉRICA? MERCADO DE FICHAJES FPC.",
   "items": [
+    {
+      "id": "e4b8aa3cfdd89aa9",
+      "tag": "Renovacion",
+      "tipo": "noticia",
+      "title": "Rodrigo Contreras quiere ser campeón con Millonarios: ¿qué falta para su renovación?",
+      "source": "Primer Tiempo",
+      "source_handle": "primertiempo.co",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "15:54",
+      "url": "https://primertiempo.co/futbol/rodrigo-contreras-quiere-ser-campeon-con-millonarios-que-falta-para-su-renovacion/"
+    },
     {
       "id": "37b55e1ecef5d0f5",
       "tag": "Plantel",
@@ -20,8 +33,125 @@
       "source_type": "prensa",
       "cred": "media",
       "date": "Hoy",
-      "time": "22:43",
+      "time": "15:54",
       "url": "https://colombia.as.com/futbol/se-queda-rodrigo-contreras-y-un-emotivo-mensaje-a-millonarios-no-voy-a-dejar-de-intentarlo-f202612-n/"
+    },
+    {
+      "id": "9910c866b9d0585d",
+      "tag": "Mercado",
+      "tipo": "noticia",
+      "title": "🚨ONCE CALDAS CAMPEÓN TRAS 16 AÑOS! DAVID GONZÁLEZ DEBE SEGUIR EN AMÉRICA? MERCADO DE FICHAJES FPC",
+      "source": "Eduardo Luis",
+      "source_handle": "@EduardoLuisOficial",
+      "source_type": "periodista",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "13:10",
+      "url": "https://www.youtube.com/watch?v=HcPur9pG06w"
+    },
+    {
+      "id": "95431522ae2f51e6",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "El plan deportivo del 2026 de Millonarios fracasó por Gustavo Serpa. Hoy sorteo de liga 2027-1.",
+      "source": "Las 5 de Millos",
+      "source_handle": "@Las5DeMillos",
+      "source_type": "partidario",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "12:43",
+      "url": "https://www.youtube.com/watch?v=iAGFJDRYOUg"
+    },
+    {
+      "id": "938e27972aa24353",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "El plan deportivo del 2026 de Millonarios fracasó por Gustavo Serpa. Hoy sorteo de liga 2027-1.",
+      "source": "Los Millonarios .NET TV",
+      "source_handle": "@LosMillonariosNetTV",
+      "source_type": "partidario",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "12:41",
+      "url": "https://www.youtube.com/watch?v=GauLoYrBy5U"
+    },
+    {
+      "id": "64eb2a45fd1d5b8a",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "La vuelta de Alberto Gamero reabre el debate sobre el proyecto de Millonarios.",
+      "source": "Las 5 de Millos",
+      "source_handle": "@Las5DeMillos",
+      "source_type": "partidario",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "12:30",
+      "url": "https://www.youtube.com/shorts/qWzg916_p4c"
+    },
+    {
+      "id": "de215e95b320b4c0",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "La vuelta de Alberto Gamero reabre el debate sobre el proyecto de Millonarios.",
+      "source": "Los Millonarios .NET TV",
+      "source_handle": "@LosMillonariosNetTV",
+      "source_type": "partidario",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "12:30",
+      "url": "https://www.youtube.com/shorts/rbLbsJjY8bY"
+    },
+    {
+      "id": "424288ea00bc4496",
+      "tag": "Mercado",
+      "tipo": "noticia",
+      "title": "🔵 SE COMPLICA EL TEMA UREÑA EN MILLONARIOS? AVANZAN LAS NEGOCIACIONES CON PATIÑO? #ElFamosoMillos",
+      "source": "Eduardo Luis",
+      "source_handle": "@EduardoLuisOficial",
+      "source_type": "periodista",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "11:26",
+      "url": "https://www.youtube.com/watch?v=ziaaz_2UFNY"
+    },
+    {
+      "id": "2be8c57a4bc2ea52",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "¿Cómo nació El Campín? La historia del estadio de Bogotá 🏟️ #Shorts",
+      "source": "Noticias Millos",
+      "source_handle": "@NoticiasMillos",
+      "source_type": "partidario",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "11:01",
+      "url": "https://www.youtube.com/shorts/oNckeCHHV-Y"
+    },
+    {
+      "id": "ab94172803540ac9",
+      "tag": "Mercado",
+      "tipo": "noticia",
+      "title": "La posible salida de Rodrigo Ureña abre interrogantes sobre el futuro de Millonarios.",
+      "source": "Las 5 de Millos",
+      "source_handle": "@Las5DeMillos",
+      "source_type": "partidario",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "10:39",
+      "url": "https://www.youtube.com/shorts/EKtk_bV4sWc"
+    },
+    {
+      "id": "3eaa02c84b24ac05",
+      "tag": "Mercado",
+      "tipo": "noticia",
+      "title": "La posible salida de Rodrigo Ureña abre interrogantes sobre el futuro de Millonarios.",
+      "source": "Los Millonarios .NET TV",
+      "source_handle": "@LosMillonariosNetTV",
+      "source_type": "partidario",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "10:37",
+      "url": "https://www.youtube.com/shorts/MffimAGpHNE"
     },
     {
       "id": "6e50a303713764fa",
@@ -32,51 +162,52 @@
       "source_handle": "futbolred.com",
       "source_type": "prensa",
       "cred": "media",
-      "date": "Hoy",
+      "date": "Ayer",
       "time": "16:38",
       "url": "https://www.futbolred.com/futbol-colombiano/liga-betplay/rodrigo-conteras-rompe-silencio-tras-eliminacion-de-millonarios-y-su-futuro-276646"
-    },
-    {
-      "id": "7d03d86eaf90f5c9",
-      "tag": "Plantel",
-      "tipo": "noticia",
-      "title": "Rodrigo Contreras se fue de Colombia y hay preocupación en Millonarios",
-      "source": "Colombia.com",
-      "source_handle": "colombia.com",
-      "source_type": "prensa",
-      "cred": "media",
-      "date": "Hoy",
-      "time": "00:34",
-      "url": "https://www.colombia.com/futbol/liga-colombiana/rodrigo-contreras-se-fue-de-colombia-sin-renovar-con-millonarios-617464"
-    },
-    {
-      "id": "543fc10511aa72dc",
-      "tag": "Plantel",
-      "tipo": "noticia",
-      "title": "Rodrigo Ureña en Millonarios: Gamero aclaró qué hablaron",
-      "source": "Primer Tiempo",
-      "source_handle": "primertiempo.co",
-      "source_type": "prensa",
-      "cred": "media",
-      "date": "Hoy",
-      "time": "00:34",
-      "url": "https://primertiempo.co/futbol/rodrigo-urena-en-millonarios-gamero-aclaro-que-hablaron/"
-    },
-    {
-      "id": "1b3eade6886e18c4",
-      "tag": "Mercado",
-      "tipo": "noticia",
-      "title": "Nacional de Uruguay rechaza la primera oferta de Millonarios por Juan Pablo Patiño",
-      "source": "Primer Tiempo",
-      "source_handle": "primertiempo.co",
-      "source_type": "prensa",
-      "cred": "media",
-      "date": "Hoy",
-      "time": "00:34",
-      "url": "https://primertiempo.co/futbol/nacional-de-uruguay-rechaza-la-primera-oferta-de-millonarios-por-juan-pablo-patino/"
     }
   ],
   "rumors": [
+    {
+      "tema": "interes-se-complica-el",
+      "titulo": "🔵 SE COMPLICA EL TEMA UREÑA EN MILLONARIOS? AVANZAN LAS NEGOCIACIONES CON PATIÑO? #ElFamosoMillos",
+      "categoria": "Interes",
+      "status": "desarrollo",
+      "score": 80,
+      "first_source": "Eduardo Luis",
+      "timeline": [
+        {
+          "source": "Eduardo Luis",
+          "handle": "@EduardoLuisOficial",
+          "tier": 1,
+          "postura": "afirma",
+          "when": "2026-12-21T16:26:29+00:00",
+          "url": "https://www.youtube.com/watch?v=ziaaz_2UFNY",
+          "is_first": true,
+          "when_label": "Hoy 11:26"
+        }
+      ]
+    },
+    {
+      "tema": "renovacion-rodrigo-contreras",
+      "titulo": "Rodrigo Contreras quiere ser campeón con Millonarios: ¿qué falta para su renovación?",
+      "categoria": "Renovacion",
+      "status": "desarrollo",
+      "score": 62,
+      "first_source": "Primer Tiempo",
+      "timeline": [
+        {
+          "source": "Primer Tiempo",
+          "handle": "primertiempo.co",
+          "tier": 2,
+          "postura": "afirma",
+          "when": "2026-12-21T20:54:39.776366+00:00",
+          "url": "https://primertiempo.co/futbol/rodrigo-contreras-quiere-ser-campeon-con-millonarios-que-falta-para-su-renovacion/",
+          "is_first": true,
+          "when_label": "Hoy 15:54"
+        }
+      ]
+    },
     {
       "tema": "salida-los",
       "titulo": "Los equipos que quieren a David Silva si se va de Millonarios",
@@ -296,9 +427,249 @@
           "when_label": "11 dic 23:47"
         }
       ]
+    },
+    {
+      "tema": "salida-rodrigo-ureña",
+      "titulo": "La posible salida de Rodrigo Ureña abre interrogantes sobre el futuro de Millonarios.",
+      "categoria": "Salida",
+      "status": "desarrollo",
+      "score": 40,
+      "first_source": "Los Millonarios .NET TV",
+      "timeline": [
+        {
+          "source": "Los Millonarios .NET TV",
+          "handle": "@LosMillonariosNetTV",
+          "tier": 3,
+          "postura": "afirma",
+          "when": "2026-12-21T15:37:03+00:00",
+          "url": "https://www.youtube.com/shorts/MffimAGpHNE",
+          "is_first": true,
+          "when_label": "Hoy 10:37"
+        },
+        {
+          "source": "Las 5 de Millos",
+          "handle": "@Las5DeMillos",
+          "tier": 3,
+          "postura": "afirma",
+          "when": "2026-12-21T15:39:47+00:00",
+          "url": "https://www.youtube.com/shorts/EKtk_bV4sWc",
+          "is_first": false,
+          "when_label": "Hoy 10:39"
+        }
+      ]
+    },
+    {
+      "tema": "renovacion-mosquera",
+      "titulo": "Millonarios OFERTÓ por ESTE REFUERZO | Mosquera ¿RENOVARÁ? | FICHAJES Y SALIDAS 2027",
+      "categoria": "Renovacion",
+      "status": "desarrollo",
+      "score": 35,
+      "first_source": "Noticias Millonarios FC",
+      "timeline": [
+        {
+          "source": "Noticias Millonarios FC",
+          "handle": "@NoticiasMillonariosFC",
+          "tier": 3,
+          "postura": "afirma",
+          "when": "2026-12-18T18:29:06+00:00",
+          "url": "https://www.youtube.com/watch?v=MdJ7SNFi1zc",
+          "is_first": true,
+          "when_label": "18 dic 13:29"
+        }
+      ]
+    },
+    {
+      "tema": "llegada-rodrigo-ureña",
+      "titulo": "Rodrigo Ureña SE VA DE MILLONARIOS? | El NUEVO REFUERZO que quiere | FICHAJES Y SALIDAS 2027",
+      "categoria": "Llegada",
+      "status": "desarrollo",
+      "score": 35,
+      "first_source": "Noticias Millonarios FC",
+      "timeline": [
+        {
+          "source": "Noticias Millonarios FC",
+          "handle": "@NoticiasMillonariosFC",
+          "tier": 3,
+          "postura": "afirma",
+          "when": "2026-12-17T17:30:23+00:00",
+          "url": "https://www.youtube.com/watch?v=jQbWEda1Rlo",
+          "is_first": true,
+          "when_label": "17 dic 12:30"
+        }
+      ]
+    },
+    {
+      "tema": "interes-temporadadehumo2-ya-estn",
+      "titulo": "#TemporadaDeHumo2 | YA ESTÁN LOS NOMBRES Y ES CUESTIÓN DE NEGOCIAR",
+      "categoria": "Interes",
+      "status": "desarrollo",
+      "score": 35,
+      "first_source": "Dimension Azul 1946",
+      "timeline": [
+        {
+          "source": "Dimension Azul 1946",
+          "handle": "@dimensionazul1946",
+          "tier": 3,
+          "postura": "afirma",
+          "when": "2026-12-17T09:30:26+00:00",
+          "url": "https://www.youtube.com/watch?v=XQj65xMVlfs",
+          "is_first": true,
+          "when_label": "17 dic 04:30"
+        }
+      ]
+    },
+    {
+      "tema": "interes-universitario",
+      "titulo": "Universitario QUIERE A R. UREÑA | D. Banguero SE VA | Jesús Rivas A NACIONAL | FICHAJES Y SALIDAS",
+      "categoria": "Interes",
+      "status": "desarrollo",
+      "score": 35,
+      "first_source": "Noticias Millonarios FC",
+      "timeline": [
+        {
+          "source": "Noticias Millonarios FC",
+          "handle": "@NoticiasMillonariosFC",
+          "tier": 3,
+          "postura": "afirma",
+          "when": "2026-12-16T22:15:30+00:00",
+          "url": "https://www.youtube.com/watch?v=uV6MTmciL-c",
+          "is_first": true,
+          "when_label": "16 dic 17:15"
+        }
+      ]
+    },
+    {
+      "tema": "salida-fagúndez",
+      "titulo": "El central COLOMBO VENEZOLANO que QUIERE MILLOS | Fagúndez SE VA DE SANTA FE | FICHAJES Y SALIDAS",
+      "categoria": "Salida",
+      "status": "desarrollo",
+      "score": 35,
+      "first_source": "Noticias Millonarios FC",
+      "timeline": [
+        {
+          "source": "Noticias Millonarios FC",
+          "handle": "@NoticiasMillonariosFC",
+          "tier": 3,
+          "postura": "afirma",
+          "when": "2026-12-15T22:15:25+00:00",
+          "url": "https://www.youtube.com/watch?v=KrFr9jf_fAQ",
+          "is_first": true,
+          "when_label": "15 dic 17:15"
+        }
+      ]
+    },
+    {
+      "tema": "renovacion-renovacin-o-ciclo",
+      "titulo": "🔵⚪ ¿RENOVACIÓN O CICLO CUMPLIDO PARA SERGIO MOSQUERA?",
+      "categoria": "Renovacion",
+      "status": "desarrollo",
+      "score": 35,
+      "first_source": "Casa Azul Radio TV",
+      "timeline": [
+        {
+          "source": "Casa Azul Radio TV",
+          "handle": "@CasaAzulRadioTV",
+          "tier": 3,
+          "postura": "afirma",
+          "when": "2026-12-14T21:04:00+00:00",
+          "url": "https://www.youtube.com/shorts/wxD9Rqa9kW0",
+          "is_first": true,
+          "when_label": "14 dic 16:04"
+        }
+      ]
+    },
+    {
+      "tema": "salida-sergio-mosquera",
+      "titulo": "Sergio Mosquera SE VA DE MILLONARIOS | Jesús Rivas EN LA MIRA | SORTEO CAMISETA DE CUADRADO",
+      "categoria": "Salida",
+      "status": "desarrollo",
+      "score": 35,
+      "first_source": "Noticias Millonarios FC",
+      "timeline": [
+        {
+          "source": "Noticias Millonarios FC",
+          "handle": "@NoticiasMillonariosFC",
+          "tier": 3,
+          "postura": "afirma",
+          "when": "2026-12-11T00:20:59+00:00",
+          "url": "https://www.youtube.com/watch?v=hSvLCt0Zn24",
+          "is_first": true,
+          "when_label": "10 dic 19:20"
+        }
+      ]
+    },
+    {
+      "tema": "llegada-las",
+      "titulo": "Las CUENTAS DE MILLONARIOS para LLEGAR A LA FINAL | Próximo partido HORA Y FECHA | ÚLTIMAS NOTICIAS",
+      "categoria": "Llegada",
+      "status": "desarrollo",
+      "score": 35,
+      "first_source": "Noticias Millonarios FC",
+      "timeline": [
+        {
+          "source": "Noticias Millonarios FC",
+          "handle": "@NoticiasMillonariosFC",
+          "tier": 3,
+          "postura": "afirma",
+          "when": "2026-12-06T16:00:30+00:00",
+          "url": "https://www.youtube.com/watch?v=i5uIPN5Y3A0",
+          "is_first": true,
+          "when_label": "6 dic 11:00"
+        }
+      ]
+    },
+    {
+      "tema": "llegada-contreras",
+      "titulo": "Contreras SANCIONADO 2 fechas | NUEVO JUGADOR Convocado | Previo Vs Bucaramanga",
+      "categoria": "Llegada",
+      "status": "desarrollo",
+      "score": 35,
+      "first_source": "Noticias Millonarios FC",
+      "timeline": [
+        {
+          "source": "Noticias Millonarios FC",
+          "handle": "@NoticiasMillonariosFC",
+          "tier": 3,
+          "postura": "afirma",
+          "when": "2026-12-04T23:33:44+00:00",
+          "url": "https://www.youtube.com/watch?v=lDL6qzlhaFY",
+          "is_first": true,
+          "when_label": "4 dic 18:33"
+        }
+      ]
     }
   ],
   "sources": [
+    {
+      "handle": "@EduardoLuisOficial",
+      "name": "Eduardo Luis",
+      "type": "periodista",
+      "tier": 1,
+      "n_claims": 1,
+      "hits": 0,
+      "misses": 0,
+      "scoops": 0,
+      "humo": 0,
+      "resolved": 0,
+      "accuracy": null,
+      "humo_rate": 0,
+      "tier_earned": "Sin datos"
+    },
+    {
+      "handle": "primertiempo.co",
+      "name": "Primer Tiempo",
+      "type": "prensa",
+      "tier": 2,
+      "n_claims": 6,
+      "hits": 0,
+      "misses": 0,
+      "scoops": 0,
+      "humo": 0,
+      "resolved": 0,
+      "accuracy": null,
+      "humo_rate": 0,
+      "tier_earned": "Sin datos"
+    },
     {
       "handle": "colombia.com",
       "name": "Colombia.com",
@@ -330,11 +701,71 @@
       "tier_earned": "Sin datos"
     },
     {
-      "handle": "primertiempo.co",
-      "name": "Primer Tiempo",
-      "type": "prensa",
-      "tier": 2,
-      "n_claims": 5,
+      "handle": "@Las5DeMillos",
+      "name": "Las 5 de Millos",
+      "type": "partidario",
+      "tier": 3,
+      "n_claims": 1,
+      "hits": 0,
+      "misses": 0,
+      "scoops": 0,
+      "humo": 0,
+      "resolved": 0,
+      "accuracy": null,
+      "humo_rate": 0,
+      "tier_earned": "Sin datos"
+    },
+    {
+      "handle": "@LosMillonariosNetTV",
+      "name": "Los Millonarios .NET TV",
+      "type": "partidario",
+      "tier": 3,
+      "n_claims": 1,
+      "hits": 0,
+      "misses": 0,
+      "scoops": 0,
+      "humo": 0,
+      "resolved": 0,
+      "accuracy": null,
+      "humo_rate": 0,
+      "tier_earned": "Sin datos"
+    },
+    {
+      "handle": "@NoticiasMillonariosFC",
+      "name": "Noticias Millonarios FC",
+      "type": "partidario",
+      "tier": 3,
+      "n_claims": 7,
+      "hits": 0,
+      "misses": 0,
+      "scoops": 0,
+      "humo": 0,
+      "resolved": 0,
+      "accuracy": null,
+      "humo_rate": 0,
+      "tier_earned": "Sin datos"
+    },
+    {
+      "handle": "@dimensionazul1946",
+      "name": "Dimension Azul 1946",
+      "type": "partidario",
+      "tier": 3,
+      "n_claims": 1,
+      "hits": 0,
+      "misses": 0,
+      "scoops": 0,
+      "humo": 0,
+      "resolved": 0,
+      "accuracy": null,
+      "humo_rate": 0,
+      "tier_earned": "Sin datos"
+    },
+    {
+      "handle": "@CasaAzulRadioTV",
+      "name": "Casa Azul Radio TV",
+      "type": "partidario",
+      "tier": 3,
+      "n_claims": 1,
       "hits": 0,
       "misses": 0,
       "scoops": 0,
