@@ -1,15 +1,119 @@
 {
-  "generated_at": "2026-12-22T13:55:14.588734-05:00",
+  "generated_at": "2026-12-22T23:33:41.212511-05:00",
   "shift": "tarde",
   "shift_label": "Edicion Tarde",
   "team": "Millonarios FC",
   "stats": {
-    "items": 14,
-    "sources": 9,
-    "rumors": 26
+    "items": 15,
+    "sources": 5,
+    "rumors": 17
   },
-  "summary": "Se procesaron 14 publicaciones de 9 fuentes en las ultimas horas sobre Millonarios FC. Lo mas reciente: “Ha habido bastante interés” Patiño habló de interés de Millos; “¡Gracias, Macka!”: Millonarios se despide de su capitán; Millonarios confirmó la salida de Mackalister Silva: el capitán se despide tras 11 años.",
+  "summary": "Se procesaron 15 publicaciones de 6 fuentes en las ultimas horas sobre Millonarios FC. Lo mas reciente: David Mackalister Silva, el último ídolo de Millonarios; Las palabras de Falcao, Cuadrado y Llinás tras la despedida de Mackalister Silva de Millonarios; Falcao, Cuadrado y Andrés Llinás despidieron a Mackalister Silva tras su salida de Millonarios.",
   "items": [
+    {
+      "id": "acbd390fa491a52f",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "David Mackalister Silva, el último ídolo de Millonarios",
+      "source": "El Espectador",
+      "source_handle": "elespectador.com",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "23:33",
+      "url": "https://www.elespectador.com/deportes/futbol-colombiano/millonarios/david-mackalister-silva-el-ultimo-idolo-de-millonarios/"
+    },
+    {
+      "id": "12613ba853fc36c7",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "Las palabras de Falcao, Cuadrado y Llinás tras la despedida de Mackalister Silva de Millonarios",
+      "source": "El Tiempo Deportes",
+      "source_handle": "eltiempo.com",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "22:16",
+      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/las-palabras-de-falcao-cuadrado-y-llinas-tras-la-despedida-de-mackalister-silva-de-millonarios-3611382"
+    },
+    {
+      "id": "deef54998c8dcca2",
+      "tag": "Mercado",
+      "tipo": "noticia",
+      "title": "Falcao, Cuadrado y Andrés Llinás despidieron a Mackalister Silva tras su salida de Millonarios",
+      "source": "Futbolred",
+      "source_handle": "futbolred.com",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "22:03",
+      "url": "https://www.futbolred.com/futbol-colombiano/liga-betplay/falcao-cuadrado-y-andres-llinas-despidieron-a-mackalister-silva-tras-su-salida-de-millonarios-276713"
+    },
+    {
+      "id": "b7d6e26ced765249",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "Fixture de Millonarios en la Liga BetPlay 2027-I: calendario completo de las 20 fechas",
+      "source": "Futbolred",
+      "source_handle": "futbolred.com",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "19:54",
+      "url": "https://www.futbolred.com/futbol-colombiano/liga-betplay/fixture-de-millonarios-en-la-liga-betplay-2027-i-calendario-completo-de-las-20-fechas-276710"
+    },
+    {
+      "id": "ea54dc20135bdf3f",
+      "tag": "Mercado",
+      "tipo": "noticia",
+      "title": "Lo que gana y pierde Millonarios con la salida de Mackalister Silva",
+      "source": "Futbolred",
+      "source_handle": "futbolred.com",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "19:30",
+      "url": "https://www.futbolred.com/futbol-colombiano/liga-betplay/esto-es-lo-que-pierde-y-gana-millonarios-con-la-salida-de-david-mackalister-silva-276700"
+    },
+    {
+      "id": "9f182327bd49fc0b",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "Mackalister Silva se despide de Millonarios tras cinco títulos",
+      "source": "Primer Tiempo",
+      "source_handle": "primertiempo.co",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "23:23",
+      "url": "https://primertiempo.co/futbol/mackalister-silva-se-despide-de-millonarios-tras-cinco-titulos/"
+    },
+    {
+      "id": "a326fe3d83ed0e58",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "El palmarés y el legado de Mackalister Silva en Millonarios",
+      "source": "Primer Tiempo",
+      "source_handle": "colombia.as.com",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "23:23",
+      "url": "https://colombia.as.com/futbol/el-palmares-y-el-legado-de-mackalister-silva-en-millonarios-f202612-n/"
+    },
+    {
+      "id": "7cf31058d3c8bb5f",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "Así será el fixture de Millonarios en la Liga BetPlay 2027-I",
+      "source": "Primer Tiempo",
+      "source_handle": "colombia.as.com",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "23:23",
+      "url": "https://colombia.as.com/futbol/asi-sera-el-fixture-de-millonarios-en-la-liga-betplay-2027-i-f202612-n/"
+    },
     {
       "id": "d51639b708229dbd",
       "tag": "Plantel",
@@ -20,7 +124,7 @@
       "source_type": "prensa",
       "cred": "media",
       "date": "Hoy",
-      "time": "13:55",
+      "time": "23:23",
       "url": "https://www.colombia.com/futbol/liga-colombiana/millonarios-patino-dijo-que-club-tiene-la-prioridad-en-2027-617698"
     },
     {
@@ -28,12 +132,12 @@
       "tag": "Plantel",
       "tipo": "noticia",
       "title": "“¡Gracias, Macka!”: Millonarios se despide de su capitán",
-      "source": "colombia.as.com",
+      "source": "Primer Tiempo",
       "source_handle": "colombia.as.com",
       "source_type": "prensa",
       "cred": "media",
       "date": "Hoy",
-      "time": "13:55",
+      "time": "23:23",
       "url": "https://colombia.as.com/futbol/gracias-macka-millonarios-se-despide-del-capitan-f202612-n/"
     },
     {
@@ -46,7 +150,7 @@
       "source_type": "prensa",
       "cred": "media",
       "date": "Hoy",
-      "time": "13:55",
+      "time": "23:23",
       "url": "https://www.elespectador.com/deportes/futbol-colombiano/millonarios/millonarios-confirmo-la-salida-de-mackalister-silva-el-capitan-se-despide-tras-11-anos/"
     },
     {
@@ -59,7 +163,7 @@
       "source_type": "prensa",
       "cred": "media",
       "date": "Hoy",
-      "time": "13:55",
+      "time": "23:23",
       "url": "https://primertiempo.co/futbol/millonarios-buscaria-a-juan-pablo-patino-asi-va-la-negociacion/"
     },
     {
@@ -72,21 +176,8 @@
       "source_type": "prensa",
       "cred": "media",
       "date": "Hoy",
-      "time": "13:55",
+      "time": "23:23",
       "url": "https://primertiempo.co/futbol/santiago-giordana-sale-de-millonarios-tras-un-ano-sin-jugar/"
-    },
-    {
-      "id": "adeb79ce58120890",
-      "tag": "Mercado",
-      "tipo": "noticia",
-      "title": "🚨 NACIONAL O MILLONARIOS ¿CUÁL FUE EL MAYOR FRACASO DE 2026? 💣ADIOS A MACKA! | MERCADO DE FICHAJES",
-      "source": "Eduardo Luis",
-      "source_handle": "@EduardoLuisOficial",
-      "source_type": "periodista",
-      "cred": "media",
-      "date": "Hoy",
-      "time": "13:10",
-      "url": "https://www.youtube.com/watch?v=K3kUiTsu7wY"
     },
     {
       "id": "c5d7b6a8bfbfaf9b",
@@ -113,113 +204,15 @@
       "date": "Hoy",
       "time": "12:37",
       "url": "https://www.futbolred.com/futbol-colombiano/liga-betplay/mackalister-silva-se-va-de-millonarios-e-club-confirma-su-salida-276696"
-    },
-    {
-      "id": "700176a8ecce9355",
-      "tag": "Lesiones",
-      "tipo": "noticia",
-      "title": "Mackalister Silva se despide de Millonarios: el club confirma que el capitán no va más con los embajadores y le agradece su entrega por la camiseta",
-      "source": "El Tiempo Deportes",
-      "source_handle": "eltiempo.com",
-      "source_type": "prensa",
-      "cred": "media",
-      "date": "Hoy",
-      "time": "12:36",
-      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/mackalister-silva-se-despide-de-millonarios-el-club-confirma-que-el-capitan-no-va-mas-con-los-embajadores-y-le-agradece-su-entrega-por-la-camiseta-3611238"
-    },
-    {
-      "id": "4582aef67a05594c",
-      "tag": "Plantel",
-      "tipo": "noticia",
-      "title": "Una historia de amor eterno con estos colores. Gracias por tanto, capitán.",
-      "source": "Millonarios FC (Canal Oficial)",
-      "source_handle": "@MillonariosFCOficial",
-      "source_type": "oficial",
-      "cred": "alta",
-      "date": "Hoy",
-      "time": "12:33",
-      "url": "https://www.youtube.com/shorts/V4fXRaiCJT4"
-    },
-    {
-      "id": "ed483395c7b872f3",
-      "tag": "Plantel",
-      "tipo": "noticia",
-      "title": "¿Radamel Falcao podría regresar a Millonarios para disputar la Liga BetPlay 2027-I?",
-      "source": "Futbolred",
-      "source_handle": "futbolred.com",
-      "source_type": "prensa",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "23:14",
-      "url": "https://www.futbolred.com/futbol-colombiano/liga-betplay/radamel-falcao-podria-regresar-a-millonarios-para-disputar-la-liga-betplay-2027-i-276684"
-    },
-    {
-      "id": "e4b8aa3cfdd89aa9",
-      "tag": "Renovacion",
-      "tipo": "noticia",
-      "title": "Rodrigo Contreras quiere ser campeón con Millonarios: ¿qué falta para su renovación?",
-      "source": "Primer Tiempo",
-      "source_handle": "primertiempo.co",
-      "source_type": "prensa",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "22:30",
-      "url": "https://primertiempo.co/futbol/rodrigo-contreras-quiere-ser-campeon-con-millonarios-que-falta-para-su-renovacion/"
-    },
-    {
-      "id": "37b55e1ecef5d0f5",
-      "tag": "Plantel",
-      "tipo": "noticia",
-      "title": "¿Se queda? Contreras y un emotivo mensaje a Millonarios",
-      "source": "El Espectador",
-      "source_handle": "colombia.as.com",
-      "source_type": "prensa",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "22:30",
-      "url": "https://colombia.as.com/futbol/se-queda-rodrigo-contreras-y-un-emotivo-mensaje-a-millonarios-no-voy-a-dejar-de-intentarlo-f202612-n/"
-    },
-    {
-      "id": "8af2c2d05b3241e1",
-      "tag": "Plantel",
-      "tipo": "noticia",
-      "title": "¿Por qué Millonarios siempre es favorito al título? 🔵 #Shorts",
-      "source": "Noticias Millos",
-      "source_handle": "@NoticiasMillos",
-      "source_type": "partidario",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "16:14",
-      "url": "https://www.youtube.com/shorts/5jq02oHhbIY"
     }
   ],
   "rumors": [
     {
-      "tema": "interes-se-complica-el",
-      "titulo": "🔵 SE COMPLICA EL TEMA UREÑA EN MILLONARIOS? AVANZAN LAS NEGOCIACIONES CON PATIÑO? #ElFamosoMillos",
-      "categoria": "Interes",
-      "status": "desarrollo",
-      "score": 80,
-      "first_source": "Eduardo Luis",
-      "timeline": [
-        {
-          "source": "Eduardo Luis",
-          "handle": "@EduardoLuisOficial",
-          "tier": 1,
-          "postura": "afirma",
-          "when": "2026-12-21T16:26:29+00:00",
-          "url": "https://www.youtube.com/watch?v=ziaaz_2UFNY",
-          "is_first": true,
-          "when_label": "Ayer 11:26"
-        }
-      ]
-    },
-    {
       "tema": "salida-mackalister-silva",
-      "titulo": "Millonarios confirmó la salida de Mackalister Silva: el capitán se despide tras 11 años",
+      "titulo": "Lo que gana y pierde Millonarios con la salida de Mackalister Silva",
       "categoria": "Salida",
       "status": "desarrollo",
-      "score": 62,
+      "score": 77,
       "first_source": "El Espectador",
       "timeline": [
         {
@@ -227,10 +220,40 @@
           "handle": "elespectador.com",
           "tier": 2,
           "postura": "afirma",
-          "when": "2026-12-22T18:55:14.457495+00:00",
+          "when": "2026-12-22T23:23:00-05:00",
           "url": "https://www.elespectador.com/deportes/futbol-colombiano/millonarios/millonarios-confirmo-la-salida-de-mackalister-silva-el-capitan-se-despide-tras-11-anos/",
           "is_first": true,
-          "when_label": "Hoy 13:55"
+          "when_label": "Hoy 23:23"
+        },
+        {
+          "source": "Futbolred",
+          "handle": "futbolred.com",
+          "tier": 2,
+          "postura": "afirma",
+          "when": "2026-12-23T00:30:00+00:00",
+          "url": "https://www.futbolred.com/futbol-colombiano/liga-betplay/esto-es-lo-que-pierde-y-gana-millonarios-con-la-salida-de-david-mackalister-silva-276700",
+          "is_first": false,
+          "when_label": "Hoy 19:30"
+        }
+      ]
+    },
+    {
+      "tema": "salida-falcao",
+      "titulo": "Falcao, Cuadrado y Andrés Llinás despidieron a Mackalister Silva tras su salida de Millonarios",
+      "categoria": "Salida",
+      "status": "desarrollo",
+      "score": 62,
+      "first_source": "Futbolred",
+      "timeline": [
+        {
+          "source": "Futbolred",
+          "handle": "futbolred.com",
+          "tier": 2,
+          "postura": "afirma",
+          "when": "2026-12-23T03:03:13+00:00",
+          "url": "https://www.futbolred.com/futbol-colombiano/liga-betplay/falcao-cuadrado-y-andres-llinas-despidieron-a-mackalister-silva-tras-su-salida-de-millonarios-276713",
+          "is_first": true,
+          "when_label": "Hoy 22:03"
         }
       ]
     },
@@ -247,10 +270,10 @@
           "handle": "primertiempo.co",
           "tier": 2,
           "postura": "afirma",
-          "when": "2026-12-22T18:55:14.457495+00:00",
+          "when": "2026-12-22T23:23:00-05:00",
           "url": "https://primertiempo.co/futbol/millonarios-buscaria-a-juan-pablo-patino-asi-va-la-negociacion/",
           "is_first": true,
-          "when_label": "Hoy 13:55"
+          "when_label": "Hoy 23:23"
         }
       ]
     },
@@ -267,10 +290,10 @@
           "handle": "primertiempo.co",
           "tier": 2,
           "postura": "afirma",
-          "when": "2026-12-22T18:55:14.457495+00:00",
+          "when": "2026-12-22T23:23:00-05:00",
           "url": "https://primertiempo.co/futbol/santiago-giordana-sale-de-millonarios-tras-un-ano-sin-jugar/",
           "is_first": true,
-          "when_label": "Hoy 13:55"
+          "when_label": "Hoy 23:23"
         }
       ]
     },
@@ -519,7 +542,7 @@
       "titulo": "La posible salida de Rodrigo Ureña abre interrogantes sobre el futuro de Millonarios.",
       "categoria": "Salida",
       "status": "desarrollo",
-      "score": 40,
+      "score": 35,
       "first_source": "Los Millonarios .NET TV",
       "timeline": [
         {
@@ -531,207 +554,17 @@
           "url": "https://www.youtube.com/shorts/MffimAGpHNE",
           "is_first": true,
           "when_label": "Ayer 10:37"
-        },
-        {
-          "source": "Las 5 de Millos",
-          "handle": "@Las5DeMillos",
-          "tier": 3,
-          "postura": "afirma",
-          "when": "2026-12-21T15:39:47+00:00",
-          "url": "https://www.youtube.com/shorts/EKtk_bV4sWc",
-          "is_first": false,
-          "when_label": "Ayer 10:39"
-        }
-      ]
-    },
-    {
-      "tema": "renovacion-mosquera",
-      "titulo": "Millonarios OFERTÓ por ESTE REFUERZO | Mosquera ¿RENOVARÁ? | FICHAJES Y SALIDAS 2027",
-      "categoria": "Renovacion",
-      "status": "desarrollo",
-      "score": 35,
-      "first_source": "Noticias Millonarios FC",
-      "timeline": [
-        {
-          "source": "Noticias Millonarios FC",
-          "handle": "@NoticiasMillonariosFC",
-          "tier": 3,
-          "postura": "afirma",
-          "when": "2026-12-18T18:29:06+00:00",
-          "url": "https://www.youtube.com/watch?v=MdJ7SNFi1zc",
-          "is_first": true,
-          "when_label": "18 dic 13:29"
-        }
-      ]
-    },
-    {
-      "tema": "llegada-rodrigo-ureña",
-      "titulo": "Rodrigo Ureña SE VA DE MILLONARIOS? | El NUEVO REFUERZO que quiere | FICHAJES Y SALIDAS 2027",
-      "categoria": "Llegada",
-      "status": "desarrollo",
-      "score": 35,
-      "first_source": "Noticias Millonarios FC",
-      "timeline": [
-        {
-          "source": "Noticias Millonarios FC",
-          "handle": "@NoticiasMillonariosFC",
-          "tier": 3,
-          "postura": "afirma",
-          "when": "2026-12-17T17:30:23+00:00",
-          "url": "https://www.youtube.com/watch?v=jQbWEda1Rlo",
-          "is_first": true,
-          "when_label": "17 dic 12:30"
-        }
-      ]
-    },
-    {
-      "tema": "interes-temporadadehumo2-ya-estn",
-      "titulo": "#TemporadaDeHumo2 | YA ESTÁN LOS NOMBRES Y ES CUESTIÓN DE NEGOCIAR",
-      "categoria": "Interes",
-      "status": "desarrollo",
-      "score": 35,
-      "first_source": "Dimension Azul 1946",
-      "timeline": [
-        {
-          "source": "Dimension Azul 1946",
-          "handle": "@dimensionazul1946",
-          "tier": 3,
-          "postura": "afirma",
-          "when": "2026-12-17T09:30:26+00:00",
-          "url": "https://www.youtube.com/watch?v=XQj65xMVlfs",
-          "is_first": true,
-          "when_label": "17 dic 04:30"
-        }
-      ]
-    },
-    {
-      "tema": "interes-universitario",
-      "titulo": "Universitario QUIERE A R. UREÑA | D. Banguero SE VA | Jesús Rivas A NACIONAL | FICHAJES Y SALIDAS",
-      "categoria": "Interes",
-      "status": "desarrollo",
-      "score": 35,
-      "first_source": "Noticias Millonarios FC",
-      "timeline": [
-        {
-          "source": "Noticias Millonarios FC",
-          "handle": "@NoticiasMillonariosFC",
-          "tier": 3,
-          "postura": "afirma",
-          "when": "2026-12-16T22:15:30+00:00",
-          "url": "https://www.youtube.com/watch?v=uV6MTmciL-c",
-          "is_first": true,
-          "when_label": "16 dic 17:15"
-        }
-      ]
-    },
-    {
-      "tema": "salida-fagúndez",
-      "titulo": "El central COLOMBO VENEZOLANO que QUIERE MILLOS | Fagúndez SE VA DE SANTA FE | FICHAJES Y SALIDAS",
-      "categoria": "Salida",
-      "status": "desarrollo",
-      "score": 35,
-      "first_source": "Noticias Millonarios FC",
-      "timeline": [
-        {
-          "source": "Noticias Millonarios FC",
-          "handle": "@NoticiasMillonariosFC",
-          "tier": 3,
-          "postura": "afirma",
-          "when": "2026-12-15T22:15:25+00:00",
-          "url": "https://www.youtube.com/watch?v=KrFr9jf_fAQ",
-          "is_first": true,
-          "when_label": "15 dic 17:15"
-        }
-      ]
-    },
-    {
-      "tema": "renovacion-renovacin-o-ciclo",
-      "titulo": "🔵⚪ ¿RENOVACIÓN O CICLO CUMPLIDO PARA SERGIO MOSQUERA?",
-      "categoria": "Renovacion",
-      "status": "desarrollo",
-      "score": 35,
-      "first_source": "Casa Azul Radio TV",
-      "timeline": [
-        {
-          "source": "Casa Azul Radio TV",
-          "handle": "@CasaAzulRadioTV",
-          "tier": 3,
-          "postura": "afirma",
-          "when": "2026-12-14T21:04:00+00:00",
-          "url": "https://www.youtube.com/shorts/wxD9Rqa9kW0",
-          "is_first": true,
-          "when_label": "14 dic 16:04"
-        }
-      ]
-    },
-    {
-      "tema": "salida-sergio-mosquera",
-      "titulo": "Sergio Mosquera SE VA DE MILLONARIOS | Jesús Rivas EN LA MIRA | SORTEO CAMISETA DE CUADRADO",
-      "categoria": "Salida",
-      "status": "desarrollo",
-      "score": 35,
-      "first_source": "Noticias Millonarios FC",
-      "timeline": [
-        {
-          "source": "Noticias Millonarios FC",
-          "handle": "@NoticiasMillonariosFC",
-          "tier": 3,
-          "postura": "afirma",
-          "when": "2026-12-11T00:20:59+00:00",
-          "url": "https://www.youtube.com/watch?v=hSvLCt0Zn24",
-          "is_first": true,
-          "when_label": "10 dic 19:20"
-        }
-      ]
-    },
-    {
-      "tema": "llegada-las",
-      "titulo": "Las CUENTAS DE MILLONARIOS para LLEGAR A LA FINAL | Próximo partido HORA Y FECHA | ÚLTIMAS NOTICIAS",
-      "categoria": "Llegada",
-      "status": "desarrollo",
-      "score": 35,
-      "first_source": "Noticias Millonarios FC",
-      "timeline": [
-        {
-          "source": "Noticias Millonarios FC",
-          "handle": "@NoticiasMillonariosFC",
-          "tier": 3,
-          "postura": "afirma",
-          "when": "2026-12-06T16:00:30+00:00",
-          "url": "https://www.youtube.com/watch?v=i5uIPN5Y3A0",
-          "is_first": true,
-          "when_label": "6 dic 11:00"
-        }
-      ]
-    },
-    {
-      "tema": "llegada-contreras",
-      "titulo": "Contreras SANCIONADO 2 fechas | NUEVO JUGADOR Convocado | Previo Vs Bucaramanga",
-      "categoria": "Llegada",
-      "status": "desarrollo",
-      "score": 35,
-      "first_source": "Noticias Millonarios FC",
-      "timeline": [
-        {
-          "source": "Noticias Millonarios FC",
-          "handle": "@NoticiasMillonariosFC",
-          "tier": 3,
-          "postura": "afirma",
-          "when": "2026-12-04T23:33:44+00:00",
-          "url": "https://www.youtube.com/watch?v=lDL6qzlhaFY",
-          "is_first": true,
-          "when_label": "4 dic 18:33"
         }
       ]
     }
   ],
   "sources": [
     {
-      "handle": "@EduardoLuisOficial",
-      "name": "Eduardo Luis",
-      "type": "periodista",
-      "tier": 1,
-      "n_claims": 1,
+      "handle": "futbolred.com",
+      "name": "Futbolred",
+      "type": "prensa",
+      "tier": 2,
+      "n_claims": 2,
       "hits": 0,
       "misses": 0,
       "scoops": 0,
@@ -787,68 +620,8 @@
       "tier_earned": "Sin datos"
     },
     {
-      "handle": "@Las5DeMillos",
-      "name": "Las 5 de Millos",
-      "type": "partidario",
-      "tier": 3,
-      "n_claims": 1,
-      "hits": 0,
-      "misses": 0,
-      "scoops": 0,
-      "humo": 0,
-      "resolved": 0,
-      "accuracy": null,
-      "humo_rate": 0,
-      "tier_earned": "Sin datos"
-    },
-    {
       "handle": "@LosMillonariosNetTV",
       "name": "Los Millonarios .NET TV",
-      "type": "partidario",
-      "tier": 3,
-      "n_claims": 1,
-      "hits": 0,
-      "misses": 0,
-      "scoops": 0,
-      "humo": 0,
-      "resolved": 0,
-      "accuracy": null,
-      "humo_rate": 0,
-      "tier_earned": "Sin datos"
-    },
-    {
-      "handle": "@NoticiasMillonariosFC",
-      "name": "Noticias Millonarios FC",
-      "type": "partidario",
-      "tier": 3,
-      "n_claims": 7,
-      "hits": 0,
-      "misses": 0,
-      "scoops": 0,
-      "humo": 0,
-      "resolved": 0,
-      "accuracy": null,
-      "humo_rate": 0,
-      "tier_earned": "Sin datos"
-    },
-    {
-      "handle": "@dimensionazul1946",
-      "name": "Dimension Azul 1946",
-      "type": "partidario",
-      "tier": 3,
-      "n_claims": 1,
-      "hits": 0,
-      "misses": 0,
-      "scoops": 0,
-      "humo": 0,
-      "resolved": 0,
-      "accuracy": null,
-      "humo_rate": 0,
-      "tier_earned": "Sin datos"
-    },
-    {
-      "handle": "@CasaAzulRadioTV",
-      "name": "Casa Azul Radio TV",
       "type": "partidario",
       "tier": 3,
       "n_claims": 1,
