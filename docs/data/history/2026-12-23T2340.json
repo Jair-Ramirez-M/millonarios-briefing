@@ -1,0 +1,459 @@
+{
+  "generated_at": "2026-12-23T23:40:01.656883-05:00",
+  "shift": "tarde",
+  "shift_label": "Edicion Tarde",
+  "team": "Millonarios FC",
+  "stats": {
+    "items": 7,
+    "sources": 5,
+    "rumors": 14
+  },
+  "summary": "Se procesaron 7 publicaciones de 5 fuentes en las ultimas horas sobre Millonarios FC. Lo mas reciente: El jugador que rechazó a Millonarios e irá a otro club del FPC; Mackalister se despide de Millonarios: “Con el dolor de mi alma...”; Millonarios y Santa Fe ya conocen su calendario para la Liga Betplay 2027-I.",
+  "items": [
+    {
+      "id": "3c30eb9e5e63c6d0",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "El jugador que rechazó a Millonarios e irá a otro club del FPC",
+      "source": "Colombia.com",
+      "source_handle": "colombia.com",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "23:33",
+      "url": "https://www.colombia.com/futbol/liga-colombiana/sergio-mosquera-rechazo-millonarios-e-ira-a-atletico-bucaramanga-617937"
+    },
+    {
+      "id": "868eaca5b5680b93",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "Mackalister se despide de Millonarios: “Con el dolor de mi alma...”",
+      "source": "Colombia",
+      "source_handle": "colombia.as.com",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "23:33",
+      "url": "https://colombia.as.com/futbol/mackalister-silva-se-despide-de-millonarios-con-el-dolor-de-mi-alma-f202612-n/"
+    },
+    {
+      "id": "f830e6653757f546",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "Millonarios y Santa Fe ya conocen su calendario para la Liga Betplay 2027-I",
+      "source": "El Espectador",
+      "source_handle": "elespectador.com",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "23:33",
+      "url": "https://www.elespectador.com/deportes/futbol-colombiano/millonarios-y-santa-fe-ya-conocen-su-calendario-para-la-liga-betplay-2027-i/"
+    },
+    {
+      "id": "834c3cf16dd22886",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "Atlético Nacional y Millonarios habrían consultado por Johan Rojas",
+      "source": "Primer Tiempo",
+      "source_handle": "primertiempo.co",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "23:33",
+      "url": "https://primertiempo.co/futbol/atletico-nacional-y-millonarios-habrian-consultado-por-johan-rojas/"
+    },
+    {
+      "id": "22ebf9655d4be186",
+      "tag": "Mercado",
+      "tipo": "noticia",
+      "title": "Falcao despide a Mackalister Silva tras su salida de Millonarios",
+      "source": "Primer Tiempo",
+      "source_handle": "primertiempo.co",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "23:33",
+      "url": "https://primertiempo.co/futbol/falcao-despide-a-mackalister-silva-tras-su-salida-de-millonarios/"
+    },
+    {
+      "id": "acbd390fa491a52f",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "David Mackalister Silva, el último ídolo de Millonarios",
+      "source": "El Espectador",
+      "source_handle": "elespectador.com",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "23:33",
+      "url": "https://www.elespectador.com/deportes/futbol-colombiano/millonarios/david-mackalister-silva-el-ultimo-idolo-de-millonarios/"
+    },
+    {
+      "id": "4eed2518bf3213a4",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "David Mackalister Silva, con emotivas palabras, se despidió de Millonarios",
+      "source": "Futbolred",
+      "source_handle": "futbolred.com",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "15:40",
+      "url": "https://www.futbolred.com/futbol-colombiano/liga-betplay/david-mackalister-silva-se-despide-de-millonarios-tras-mas-de-una-decada-como-referente-276728"
+    }
+  ],
+  "rumors": [
+    {
+      "tema": "salida-falcao",
+      "titulo": "Falcao despide a Mackalister Silva tras su salida de Millonarios",
+      "categoria": "Salida",
+      "status": "desarrollo",
+      "score": 77,
+      "first_source": "Futbolred",
+      "timeline": [
+        {
+          "source": "Futbolred",
+          "handle": "futbolred.com",
+          "tier": 2,
+          "postura": "afirma",
+          "when": "2026-12-23T03:03:13+00:00",
+          "url": "https://www.futbolred.com/futbol-colombiano/liga-betplay/falcao-cuadrado-y-andres-llinas-despidieron-a-mackalister-silva-tras-su-salida-de-millonarios-276713",
+          "is_first": true,
+          "when_label": "Ayer 22:03"
+        },
+        {
+          "source": "Primer Tiempo",
+          "handle": "primertiempo.co",
+          "tier": 2,
+          "postura": "afirma",
+          "when": "2026-12-23T23:33:00-05:00",
+          "url": "https://primertiempo.co/futbol/falcao-despide-a-mackalister-silva-tras-su-salida-de-millonarios/",
+          "is_first": false,
+          "when_label": "Hoy 23:33"
+        }
+      ]
+    },
+    {
+      "tema": "salida-mackalister-silva",
+      "titulo": "Millonarios confirmó la salida de Mackalister Silva: el capitán se despide tras 11 años",
+      "categoria": "Salida",
+      "status": "desarrollo",
+      "score": 62,
+      "first_source": "El Espectador",
+      "timeline": [
+        {
+          "source": "El Espectador",
+          "handle": "elespectador.com",
+          "tier": 2,
+          "postura": "afirma",
+          "when": "2026-12-22T23:23:00-05:00",
+          "url": "https://www.elespectador.com/deportes/futbol-colombiano/millonarios/millonarios-confirmo-la-salida-de-mackalister-silva-el-capitan-se-despide-tras-11-anos/",
+          "is_first": true,
+          "when_label": "Ayer 23:23"
+        }
+      ]
+    },
+    {
+      "tema": "interes-juan-pablo-patiño",
+      "titulo": "Millonarios buscaría a Juan Pablo Patiño: así va la negociación",
+      "categoria": "Interes",
+      "status": "desarrollo",
+      "score": 62,
+      "first_source": "Primer Tiempo",
+      "timeline": [
+        {
+          "source": "Primer Tiempo",
+          "handle": "primertiempo.co",
+          "tier": 2,
+          "postura": "afirma",
+          "when": "2026-12-22T23:23:00-05:00",
+          "url": "https://primertiempo.co/futbol/millonarios-buscaria-a-juan-pablo-patino-asi-va-la-negociacion/",
+          "is_first": true,
+          "when_label": "Ayer 23:23"
+        }
+      ]
+    },
+    {
+      "tema": "salida-santiago-giordana",
+      "titulo": "Santiago Giordana sale de Millonarios tras un año sin jugar",
+      "categoria": "Salida",
+      "status": "desarrollo",
+      "score": 62,
+      "first_source": "Primer Tiempo",
+      "timeline": [
+        {
+          "source": "Primer Tiempo",
+          "handle": "primertiempo.co",
+          "tier": 2,
+          "postura": "afirma",
+          "when": "2026-12-22T23:23:00-05:00",
+          "url": "https://primertiempo.co/futbol/santiago-giordana-sale-de-millonarios-tras-un-ano-sin-jugar/",
+          "is_first": true,
+          "when_label": "Ayer 23:23"
+        }
+      ]
+    },
+    {
+      "tema": "renovacion-rodrigo-contreras",
+      "titulo": "Rodrigo Contreras quiere ser campeón con Millonarios: ¿qué falta para su renovación?",
+      "categoria": "Renovacion",
+      "status": "desarrollo",
+      "score": 62,
+      "first_source": "Primer Tiempo",
+      "timeline": [
+        {
+          "source": "Primer Tiempo",
+          "handle": "primertiempo.co",
+          "tier": 2,
+          "postura": "afirma",
+          "when": "2026-12-21T22:30:00-05:00",
+          "url": "https://primertiempo.co/futbol/rodrigo-contreras-quiere-ser-campeon-con-millonarios-que-falta-para-su-renovacion/",
+          "is_first": true,
+          "when_label": "21 dic 22:30"
+        }
+      ]
+    },
+    {
+      "tema": "salida-los",
+      "titulo": "Los equipos que quieren a David Silva si se va de Millonarios",
+      "categoria": "Salida",
+      "status": "desarrollo",
+      "score": 62,
+      "first_source": "Colombia.com",
+      "timeline": [
+        {
+          "source": "Colombia.com",
+          "handle": "colombia.com",
+          "tier": 2,
+          "postura": "afirma",
+          "when": "2026-12-18T17:27:00-05:00",
+          "url": "https://www.colombia.com/futbol/liga-colombiana/david-silva-2027-los-dos-equipos-que-lo-quieren-en-la-liga-617194",
+          "is_first": true,
+          "when_label": "18 dic 17:27"
+        }
+      ]
+    },
+    {
+      "tema": "salida-millonarios-confirm-una",
+      "titulo": "Millonarios confirmó una nueva salida de cara a 2027: ya son seis los que se van",
+      "categoria": "Salida",
+      "status": "desarrollo",
+      "score": 62,
+      "first_source": "El Espectador",
+      "timeline": [
+        {
+          "source": "El Espectador",
+          "handle": "elespectador.com",
+          "tier": 2,
+          "postura": "afirma",
+          "when": "2026-12-18T17:27:00-05:00",
+          "url": "https://www.elespectador.com/deportes/futbol-colombiano/millonarios/millonarios-confirmo-una-nueva-salida-de-cara-a-2027-ya-son-seis-los-que-se-van/",
+          "is_first": true,
+          "when_label": "18 dic 17:27"
+        }
+      ]
+    },
+    {
+      "tema": "interes-ureña",
+      "titulo": "La respuesta de Millonarios a oferta por Ureña",
+      "categoria": "Interes",
+      "status": "desarrollo",
+      "score": 62,
+      "first_source": "Colombia.com",
+      "timeline": [
+        {
+          "source": "Colombia.com",
+          "handle": "colombia.com",
+          "tier": 2,
+          "postura": "afirma",
+          "when": "2026-12-18T17:27:00-05:00",
+          "url": "https://www.colombia.com/futbol/liga-colombiana/millonarios-2027-que-le-respondio-a-universitario-por-urena-617178",
+          "is_first": true,
+          "when_label": "18 dic 17:27"
+        }
+      ]
+    },
+    {
+      "tema": "salida-julián-angulo",
+      "titulo": "Millonarios confirma la salida de Julián Angulo, su quinta baja",
+      "categoria": "Salida",
+      "status": "desarrollo",
+      "score": 62,
+      "first_source": "Primer Tiempo",
+      "timeline": [
+        {
+          "source": "Primer Tiempo",
+          "handle": "primertiempo.co",
+          "tier": 2,
+          "postura": "afirma",
+          "when": "2026-12-17T15:22:00-05:00",
+          "url": "https://primertiempo.co/futbol/millonarios-confirma-la-salida-de-julian-angulo-su-quinta-baja/",
+          "is_first": true,
+          "when_label": "17 dic 15:22"
+        }
+      ]
+    },
+    {
+      "tema": "renovacion-millonarios-sigue-renovando",
+      "titulo": "Millonarios sigue renovando su plantilla: confirmó su quinta salida para 2027",
+      "categoria": "Renovacion",
+      "status": "desarrollo",
+      "score": 62,
+      "first_source": "El Espectador",
+      "timeline": [
+        {
+          "source": "El Espectador",
+          "handle": "elespectador.com",
+          "tier": 2,
+          "postura": "afirma",
+          "when": "2026-12-17T15:22:00-05:00",
+          "url": "https://www.elespectador.com/deportes/futbol-colombiano/millonarios/millonarios-sigue-renovando-su-plantilla-confirmo-su-quinta-salida-para-2027/",
+          "is_first": true,
+          "when_label": "17 dic 15:22"
+        }
+      ]
+    },
+    {
+      "tema": "interes-rodrigo-ureña",
+      "titulo": "Rodrigo Ureña: Universitario buscaría negociar con Millonarios",
+      "categoria": "Interes",
+      "status": "desarrollo",
+      "score": 62,
+      "first_source": "Primer Tiempo",
+      "timeline": [
+        {
+          "source": "Primer Tiempo",
+          "handle": "primertiempo.co",
+          "tier": 2,
+          "postura": "afirma",
+          "when": "2026-12-16T23:26:00-05:00",
+          "url": "https://primertiempo.co/futbol/rodrigo-urena-universitario-buscaria-negociar-con-millonarios/",
+          "is_first": true,
+          "when_label": "16 dic 23:26"
+        }
+      ]
+    },
+    {
+      "tema": "interes-franco-cristaldo",
+      "titulo": "Millonarios estudia una oferta por Franco Cristaldo",
+      "categoria": "Interes",
+      "status": "desarrollo",
+      "score": 62,
+      "first_source": "Primer Tiempo",
+      "timeline": [
+        {
+          "source": "Primer Tiempo",
+          "handle": "primertiempo.co",
+          "tier": 2,
+          "postura": "afirma",
+          "when": "2026-12-14T21:32:00-05:00",
+          "url": "https://primertiempo.co/futbol/millonarios-estudia-una-oferta-por-franco-cristaldo/",
+          "is_first": true,
+          "when_label": "14 dic 21:32"
+        }
+      ]
+    },
+    {
+      "tema": "llegada-el-primer-fichaje",
+      "titulo": "El primer fichaje de Millonarios para 2027",
+      "categoria": "Llegada",
+      "status": "desarrollo",
+      "score": 62,
+      "first_source": "Colombia.com",
+      "timeline": [
+        {
+          "source": "Colombia.com",
+          "handle": "colombia.com",
+          "tier": 2,
+          "postura": "afirma",
+          "when": "2026-12-14T21:32:00-05:00",
+          "url": "https://www.colombia.com/futbol/liga-colombiana/millonarios-2027-jhoan-hernandez-regresaria-desde-botafogo-616574",
+          "is_first": true,
+          "when_label": "14 dic 21:32"
+        }
+      ]
+    },
+    {
+      "tema": "renovacion-millonarios-confirm-cuatro",
+      "titulo": "Millonarios confirmó cuatro salidas y prepara una profunda renovación para 2027",
+      "categoria": "Renovacion",
+      "status": "desarrollo",
+      "score": 62,
+      "first_source": "Primer Tiempo",
+      "timeline": [
+        {
+          "source": "Primer Tiempo",
+          "handle": "primertiempo.co",
+          "tier": 2,
+          "postura": "afirma",
+          "when": "2026-12-14T21:32:00-05:00",
+          "url": "https://primertiempo.co/futbol/millonarios-confirmo-cuatro-salidas-y-prepara-una-profunda-renovacion-para-2027/",
+          "is_first": true,
+          "when_label": "14 dic 21:32"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "handle": "primertiempo.co",
+      "name": "Primer Tiempo",
+      "type": "prensa",
+      "tier": 2,
+      "n_claims": 8,
+      "hits": 0,
+      "misses": 0,
+      "scoops": 0,
+      "humo": 0,
+      "resolved": 0,
+      "accuracy": null,
+      "humo_rate": 0,
+      "tier_earned": "Sin datos"
+    },
+    {
+      "handle": "futbolred.com",
+      "name": "Futbolred",
+      "type": "prensa",
+      "tier": 2,
+      "n_claims": 1,
+      "hits": 0,
+      "misses": 0,
+      "scoops": 0,
+      "humo": 0,
+      "resolved": 0,
+      "accuracy": null,
+      "humo_rate": 0,
+      "tier_earned": "Sin datos"
+    },
+    {
+      "handle": "elespectador.com",
+      "name": "El Espectador",
+      "type": "prensa",
+      "tier": 2,
+      "n_claims": 3,
+      "hits": 0,
+      "misses": 0,
+      "scoops": 0,
+      "humo": 0,
+      "resolved": 0,
+      "accuracy": null,
+      "humo_rate": 0,
+      "tier_earned": "Sin datos"
+    },
+    {
+      "handle": "colombia.com",
+      "name": "Colombia.com",
+      "type": "prensa",
+      "tier": 2,
+      "n_claims": 3,
+      "hits": 0,
+      "misses": 0,
+      "scoops": 0,
+      "humo": 0,
+      "resolved": 0,
+      "accuracy": null,
+      "humo_rate": 0,
+      "tier_earned": "Sin datos"
+    }
+  ]
+}
