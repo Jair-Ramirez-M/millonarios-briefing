@@ -1,15 +1,93 @@
 {
-  "generated_at": "2026-12-27T12:53:00.696346-05:00",
-  "shift": "manana",
-  "shift_label": "Edicion Manana",
+  "generated_at": "2026-12-27T23:26:59.706247-05:00",
+  "shift": "tarde",
+  "shift_label": "Edicion Tarde",
   "team": "Millonarios FC",
   "stats": {
-    "items": 9,
+    "items": 10,
     "sources": 6,
     "rumors": 26
   },
-  "summary": "Se procesaron 9 publicaciones de 6 fuentes en las ultimas horas sobre Millonarios FC. Lo mas reciente: Millonarios: una de sus figuras sería el fichaje de un equipo peruano; Danovis Banguero podría volver a Cúcuta tras su paso por Millonarios; Los técnicos se van, los jugadores pasarán..",
+  "summary": "Se procesaron 10 publicaciones de 6 fuentes en las ultimas horas sobre Millonarios FC. Lo mas reciente: Millonarios: el jugador que volvería para 2027; ¿Se le escapará la tortuga? Millonarios podría perder a Contreras por un ex; Millonarios sigue sin confirmar a Rodrigo Contreras y desde Perú revelan que podrían arrebatárselo.",
   "items": [
+    {
+      "id": "7717821f3fb2443d",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "Millonarios: el jugador que volvería para 2027",
+      "source": "Colombia.com",
+      "source_handle": "colombia.com",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "23:26",
+      "url": "https://www.colombia.com/futbol/liga-colombiana/the-last-dance-el-jugador-que-volveria-a-millonarios-para-2027-618302"
+    },
+    {
+      "id": "fab2205df3098de3",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "¿Se le escapará la tortuga? Millonarios podría perder a Contreras por un ex",
+      "source": "Futbolred",
+      "source_handle": "futbolred.com",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "20:22",
+      "url": "https://www.futbolred.com/futbol-colombiano/liga-betplay/fabian-bustos-se-llevaria-a-rodrigo-contreras-a-universitario-de-peru-si-millonarios-no-lo-firma-276787"
+    },
+    {
+      "id": "750856cfc4c0fc33",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "Millonarios sigue sin confirmar a Rodrigo Contreras y desde Perú revelan que podrían arrebatárselo",
+      "source": "El Tiempo Deportes",
+      "source_handle": "eltiempo.com",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "19:47",
+      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/millonarios-sigue-sin-confirmar-a-rodrigo-contreras-y-desde-peru-revelan-que-podrian-arrebatarselo-3612169"
+    },
+    {
+      "id": "ee86d36687e0337f",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "Millonarios alista su nómina para 2027: Sebastián Valencia está en la mira de dos equipos colombianos",
+      "source": "El Tiempo Deportes",
+      "source_handle": "eltiempo.com",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "17:55",
+      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/millonarios-alista-su-nomina-para-2027-sebastian-valencia-esta-en-la-mira-de-dos-equipos-colombianos-3612148"
+    },
+    {
+      "id": "a3dfb6d525882853",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "Millonarios podría perder a Sebastián Valencia: dos clubes preguntan por él",
+      "source": "Futbolred",
+      "source_handle": "futbolred.com",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "17:11",
+      "url": "https://www.futbolred.com/futbol-colombiano/liga-betplay/sebastian-valencia-saldria-de-millonarios-medellin-y-bucaramanga-buscan-su-fichaje-276783"
+    },
+    {
+      "id": "9e5a83d5aff4fbdb",
+      "tag": "Mercado",
+      "tipo": "noticia",
+      "title": "Millonarios: Alberto Gamero pidió dos fichajes para la temporada 2027",
+      "source": "Colombia.com",
+      "source_handle": "colombia.com",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "19:28",
+      "url": "https://www.colombia.com/futbol/liga-colombiana/alberto-gamero-pidio-dos-fichajes-para-millonarios-618294"
+    },
     {
       "id": "a4733404d559968a",
       "tag": "Mercado",
@@ -20,7 +98,7 @@
       "source_type": "prensa",
       "cred": "media",
       "date": "Hoy",
-      "time": "12:53",
+      "time": "19:28",
       "url": "https://www.colombia.com/futbol/liga-colombiana/el-jugador-de-millonarios-que-ficharia-por-un-equipo-peruano-618283"
     },
     {
@@ -33,7 +111,7 @@
       "source_type": "prensa",
       "cred": "media",
       "date": "Hoy",
-      "time": "12:53",
+      "time": "19:28",
       "url": "https://primertiempo.co/futbol/danovis-banguero-podria-volver-a-cucuta-tras-su-paso-por-millonarios/"
     },
     {
@@ -61,71 +139,6 @@
       "date": "Hoy",
       "time": "09:29",
       "url": "https://www.youtube.com/shorts/PK-0QEb60VQ"
-    },
-    {
-      "id": "575b6de03236c049",
-      "tag": "Mercado",
-      "tipo": "noticia",
-      "title": "#TemporadaDeHumo4 | SE VIENEN SALIDAS Y LAS PRIORIDADES SE MANTIENEN",
-      "source": "Dimension Azul 1946",
-      "source_handle": "@dimensionazul1946",
-      "source_type": "partidario",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "23:03",
-      "url": "https://www.youtube.com/watch?v=aV57kYI69sQ"
-    },
-    {
-      "id": "a0defc0d10177df0",
-      "tag": "Plantel",
-      "tipo": "noticia",
-      "title": "¿Vuelve Radamel Falcao García a Millonarios?",
-      "source": "Noticias Millonarios FC",
-      "source_handle": "@NoticiasMillonariosFC",
-      "source_type": "partidario",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "19:17",
-      "url": "https://www.youtube.com/shorts/1DrEiOSi3YI"
-    },
-    {
-      "id": "8c7d275e494dfe81",
-      "tag": "Mercado",
-      "tipo": "noticia",
-      "title": "El CASO RODRIGO UREÑA | ¿Se va SEBASTIÁN VALENCIA? | Danovis Banguero A CÚCUTA | FICHAJES Y SALIDAS",
-      "source": "Noticias Millonarios FC",
-      "source_handle": "@NoticiasMillonariosFC",
-      "source_type": "partidario",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "18:51",
-      "url": "https://www.youtube.com/watch?v=ko10gZ22yo4"
-    },
-    {
-      "id": "fdd67dd646f56659",
-      "tag": "Renovacion",
-      "tipo": "noticia",
-      "title": "La duración del nuevo contrato fue la razón por la que Sergio Mosquera no renovó con Millonarios.",
-      "source": "Los Millonarios .NET TV",
-      "source_handle": "@LosMillonariosNetTV",
-      "source_type": "partidario",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "14:10",
-      "url": "https://www.youtube.com/shorts/ZFcwX6DTg6A"
-    },
-    {
-      "id": "9fbfb76bd87495fa",
-      "tag": "Renovacion",
-      "tipo": "noticia",
-      "title": "La duración del nuevo contrato fue la razón por la que Sergio Mosquera no renovó con Millonarios.",
-      "source": "Las 5 de Millos",
-      "source_handle": "@Las5DeMillos",
-      "source_type": "partidario",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "14:07",
-      "url": "https://www.youtube.com/shorts/xjJwLpC0xQA"
     }
   ],
   "rumors": [
@@ -162,10 +175,10 @@
           "handle": "colombia.com",
           "tier": 2,
           "postura": "afirma",
-          "when": "2026-12-27T17:53:00.627827+00:00",
+          "when": "2026-12-27T19:28:00-05:00",
           "url": "https://www.colombia.com/futbol/liga-colombiana/el-jugador-de-millonarios-que-ficharia-por-un-equipo-peruano-618283",
           "is_first": true,
-          "when_label": "Hoy 12:53"
+          "when_label": "Hoy 19:28"
         }
       ]
     },
