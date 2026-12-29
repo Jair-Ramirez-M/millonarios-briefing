@@ -1,15 +1,41 @@
 {
-  "generated_at": "2026-12-29T00:42:07.589694-05:00",
-  "shift": "manana",
-  "shift_label": "Edicion Manana",
+  "generated_at": "2026-12-29T14:43:50.630015-05:00",
+  "shift": "tarde",
+  "shift_label": "Edicion Tarde",
   "team": "Millonarios FC",
   "stats": {
-    "items": 11,
-    "sources": 4,
-    "rumors": 18
+    "items": 15,
+    "sources": 9,
+    "rumors": 23
   },
-  "summary": "Se procesaron 11 publicaciones de 4 fuentes en las ultimas horas sobre Millonarios FC. Lo mas reciente: EN VIVO Últimas noticias de FICHAJES DE MILLONARIOS | Burrai SUENA PARA UNIVERSITARIO | Ureña SE VA?; Millonarios: un jugador tendría definida su salida para 2027; Millonarios alista la billetera: Buscarán un ’10’ argentino.",
+  "summary": "Se procesaron 15 publicaciones de 9 fuentes en las ultimas horas sobre Millonarios FC. Lo mas reciente: Rodrigo Contreras se encamina a seguir en Millonarios; Millonarios: Universitario evalúa pagar la cláusula de Rodrigo Ureña; EN VIVO Últimas noticias de FICHAJES DE MILLONARIOS | Burrai SUENA PARA UNIVERSITARIO | Ureña SE VA?.",
   "items": [
+    {
+      "id": "06e66966ab7a13ec",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "Rodrigo Contreras se encamina a seguir en Millonarios",
+      "source": "Primer Tiempo",
+      "source_handle": "primertiempo.co",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "14:43",
+      "url": "https://primertiempo.co/futbol/rodrigo-contreras-se-encamina-a-seguir-en-millonarios/"
+    },
+    {
+      "id": "d1a6e8b9f9165e85",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "Millonarios: Universitario evalúa pagar la cláusula de Rodrigo Ureña",
+      "source": "Primer Tiempo",
+      "source_handle": "primertiempo.co",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "14:43",
+      "url": "https://primertiempo.co/futbol/millonarios-universitario-evalua-pagar-la-clausula-de-rodrigo-urena/"
+    },
     {
       "id": "800bd058bcc6bee1",
       "tag": "Mercado",
@@ -19,9 +45,87 @@
       "source_handle": "@NoticiasMillonariosFC",
       "source_type": "partidario",
       "cred": "media",
-      "date": "Ayer",
-      "time": "19:41",
+      "date": "Hoy",
+      "time": "14:00",
       "url": "https://www.youtube.com/watch?v=hAwR1g0oZ4c"
+    },
+    {
+      "id": "03d4fb9ccb2a8347",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "Danovis Banguero tendría nuevo equipo en Colombia: Atlético Bucaramanga ya conversa con el lateral que saldría libre de Millonarios",
+      "source": "El Tiempo Deportes",
+      "source_handle": "eltiempo.com",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "13:49",
+      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/danovis-banguero-tendria-nuevo-equipo-en-colombia-atletico-bucaramanga-ya-conversa-con-el-lateral-que-saldria-libre-de-millonarios-3612571"
+    },
+    {
+      "id": "10446fbca4f132f5",
+      "tag": "Mercado",
+      "tipo": "noticia",
+      "title": "Danovis Banguero ya tiene posible destino tras su salida de Millonarios: llegaría libre a su nuevo club",
+      "source": "Futbolred",
+      "source_handle": "futbolred.com",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "13:25",
+      "url": "https://www.futbolred.com/futbol-colombiano/liga-betplay/bucaramanga-danovis-banguero-ya-tiene-posible-destino-tras-su-salida-de-millonarios-276832"
+    },
+    {
+      "id": "f33821488c41260f",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "🚨 MILLOS BUSCA UN 10 ARGENTINO. JUNIOR INSISTE EN DUVÁN VERGARA? NUEVO LATERAL PARA NACIONAL. MTF",
+      "source": "Eduardo Luis",
+      "source_handle": "@EduardoLuisOficial",
+      "source_type": "periodista",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "13:10",
+      "url": "https://www.youtube.com/watch?v=ya4_UYvrU_c"
+    },
+    {
+      "id": "a78979cf6815fc32",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "#TemporadaDeHumo5 | TIRARON CAMBIADO AL VOLANTE 10 PERO YA HAY AVANCES",
+      "source": "Dimension Azul 1946",
+      "source_handle": "@dimensionazul1946",
+      "source_type": "partidario",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "05:05",
+      "url": "https://www.youtube.com/watch?v=HLLfEBYwuRM"
+    },
+    {
+      "id": "c539eb3acabff8bf",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "Temporada de humo MIlonarios No  2 2027-1: acuerdo por el lateral izquierdo, prioridad el enganche",
+      "source": "Los Millonarios .NET TV",
+      "source_handle": "@LosMillonariosNetTV",
+      "source_type": "partidario",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "00:12",
+      "url": "https://www.youtube.com/watch?v=jOLC40ujz7s"
+    },
+    {
+      "id": "5bb42f945cb81995",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "Temporada de humo MIlonarios No  2 2027-1: acuerdo por el lateral izquierdo, prioridad el enganche",
+      "source": "Las 5 de Millos",
+      "source_handle": "@Las5DeMillos",
+      "source_type": "partidario",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "00:10",
+      "url": "https://www.youtube.com/watch?v=J7GyPEx6HIk"
     },
     {
       "id": "7b9b12b6ce0cc7c0",
@@ -100,58 +204,6 @@
       "date": "Ayer",
       "time": "17:15",
       "url": "https://www.youtube.com/watch?v=HZ8lpI8sfG4"
-    },
-    {
-      "id": "dc1095ef7f7fa092",
-      "tag": "Plantel",
-      "tipo": "noticia",
-      "title": "🚨 JUNIOR SE REFUERZA BIEN? QUÉ PASA EN MILLOS? NACIONAL VA POR OTRO 10? SANTA FE COMPRÓ UN CRACK.",
-      "source": "Eduardo Luis",
-      "source_handle": "@EduardoLuisOficial",
-      "source_type": "periodista",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "13:12",
-      "url": "https://www.youtube.com/watch?v=mMHw3zqHbQk"
-    },
-    {
-      "id": "0c6c13414d908758",
-      "tag": "Mercado",
-      "tipo": "noticia",
-      "title": "Millonarios tendría en su radar a Matías Palavecino como refuerzo creativo",
-      "source": "Futbolred",
-      "source_handle": "futbolred.com",
-      "source_type": "prensa",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "11:50",
-      "url": "https://www.futbolred.com/futbol-colombiano/liga-betplay/millonarios-apunta-a-matias-palavecino-como-refuerzo-creativo-para-la-temporada-2027-276800"
-    },
-    {
-      "id": "a3dfb6d525882853",
-      "tag": "Plantel",
-      "tipo": "noticia",
-      "title": "Millonarios podría perder a Sebastián Valencia: dos clubes preguntan por él",
-      "source": "Futbolred",
-      "source_handle": "futbolred.com",
-      "source_type": "prensa",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "07:17",
-      "url": "https://www.futbolred.com/futbol-colombiano/liga-betplay/sebastian-valencia-saldria-de-millonarios-medellin-y-bucaramanga-buscan-su-fichaje-276783"
-    },
-    {
-      "id": "fab2205df3098de3",
-      "tag": "Plantel",
-      "tipo": "noticia",
-      "title": "¿Se le escapará la tortuga? Millonarios podría perder a Contreras por un ex",
-      "source": "Futbolred",
-      "source_handle": "futbolred.com",
-      "source_type": "prensa",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "07:15",
-      "url": "https://www.futbolred.com/futbol-colombiano/liga-betplay/fabian-bustos-se-llevaria-a-rodrigo-contreras-a-universitario-de-peru-si-millonarios-no-lo-firma-276787"
     }
   ],
   "rumors": [
@@ -172,6 +224,26 @@
           "url": "https://www.youtube.com/watch?v=ziaaz_2UFNY",
           "is_first": true,
           "when_label": "21 dic 11:26"
+        }
+      ]
+    },
+    {
+      "tema": "salida-danovis-banguero",
+      "titulo": "Danovis Banguero ya tiene posible destino tras su salida de Millonarios: llegaría libre a su nuevo club",
+      "categoria": "Salida",
+      "status": "desarrollo",
+      "score": 62,
+      "first_source": "Futbolred",
+      "timeline": [
+        {
+          "source": "Futbolred",
+          "handle": "futbolred.com",
+          "tier": 2,
+          "postura": "afirma",
+          "when": "2026-12-29T18:25:06+00:00",
+          "url": "https://www.futbolred.com/futbol-colombiano/liga-betplay/bucaramanga-danovis-banguero-ya-tiene-posible-destino-tras-su-salida-de-millonarios-276832",
+          "is_first": true,
+          "when_label": "Hoy 13:25"
         }
       ]
     },
@@ -252,6 +324,26 @@
           "url": "https://primertiempo.co/futbol/falcao-despide-a-mackalister-silva-tras-su-salida-de-millonarios/",
           "is_first": true,
           "when_label": "23 dic 23:33"
+        }
+      ]
+    },
+    {
+      "tema": "llegada-antonio-casale",
+      "titulo": "El año más vergonzoso de Millonarios: 2026 fue un desastre y así llega a 2027 | Antonio Casale",
+      "categoria": "Llegada",
+      "status": "desarrollo",
+      "score": 62,
+      "first_source": "Casale Sports",
+      "timeline": [
+        {
+          "source": "Casale Sports",
+          "handle": "@CasaleSports",
+          "tier": 2,
+          "postura": "afirma",
+          "when": "2026-12-23T00:14:26+00:00",
+          "url": "https://www.youtube.com/watch?v=2rhC4Q1Uj7k",
+          "is_first": true,
+          "when_label": "22 dic 19:14"
         }
       ]
     },
@@ -396,22 +488,62 @@
       ]
     },
     {
-      "tema": "salida-julián-angulo",
-      "titulo": "Millonarios confirma la salida de Julián Angulo, su quinta baja",
-      "categoria": "Salida",
+      "tema": "renovacion-sergio-mosquera",
+      "titulo": "La duración del nuevo contrato fue la razón por la que Sergio Mosquera no renovó con Millonarios.",
+      "categoria": "Renovacion",
       "status": "desarrollo",
-      "score": 62,
-      "first_source": "Primer Tiempo",
+      "score": 40,
+      "first_source": "Las 5 de Millos",
       "timeline": [
         {
-          "source": "Primer Tiempo",
-          "handle": "primertiempo.co",
-          "tier": 2,
+          "source": "Las 5 de Millos",
+          "handle": "@Las5DeMillos",
+          "tier": 3,
           "postura": "afirma",
-          "when": "2026-12-17T15:22:00-05:00",
-          "url": "https://primertiempo.co/futbol/millonarios-confirma-la-salida-de-julian-angulo-su-quinta-baja/",
+          "when": "2026-12-26T19:07:36+00:00",
+          "url": "https://www.youtube.com/shorts/xjJwLpC0xQA",
           "is_first": true,
-          "when_label": "17 dic 15:22"
+          "when_label": "26 dic 14:07"
+        },
+        {
+          "source": "Los Millonarios .NET TV",
+          "handle": "@LosMillonariosNetTV",
+          "tier": 3,
+          "postura": "afirma",
+          "when": "2026-12-26T19:10:04+00:00",
+          "url": "https://www.youtube.com/shorts/ZFcwX6DTg6A",
+          "is_first": false,
+          "when_label": "26 dic 14:10"
+        }
+      ]
+    },
+    {
+      "tema": "salida-rodrigo-ureña",
+      "titulo": "La posible salida de Rodrigo Ureña abre interrogantes sobre el futuro de Millonarios.",
+      "categoria": "Salida",
+      "status": "desarrollo",
+      "score": 40,
+      "first_source": "Los Millonarios .NET TV",
+      "timeline": [
+        {
+          "source": "Los Millonarios .NET TV",
+          "handle": "@LosMillonariosNetTV",
+          "tier": 3,
+          "postura": "afirma",
+          "when": "2026-12-21T15:37:03+00:00",
+          "url": "https://www.youtube.com/shorts/MffimAGpHNE",
+          "is_first": true,
+          "when_label": "21 dic 10:37"
+        },
+        {
+          "source": "Las 5 de Millos",
+          "handle": "@Las5DeMillos",
+          "tier": 3,
+          "postura": "afirma",
+          "when": "2026-12-21T15:39:47+00:00",
+          "url": "https://www.youtube.com/shorts/EKtk_bV4sWc",
+          "is_first": false,
+          "when_label": "21 dic 10:39"
         }
       ]
     },
@@ -476,6 +608,26 @@
       ]
     },
     {
+      "tema": "interes-temporadadehumo2-ya-estn",
+      "titulo": "#TemporadaDeHumo2 | YA ESTÁN LOS NOMBRES Y ES CUESTIÓN DE NEGOCIAR",
+      "categoria": "Interes",
+      "status": "desarrollo",
+      "score": 35,
+      "first_source": "Dimension Azul 1946",
+      "timeline": [
+        {
+          "source": "Dimension Azul 1946",
+          "handle": "@dimensionazul1946",
+          "tier": 3,
+          "postura": "afirma",
+          "when": "2026-12-17T09:30:26+00:00",
+          "url": "https://www.youtube.com/watch?v=XQj65xMVlfs",
+          "is_first": true,
+          "when_label": "17 dic 04:30"
+        }
+      ]
+    },
+    {
       "tema": "interes-universitario",
       "titulo": "Universitario QUIERE A R. UREÑA | D. Banguero SE VA | Jesús Rivas A NACIONAL | FICHAJES Y SALIDAS",
       "categoria": "Interes",
@@ -514,6 +666,26 @@
           "when_label": "15 dic 17:15"
         }
       ]
+    },
+    {
+      "tema": "renovacion-renovacin-o-ciclo",
+      "titulo": "🔵⚪ ¿RENOVACIÓN O CICLO CUMPLIDO PARA SERGIO MOSQUERA?",
+      "categoria": "Renovacion",
+      "status": "desarrollo",
+      "score": 35,
+      "first_source": "Casa Azul Radio TV",
+      "timeline": [
+        {
+          "source": "Casa Azul Radio TV",
+          "handle": "@CasaAzulRadioTV",
+          "tier": 3,
+          "postura": "afirma",
+          "when": "2026-12-14T21:04:00+00:00",
+          "url": "https://www.youtube.com/shorts/wxD9Rqa9kW0",
+          "is_first": true,
+          "when_label": "14 dic 16:04"
+        }
+      ]
     }
   ],
   "sources": [
@@ -522,6 +694,21 @@
       "name": "Eduardo Luis",
       "type": "periodista",
       "tier": 1,
+      "n_claims": 1,
+      "hits": 0,
+      "misses": 0,
+      "scoops": 0,
+      "humo": 0,
+      "resolved": 0,
+      "accuracy": null,
+      "humo_rate": 0,
+      "tier_earned": "Sin datos"
+    },
+    {
+      "handle": "futbolred.com",
+      "name": "Futbolred",
+      "type": "prensa",
+      "tier": 2,
       "n_claims": 1,
       "hits": 0,
       "misses": 0,
@@ -552,7 +739,22 @@
       "name": "Primer Tiempo",
       "type": "prensa",
       "tier": 2,
-      "n_claims": 6,
+      "n_claims": 5,
+      "hits": 0,
+      "misses": 0,
+      "scoops": 0,
+      "humo": 0,
+      "resolved": 0,
+      "accuracy": null,
+      "humo_rate": 0,
+      "tier_earned": "Sin datos"
+    },
+    {
+      "handle": "@CasaleSports",
+      "name": "Casale Sports",
+      "type": "periodista",
+      "tier": 2,
+      "n_claims": 1,
       "hits": 0,
       "misses": 0,
       "scoops": 0,
@@ -578,11 +780,71 @@
       "tier_earned": "Sin datos"
     },
     {
+      "handle": "@LosMillonariosNetTV",
+      "name": "Los Millonarios .NET TV",
+      "type": "partidario",
+      "tier": 3,
+      "n_claims": 2,
+      "hits": 0,
+      "misses": 0,
+      "scoops": 0,
+      "humo": 0,
+      "resolved": 0,
+      "accuracy": null,
+      "humo_rate": 0,
+      "tier_earned": "Sin datos"
+    },
+    {
+      "handle": "@Las5DeMillos",
+      "name": "Las 5 de Millos",
+      "type": "partidario",
+      "tier": 3,
+      "n_claims": 2,
+      "hits": 0,
+      "misses": 0,
+      "scoops": 0,
+      "humo": 0,
+      "resolved": 0,
+      "accuracy": null,
+      "humo_rate": 0,
+      "tier_earned": "Sin datos"
+    },
+    {
       "handle": "@NoticiasMillonariosFC",
       "name": "Noticias Millonarios FC",
       "type": "partidario",
       "tier": 3,
       "n_claims": 5,
+      "hits": 0,
+      "misses": 0,
+      "scoops": 0,
+      "humo": 0,
+      "resolved": 0,
+      "accuracy": null,
+      "humo_rate": 0,
+      "tier_earned": "Sin datos"
+    },
+    {
+      "handle": "@dimensionazul1946",
+      "name": "Dimension Azul 1946",
+      "type": "partidario",
+      "tier": 3,
+      "n_claims": 1,
+      "hits": 0,
+      "misses": 0,
+      "scoops": 0,
+      "humo": 0,
+      "resolved": 0,
+      "accuracy": null,
+      "humo_rate": 0,
+      "tier_earned": "Sin datos"
+    },
+    {
+      "handle": "@CasaAzulRadioTV",
+      "name": "Casa Azul Radio TV",
+      "type": "partidario",
+      "tier": 3,
+      "n_claims": 1,
       "hits": 0,
       "misses": 0,
       "scoops": 0,
