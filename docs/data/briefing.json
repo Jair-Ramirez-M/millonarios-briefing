@@ -1,15 +1,80 @@
 {
-  "generated_at": "2026-12-30T14:11:08.395977-05:00",
+  "generated_at": "2026-12-30T23:48:20.089153-05:00",
   "shift": "tarde",
   "shift_label": "Edicion Tarde",
   "team": "Millonarios FC",
   "stats": {
-    "items": 10,
-    "sources": 7,
-    "rumors": 21
+    "items": 11,
+    "sources": 6,
+    "rumors": 18
   },
-  "summary": "Se procesaron 10 publicaciones de 7 fuentes en las ultimas horas sobre Millonarios FC. Lo mas reciente: Millonarios adelantaría trámites por Juan Pablo Patiño; Danovis Banguero suena para Bucaramanga y podría salir de Millonarios; Campuzano respondió se se va de Nacional a Millonarios.",
+  "summary": "Se procesaron 11 publicaciones de 8 fuentes en las ultimas horas sobre Millonarios FC. Lo mas reciente: Rodrigo Ureña tomó una decisión: se queda en Millonarios y no irá a Perú; Este es EL NUEVO 10 DE MILLONARIOS ¡Fichaje CONFIRMADO! | Ureña ¿SE QUEDA? | D. Banguero RENOVADO; El mercado de pases se sacude: Nacional, Junior y DIM aceleran, mientras Millonarios busca reconstruirse.",
   "items": [
+    {
+      "id": "cc87592c18269e20",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "Rodrigo Ureña tomó una decisión: se queda en Millonarios y no irá a Perú",
+      "source": "Futbolred",
+      "source_handle": "futbolred.com",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "20:33",
+      "url": "https://www.futbolred.com/futbol-colombiano/liga-betplay/rodrigo-urena-no-se-va-de-millonarios-universitario-freno-su-fichaje-para-2027-cifras-276870"
+    },
+    {
+      "id": "35311f29c7b37cce",
+      "tag": "Mercado",
+      "tipo": "noticia",
+      "title": "Este es EL NUEVO 10 DE MILLONARIOS ¡Fichaje CONFIRMADO! | Ureña ¿SE QUEDA? | D. Banguero RENOVADO",
+      "source": "Noticias Millonarios FC",
+      "source_handle": "@NoticiasMillonariosFC",
+      "source_type": "partidario",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "18:12",
+      "url": "https://www.youtube.com/watch?v=QoNnnO31NzY"
+    },
+    {
+      "id": "9f48f1047d44c150",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "El mercado de pases se sacude: Nacional, Junior y DIM aceleran, mientras Millonarios busca reconstruirse",
+      "source": "El Colombiano",
+      "source_handle": "elcolombiano.com",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "22:05",
+      "url": "https://www.elcolombiano.com/deportes/futbol/mercado-de-pases-del-futbol-colombiano-2027-OF45372963"
+    },
+    {
+      "id": "3c1f98e4b1072dd0",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "¿Quién es Matías Palavecino, el volante que suena para Millonarios?",
+      "source": "El Colombiano",
+      "source_handle": "colombia.as.com",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "22:05",
+      "url": "https://colombia.as.com/futbol/quien-es-matias-palavecino-el-volante-que-suena-para-millonarios-f202612-n/"
+    },
+    {
+      "id": "c14baa1b496eba9a",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "Yerry Mina saldrá de Cagliari y ya hay pistas sobre su futuro: ¿Inter, Nacional o Millonarios?",
+      "source": "El Colombiano",
+      "source_handle": "transfermarkt.co",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "22:05",
+      "url": "https://www.transfermarkt.co/yerry-mina-saldra-de-cagliari-y-ya-hay-pistas-sobre-su-futuro-inter-nacional-o-millonarios-/view/news/493260"
+    },
     {
       "id": "ea84fd3b443d6fd6",
       "tag": "Plantel",
@@ -20,7 +85,7 @@
       "source_type": "prensa",
       "cred": "media",
       "date": "Hoy",
-      "time": "14:11",
+      "time": "22:05",
       "url": "https://primertiempo.co/futbol/millonarios-adelantaria-tramites-por-juan-pablo-patino/"
     },
     {
@@ -33,7 +98,7 @@
       "source_type": "prensa",
       "cred": "media",
       "date": "Hoy",
-      "time": "14:11",
+      "time": "22:05",
       "url": "https://primertiempo.co/futbol/danovis-banguero-suena-para-bucaramanga-y-podria-salir-de-millonarios/"
     },
     {
@@ -46,21 +111,34 @@
       "source_type": "prensa",
       "cred": "media",
       "date": "Hoy",
-      "time": "14:11",
+      "time": "22:05",
       "url": "https://www.colombia.com/futbol/liga-colombiana/jorman-campuzano-a-millonarios-en-2027-lo-que-el-contesto-618603"
     },
     {
-      "id": "fc9c3e76985a5ed6",
+      "id": "478bce521a5e3724",
       "tag": "Plantel",
       "tipo": "noticia",
-      "title": "🚨AMÉRICA SIN CABEZA! SE FUE DAVID Y SE VA CARRASCAL? NOTICIAS EN MILLOS, NACIONAL, CALI, DIM Y S/FE",
-      "source": "Eduardo Luis",
-      "source_handle": "@EduardoLuisOficial",
-      "source_type": "periodista",
+      "title": "30 negocios del fútbol que pocos ven… y son rentables 🤑",
+      "source": "Noticias Millos",
+      "source_handle": "@NoticiasMillos",
+      "source_type": "partidario",
       "cred": "media",
       "date": "Hoy",
-      "time": "13:10",
-      "url": "https://www.youtube.com/watch?v=GNtzNw5SkjY"
+      "time": "16:15",
+      "url": "https://www.youtube.com/watch?v=7Mb-2uOrzPc"
+    },
+    {
+      "id": "fbedc5c319a44d4c",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "Ⓜ️⚽️ Millonarios YA TIENE NUEVO 10",
+      "source": "Noticias Millonarios FC",
+      "source_handle": "@NoticiasMillonariosFC",
+      "source_type": "partidario",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "15:52",
+      "url": "https://www.youtube.com/shorts/AAVgeGZQ_mA"
     },
     {
       "id": "76b86a5e4897cdc7",
@@ -74,94 +152,9 @@
       "date": "Hoy",
       "time": "11:19",
       "url": "https://www.youtube.com/shorts/BRrRe7Cpj5s"
-    },
-    {
-      "id": "752ba37628e1bd1d",
-      "tag": "Plantel",
-      "tipo": "noticia",
-      "title": "Último del 2026. Las 5deMillos y LosMillonarios.net les desean feliz 2027 ¡Vamos Millonarios!",
-      "source": "Los Millonarios .NET TV",
-      "source_handle": "@LosMillonariosNetTV",
-      "source_type": "partidario",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "19:14",
-      "url": "https://www.youtube.com/watch?v=d3hZiaLE-nQ"
-    },
-    {
-      "id": "aebb93d92580bed7",
-      "tag": "Plantel",
-      "tipo": "noticia",
-      "title": "Último del 2026. Las 5deMillos y LosMillonarios.net les desean feliz 2027 ¡Vamos Millonarios!",
-      "source": "Las 5 de Millos",
-      "source_handle": "@Las5DeMillos",
-      "source_type": "partidario",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "19:14",
-      "url": "https://www.youtube.com/watch?v=u8ojL-Xi2Hw"
-    },
-    {
-      "id": "65319170ed2316b4",
-      "tag": "Plantel",
-      "tipo": "noticia",
-      "title": "DIM refuerza su defensa con un viejo conocido del fútbol colombiano: ganó títulos con Millonarios",
-      "source": "El Colombiano",
-      "source_handle": "elcolombiano.com",
-      "source_type": "prensa",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "22:08",
-      "url": "https://www.elcolombiano.com/deportes/futbol/matias-de-los-santos-nuevo-refuerzo-del-dim-BG45343828"
-    },
-    {
-      "id": "06e66966ab7a13ec",
-      "tag": "Plantel",
-      "tipo": "noticia",
-      "title": "Rodrigo Contreras se encamina a seguir en Millonarios",
-      "source": "Primer Tiempo",
-      "source_handle": "primertiempo.co",
-      "source_type": "prensa",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "22:08",
-      "url": "https://primertiempo.co/futbol/rodrigo-contreras-se-encamina-a-seguir-en-millonarios/"
-    },
-    {
-      "id": "d1a6e8b9f9165e85",
-      "tag": "Plantel",
-      "tipo": "noticia",
-      "title": "Millonarios: Universitario evalúa pagar la cláusula de Rodrigo Ureña",
-      "source": "Primer Tiempo",
-      "source_handle": "primertiempo.co",
-      "source_type": "prensa",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "22:08",
-      "url": "https://primertiempo.co/futbol/millonarios-universitario-evalua-pagar-la-clausula-de-rodrigo-urena/"
     }
   ],
   "rumors": [
-    {
-      "tema": "interes-se-complica-el",
-      "titulo": "🔵 SE COMPLICA EL TEMA UREÑA EN MILLONARIOS? AVANZAN LAS NEGOCIACIONES CON PATIÑO? #ElFamosoMillos",
-      "categoria": "Interes",
-      "status": "desarrollo",
-      "score": 80,
-      "first_source": "Eduardo Luis",
-      "timeline": [
-        {
-          "source": "Eduardo Luis",
-          "handle": "@EduardoLuisOficial",
-          "tier": 1,
-          "postura": "afirma",
-          "when": "2026-12-21T16:26:29+00:00",
-          "url": "https://www.youtube.com/watch?v=ziaaz_2UFNY",
-          "is_first": true,
-          "when_label": "21 dic 11:26"
-        }
-      ]
-    },
     {
       "tema": "salida-campuzano",
       "titulo": "Campuzano respondió se se va de Nacional a Millonarios",
@@ -175,10 +168,10 @@
           "handle": "colombia.com",
           "tier": 2,
           "postura": "afirma",
-          "when": "2026-12-30T19:11:08.264930+00:00",
+          "when": "2026-12-30T22:05:00-05:00",
           "url": "https://www.colombia.com/futbol/liga-colombiana/jorman-campuzano-a-millonarios-en-2027-lo-que-el-contesto-618603",
           "is_first": true,
-          "when_label": "Hoy 14:11"
+          "when_label": "Hoy 22:05"
         }
       ]
     },
@@ -283,26 +276,6 @@
       ]
     },
     {
-      "tema": "llegada-antonio-casale",
-      "titulo": "El año más vergonzoso de Millonarios: 2026 fue un desastre y así llega a 2027 | Antonio Casale",
-      "categoria": "Llegada",
-      "status": "desarrollo",
-      "score": 62,
-      "first_source": "Casale Sports",
-      "timeline": [
-        {
-          "source": "Casale Sports",
-          "handle": "@CasaleSports",
-          "tier": 2,
-          "postura": "afirma",
-          "when": "2026-12-23T00:14:26+00:00",
-          "url": "https://www.youtube.com/watch?v=2rhC4Q1Uj7k",
-          "is_first": true,
-          "when_label": "22 dic 19:14"
-        }
-      ]
-    },
-    {
       "tema": "salida-mackalister-silva",
       "titulo": "Millonarios confirmó la salida de Mackalister Silva: el capitán se despide tras 11 años",
       "categoria": "Salida",
@@ -383,62 +356,42 @@
       ]
     },
     {
-      "tema": "renovacion-sergio-mosquera",
-      "titulo": "La duración del nuevo contrato fue la razón por la que Sergio Mosquera no renovó con Millonarios.",
+      "tema": "renovacion-este",
+      "titulo": "Este es EL NUEVO 10 DE MILLONARIOS ¡Fichaje CONFIRMADO! | Ureña ¿SE QUEDA? | D. Banguero RENOVADO",
       "categoria": "Renovacion",
       "status": "desarrollo",
-      "score": 40,
-      "first_source": "Las 5 de Millos",
+      "score": 35,
+      "first_source": "Noticias Millonarios FC",
       "timeline": [
         {
-          "source": "Las 5 de Millos",
-          "handle": "@Las5DeMillos",
+          "source": "Noticias Millonarios FC",
+          "handle": "@NoticiasMillonariosFC",
           "tier": 3,
           "postura": "afirma",
-          "when": "2026-12-26T19:07:36+00:00",
-          "url": "https://www.youtube.com/shorts/xjJwLpC0xQA",
+          "when": "2026-12-30T23:12:36+00:00",
+          "url": "https://www.youtube.com/watch?v=QoNnnO31NzY",
           "is_first": true,
-          "when_label": "26 dic 14:07"
-        },
-        {
-          "source": "Los Millonarios .NET TV",
-          "handle": "@LosMillonariosNetTV",
-          "tier": 3,
-          "postura": "afirma",
-          "when": "2026-12-26T19:10:04+00:00",
-          "url": "https://www.youtube.com/shorts/ZFcwX6DTg6A",
-          "is_first": false,
-          "when_label": "26 dic 14:10"
+          "when_label": "Hoy 18:12"
         }
       ]
     },
     {
-      "tema": "salida-rodrigo-ureña",
-      "titulo": "La posible salida de Rodrigo Ureña abre interrogantes sobre el futuro de Millonarios.",
-      "categoria": "Salida",
+      "tema": "interes-30-negocios-del",
+      "titulo": "30 negocios del fútbol que pocos ven… y son rentables 🤑",
+      "categoria": "Interes",
       "status": "desarrollo",
-      "score": 40,
-      "first_source": "Los Millonarios .NET TV",
+      "score": 35,
+      "first_source": "Noticias Millos",
       "timeline": [
         {
-          "source": "Los Millonarios .NET TV",
-          "handle": "@LosMillonariosNetTV",
+          "source": "Noticias Millos",
+          "handle": "@NoticiasMillos",
           "tier": 3,
           "postura": "afirma",
-          "when": "2026-12-21T15:37:03+00:00",
-          "url": "https://www.youtube.com/shorts/MffimAGpHNE",
+          "when": "2026-12-30T21:15:07+00:00",
+          "url": "https://www.youtube.com/watch?v=7Mb-2uOrzPc",
           "is_first": true,
-          "when_label": "21 dic 10:37"
-        },
-        {
-          "source": "Las 5 de Millos",
-          "handle": "@Las5DeMillos",
-          "tier": 3,
-          "postura": "afirma",
-          "when": "2026-12-21T15:39:47+00:00",
-          "url": "https://www.youtube.com/shorts/EKtk_bV4sWc",
-          "is_first": false,
-          "when_label": "21 dic 10:39"
+          "when_label": "Hoy 16:15"
         }
       ]
     },
@@ -499,26 +452,6 @@
           "url": "https://www.youtube.com/watch?v=jQbWEda1Rlo",
           "is_first": true,
           "when_label": "17 dic 12:30"
-        }
-      ]
-    },
-    {
-      "tema": "interes-temporadadehumo2-ya-estn",
-      "titulo": "#TemporadaDeHumo2 | YA ESTÁN LOS NOMBRES Y ES CUESTIÓN DE NEGOCIAR",
-      "categoria": "Interes",
-      "status": "desarrollo",
-      "score": 35,
-      "first_source": "Dimension Azul 1946",
-      "timeline": [
-        {
-          "source": "Dimension Azul 1946",
-          "handle": "@dimensionazul1946",
-          "tier": 3,
-          "postura": "afirma",
-          "when": "2026-12-17T09:30:26+00:00",
-          "url": "https://www.youtube.com/watch?v=XQj65xMVlfs",
-          "is_first": true,
-          "when_label": "17 dic 04:30"
         }
       ]
     },
@@ -585,21 +518,6 @@
   ],
   "sources": [
     {
-      "handle": "@EduardoLuisOficial",
-      "name": "Eduardo Luis",
-      "type": "periodista",
-      "tier": 1,
-      "n_claims": 1,
-      "hits": 0,
-      "misses": 0,
-      "scoops": 0,
-      "humo": 0,
-      "resolved": 0,
-      "accuracy": null,
-      "humo_rate": 0,
-      "tier_earned": "Sin datos"
-    },
-    {
       "handle": "colombia.com",
       "name": "Colombia.com",
       "type": "prensa",
@@ -645,21 +563,6 @@
       "tier_earned": "Sin datos"
     },
     {
-      "handle": "@CasaleSports",
-      "name": "Casale Sports",
-      "type": "periodista",
-      "tier": 2,
-      "n_claims": 1,
-      "hits": 0,
-      "misses": 0,
-      "scoops": 0,
-      "humo": 0,
-      "resolved": 0,
-      "accuracy": null,
-      "humo_rate": 0,
-      "tier_earned": "Sin datos"
-    },
-    {
       "handle": "elespectador.com",
       "name": "El Espectador",
       "type": "prensa",
@@ -675,41 +578,11 @@
       "tier_earned": "Sin datos"
     },
     {
-      "handle": "@LosMillonariosNetTV",
-      "name": "Los Millonarios .NET TV",
-      "type": "partidario",
-      "tier": 3,
-      "n_claims": 2,
-      "hits": 0,
-      "misses": 0,
-      "scoops": 0,
-      "humo": 0,
-      "resolved": 0,
-      "accuracy": null,
-      "humo_rate": 0,
-      "tier_earned": "Sin datos"
-    },
-    {
-      "handle": "@Las5DeMillos",
-      "name": "Las 5 de Millos",
-      "type": "partidario",
-      "tier": 3,
-      "n_claims": 2,
-      "hits": 0,
-      "misses": 0,
-      "scoops": 0,
-      "humo": 0,
-      "resolved": 0,
-      "accuracy": null,
-      "humo_rate": 0,
-      "tier_earned": "Sin datos"
-    },
-    {
       "handle": "@NoticiasMillonariosFC",
       "name": "Noticias Millonarios FC",
       "type": "partidario",
       "tier": 3,
-      "n_claims": 5,
+      "n_claims": 6,
       "hits": 0,
       "misses": 0,
       "scoops": 0,
@@ -720,8 +593,8 @@
       "tier_earned": "Sin datos"
     },
     {
-      "handle": "@dimensionazul1946",
-      "name": "Dimension Azul 1946",
+      "handle": "@NoticiasMillos",
+      "name": "Noticias Millos",
       "type": "partidario",
       "tier": 3,
       "n_claims": 1,
