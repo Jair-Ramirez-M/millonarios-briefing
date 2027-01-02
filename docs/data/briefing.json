@@ -1,14 +1,14 @@
 {
-  "generated_at": "2027-01-01T14:34:57.353790-05:00",
+  "generated_at": "2027-01-01T23:37:42.154609-05:00",
   "shift": "tarde",
   "shift_label": "Edicion Tarde",
   "team": "Millonarios FC",
   "stats": {
-    "items": 50,
-    "sources": 8,
-    "rumors": 24
+    "items": 47,
+    "sources": 6,
+    "rumors": 14
   },
-  "summary": "Se procesaron 50 publicaciones de 9 fuentes en las ultimas horas sobre Millonarios FC. Lo mas reciente: Juan Carlos Pereira negocia con Alianza Valledupar tras su salida de Millonarios; El mercado de pases se sacude: Nacional, Junior y DIM aceleran, mientras Millonarios busca reconstruirse; ¿Quién es Matías Palavecino, el volante que suena para Millonarios?.",
+  "summary": "Se procesaron 47 publicaciones de 7 fuentes en las ultimas horas sobre Millonarios FC. Lo mas reciente: Juan Carlos Pereira negocia con Alianza Valledupar tras su salida de Millonarios; El mercado de pases se sacude: Nacional, Junior y DIM aceleran, mientras Millonarios busca reconstruirse; ¿Quién es Matías Palavecino, el volante que suena para Millonarios?.",
   "items": [
     {
       "id": "a40e659cdc18c42a",
@@ -544,82 +544,69 @@
       "url": "https://primertiempo.co/futbol/santiago-giordana-sale-de-millonarios-tras-un-ano-sin-jugar/"
     },
     {
-      "id": "e4b8aa3cfdd89aa9",
-      "tag": "Renovacion",
+      "id": "c443e3230671d620",
+      "tag": "Plantel",
       "tipo": "noticia",
-      "title": "Rodrigo Contreras quiere ser campeón con Millonarios: ¿qué falta para su renovación?",
+      "title": "Millonarios avanza por Matías Palavecino, el candidato a ocupar el lugar de Mackalister Silva",
       "source": "Primer Tiempo",
       "source_handle": "primertiempo.co",
       "source_type": "prensa",
-      "cred": "media",
-      "date": "21 dic",
-      "time": "22:30",
-      "url": "https://primertiempo.co/futbol/rodrigo-contreras-quiere-ser-campeon-con-millonarios-que-falta-para-su-renovacion/"
-    },
-    {
-      "id": "37b55e1ecef5d0f5",
-      "tag": "Plantel",
-      "tipo": "noticia",
-      "title": "¿Se queda? Contreras y un emotivo mensaje a Millonarios",
-      "source": "El Espectador",
-      "source_handle": "colombia.as.com",
-      "source_type": "prensa",
-      "cred": "media",
-      "date": "21 dic",
-      "time": "22:30",
-      "url": "https://colombia.as.com/futbol/se-queda-rodrigo-contreras-y-un-emotivo-mensaje-a-millonarios-no-voy-a-dejar-de-intentarlo-f202612-n/"
-    },
-    {
-      "id": "7d03d86eaf90f5c9",
-      "tag": "Plantel",
-      "tipo": "noticia",
-      "title": "Rodrigo Contreras se fue de Colombia y hay preocupación en Millonarios",
-      "source": "Colombia.com",
-      "source_handle": "colombia.com",
-      "source_type": "prensa",
-      "cred": "media",
-      "date": "20 dic",
-      "time": "00:34",
-      "url": "https://www.colombia.com/futbol/liga-colombiana/rodrigo-contreras-se-fue-de-colombia-sin-renovar-con-millonarios-617464"
-    },
-    {
-      "id": "543fc10511aa72dc",
-      "tag": "Plantel",
-      "tipo": "noticia",
-      "title": "Rodrigo Ureña en Millonarios: Gamero aclaró qué hablaron",
-      "source": "Primer Tiempo",
-      "source_handle": "primertiempo.co",
-      "source_type": "prensa",
-      "cred": "media",
-      "date": "20 dic",
-      "time": "00:34",
-      "url": "https://primertiempo.co/futbol/rodrigo-urena-en-millonarios-gamero-aclaro-que-hablaron/"
-    },
-    {
-      "id": "1b3eade6886e18c4",
-      "tag": "Mercado",
-      "tipo": "noticia",
-      "title": "Nacional de Uruguay rechaza la primera oferta de Millonarios por Juan Pablo Patiño",
-      "source": "Primer Tiempo",
-      "source_handle": "primertiempo.co",
-      "source_type": "prensa",
-      "cred": "media",
-      "date": "20 dic",
-      "time": "00:34",
-      "url": "https://primertiempo.co/futbol/nacional-de-uruguay-rechaza-la-primera-oferta-de-millonarios-por-juan-pablo-patino/"
-    },
-    {
-      "id": "0157d9e4717b87a2",
-      "tag": "Plantel",
-      "tipo": "noticia",
-      "title": "POV: Yo que prometí no volverme a ilusionar con Millonarios este año",
-      "source": "Noticias Millonarios FC",
-      "source_handle": "@NoticiasMillonariosFC",
-      "source_type": "partidario",
       "cred": "media",
       "date": "Hoy",
-      "time": "13:51",
-      "url": "https://www.youtube.com/shorts/5ibMPUgcvmI"
+      "time": "23:37",
+      "url": "https://primertiempo.co/futbol/millonarios-avanza-por-matias-palavecino-el-candidato-a-ocupar-el-lugar-de-mackalister-silva/"
+    },
+    {
+      "id": "20482d99ae9128c8",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "Millonarios pierde a otro canterano: Álex Moreno Paz ya tiene equipo en la Liga BetPlay",
+      "source": "Primer Tiempo",
+      "source_handle": "primertiempo.co",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "23:37",
+      "url": "https://primertiempo.co/futbol/millonarios-pierde-a-otro-canterano-alex-moreno-paz-ya-tiene-equipo-en-la-liga-betplay/"
+    },
+    {
+      "id": "73e15e44deb50b78",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "Millonarios mira a Atlético Nacional para 2027: los dos nombres que tiene en carpeta",
+      "source": "Primer Tiempo",
+      "source_handle": "primertiempo.co",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "23:37",
+      "url": "https://primertiempo.co/futbol/millonarios-mira-a-atletico-nacional-para-2027-los-dos-nombres-que-tiene-en-carpeta/"
+    },
+    {
+      "id": "97f9db4302c06ddb",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "Santa Fe y Millonarios coinciden en tres nombres para reforzar la defensa en 2027",
+      "source": "Primer Tiempo",
+      "source_handle": "primertiempo.co",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "23:37",
+      "url": "https://primertiempo.co/futbol/santa-fe-y-millonarios-coinciden-en-tres-nombres-para-reforzar-la-defensa-en-2027/"
+    },
+    {
+      "id": "6507a0055b5697f8",
+      "tag": "Plantel",
+      "tipo": "noticia",
+      "title": "¿Juan Guillermo Cuadrado de vuelta al Medellín? Las versiones cruzadas y su contrato con Millonarios",
+      "source": "Primer Tiempo",
+      "source_handle": "primertiempo.co",
+      "source_type": "prensa",
+      "cred": "media",
+      "date": "Hoy",
+      "time": "23:37",
+      "url": "https://primertiempo.co/futbol/juan-guillermo-cuadrado-de-vuelta-al-medellin-las-versiones-cruzadas-y-su-contrato-con-millonarios/"
     },
     {
       "id": "a6fe05a97ba84f09",
@@ -633,32 +620,6 @@
       "date": "Hoy",
       "time": "01:29",
       "url": "https://www.youtube.com/watch?v=uv_A1Enb2fE"
-    },
-    {
-      "id": "af4880c446af114b",
-      "tag": "Mercado",
-      "tipo": "noticia",
-      "title": "Ⓜ️⚽️Una nueva salida en Millonarios",
-      "source": "Noticias Millonarios FC",
-      "source_handle": "@NoticiasMillonariosFC",
-      "source_type": "partidario",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "17:18",
-      "url": "https://www.youtube.com/shorts/iLeL2tEDTq0"
-    },
-    {
-      "id": "7cdc57752023c97a",
-      "tag": "Plantel",
-      "tipo": "noticia",
-      "title": "¿Millonarios debería crear su propia marca de camisetas? 🤔 #Shorts",
-      "source": "Noticias Millos",
-      "source_handle": "@NoticiasMillos",
-      "source_type": "partidario",
-      "cred": "media",
-      "date": "Ayer",
-      "time": "16:36",
-      "url": "https://www.youtube.com/shorts/7Fb4Jhh_H6A"
     }
   ],
   "rumors": [
@@ -863,26 +824,6 @@
       ]
     },
     {
-      "tema": "renovacion-rodrigo-contreras",
-      "titulo": "Rodrigo Contreras quiere ser campeón con Millonarios: ¿qué falta para su renovación?",
-      "categoria": "Renovacion",
-      "status": "desarrollo",
-      "score": 62,
-      "first_source": "Primer Tiempo",
-      "timeline": [
-        {
-          "source": "Primer Tiempo",
-          "handle": "primertiempo.co",
-          "tier": 2,
-          "postura": "afirma",
-          "when": "2027-12-21T22:30:00-05:00",
-          "url": "https://primertiempo.co/futbol/rodrigo-contreras-quiere-ser-campeon-con-millonarios-que-falta-para-su-renovacion/",
-          "is_first": true,
-          "when_label": "21 dic 22:30"
-        }
-      ]
-    },
-    {
       "tema": "llegada-matías-palavecino",
       "titulo": "Millonarios tendría encaminado el fichaje de Matías Palavecino para la temporada 2027",
       "categoria": "Llegada",
@@ -923,166 +864,6 @@
       ]
     },
     {
-      "tema": "renovacion-sergio-mosquera",
-      "titulo": "La duración del nuevo contrato fue la razón por la que Sergio Mosquera no renovó con Millonarios.",
-      "categoria": "Renovacion",
-      "status": "desarrollo",
-      "score": 40,
-      "first_source": "Las 5 de Millos",
-      "timeline": [
-        {
-          "source": "Las 5 de Millos",
-          "handle": "@Las5DeMillos",
-          "tier": 3,
-          "postura": "afirma",
-          "when": "2026-12-26T19:07:36+00:00",
-          "url": "https://www.youtube.com/shorts/xjJwLpC0xQA",
-          "is_first": true,
-          "when_label": "26 dic 14:07"
-        },
-        {
-          "source": "Los Millonarios .NET TV",
-          "handle": "@LosMillonariosNetTV",
-          "tier": 3,
-          "postura": "afirma",
-          "when": "2026-12-26T19:10:04+00:00",
-          "url": "https://www.youtube.com/shorts/ZFcwX6DTg6A",
-          "is_first": false,
-          "when_label": "26 dic 14:10"
-        }
-      ]
-    },
-    {
-      "tema": "salida-rodrigo-ureña",
-      "titulo": "La posible salida de Rodrigo Ureña abre interrogantes sobre el futuro de Millonarios.",
-      "categoria": "Salida",
-      "status": "desarrollo",
-      "score": 40,
-      "first_source": "Los Millonarios .NET TV",
-      "timeline": [
-        {
-          "source": "Los Millonarios .NET TV",
-          "handle": "@LosMillonariosNetTV",
-          "tier": 3,
-          "postura": "afirma",
-          "when": "2026-12-21T15:37:03+00:00",
-          "url": "https://www.youtube.com/shorts/MffimAGpHNE",
-          "is_first": true,
-          "when_label": "21 dic 10:37"
-        },
-        {
-          "source": "Las 5 de Millos",
-          "handle": "@Las5DeMillos",
-          "tier": 3,
-          "postura": "afirma",
-          "when": "2026-12-21T15:39:47+00:00",
-          "url": "https://www.youtube.com/shorts/EKtk_bV4sWc",
-          "is_first": false,
-          "when_label": "21 dic 10:39"
-        }
-      ]
-    },
-    {
-      "tema": "renovacion-este",
-      "titulo": "Este es EL NUEVO 10 DE MILLONARIOS ¡Fichaje CONFIRMADO! | Ureña ¿SE QUEDA? | D. Banguero RENOVADO",
-      "categoria": "Renovacion",
-      "status": "desarrollo",
-      "score": 35,
-      "first_source": "Noticias Millonarios FC",
-      "timeline": [
-        {
-          "source": "Noticias Millonarios FC",
-          "handle": "@NoticiasMillonariosFC",
-          "tier": 3,
-          "postura": "afirma",
-          "when": "2026-12-30T23:12:36+00:00",
-          "url": "https://www.youtube.com/watch?v=QoNnnO31NzY",
-          "is_first": true,
-          "when_label": "30 dic 18:12"
-        }
-      ]
-    },
-    {
-      "tema": "interes-30-negocios-del",
-      "titulo": "30 negocios del fútbol que pocos ven… y son rentables 🤑",
-      "categoria": "Interes",
-      "status": "desarrollo",
-      "score": 35,
-      "first_source": "Noticias Millos",
-      "timeline": [
-        {
-          "source": "Noticias Millos",
-          "handle": "@NoticiasMillos",
-          "tier": 3,
-          "postura": "afirma",
-          "when": "2026-12-30T21:15:07+00:00",
-          "url": "https://www.youtube.com/watch?v=7Mb-2uOrzPc",
-          "is_first": true,
-          "when_label": "30 dic 16:15"
-        }
-      ]
-    },
-    {
-      "tema": "llegada-listo",
-      "titulo": "El NUEVO REFUERZO que ESTÁ CERCA | Listo JUAN PABLO PATIÑO ✅ | SE VA Sergio Modquera | Fichajes",
-      "categoria": "Llegada",
-      "status": "desarrollo",
-      "score": 35,
-      "first_source": "Noticias Millonarios FC",
-      "timeline": [
-        {
-          "source": "Noticias Millonarios FC",
-          "handle": "@NoticiasMillonariosFC",
-          "tier": 3,
-          "postura": "afirma",
-          "when": "2026-12-24T21:58:54+00:00",
-          "url": "https://www.youtube.com/watch?v=BC0m48TJMsc",
-          "is_first": true,
-          "when_label": "24 dic 16:58"
-        }
-      ]
-    },
-    {
-      "tema": "renovacion-mosquera",
-      "titulo": "Millonarios OFERTÓ por ESTE REFUERZO | Mosquera ¿RENOVARÁ? | FICHAJES Y SALIDAS 2027",
-      "categoria": "Renovacion",
-      "status": "desarrollo",
-      "score": 35,
-      "first_source": "Noticias Millonarios FC",
-      "timeline": [
-        {
-          "source": "Noticias Millonarios FC",
-          "handle": "@NoticiasMillonariosFC",
-          "tier": 3,
-          "postura": "afirma",
-          "when": "2026-12-18T18:29:06+00:00",
-          "url": "https://www.youtube.com/watch?v=MdJ7SNFi1zc",
-          "is_first": true,
-          "when_label": "18 dic 13:29"
-        }
-      ]
-    },
-    {
-      "tema": "llegada-rodrigo-ureña",
-      "titulo": "Rodrigo Ureña SE VA DE MILLONARIOS? | El NUEVO REFUERZO que quiere | FICHAJES Y SALIDAS 2027",
-      "categoria": "Llegada",
-      "status": "desarrollo",
-      "score": 35,
-      "first_source": "Noticias Millonarios FC",
-      "timeline": [
-        {
-          "source": "Noticias Millonarios FC",
-          "handle": "@NoticiasMillonariosFC",
-          "tier": 3,
-          "postura": "afirma",
-          "when": "2026-12-17T17:30:23+00:00",
-          "url": "https://www.youtube.com/watch?v=jQbWEda1Rlo",
-          "is_first": true,
-          "when_label": "17 dic 12:30"
-        }
-      ]
-    },
-    {
       "tema": "interes-temporadadehumo2-ya-estn",
       "titulo": "#TemporadaDeHumo2 | YA ESTÁN LOS NOMBRES Y ES CUESTIÓN DE NEGOCIAR",
       "categoria": "Interes",
@@ -1099,46 +880,6 @@
           "url": "https://www.youtube.com/watch?v=XQj65xMVlfs",
           "is_first": true,
           "when_label": "17 dic 04:30"
-        }
-      ]
-    },
-    {
-      "tema": "interes-universitario",
-      "titulo": "Universitario QUIERE A R. UREÑA | D. Banguero SE VA | Jesús Rivas A NACIONAL | FICHAJES Y SALIDAS",
-      "categoria": "Interes",
-      "status": "desarrollo",
-      "score": 35,
-      "first_source": "Noticias Millonarios FC",
-      "timeline": [
-        {
-          "source": "Noticias Millonarios FC",
-          "handle": "@NoticiasMillonariosFC",
-          "tier": 3,
-          "postura": "afirma",
-          "when": "2026-12-16T22:15:30+00:00",
-          "url": "https://www.youtube.com/watch?v=uV6MTmciL-c",
-          "is_first": true,
-          "when_label": "16 dic 17:15"
-        }
-      ]
-    },
-    {
-      "tema": "salida-fagúndez",
-      "titulo": "El central COLOMBO VENEZOLANO que QUIERE MILLOS | Fagúndez SE VA DE SANTA FE | FICHAJES Y SALIDAS",
-      "categoria": "Salida",
-      "status": "desarrollo",
-      "score": 35,
-      "first_source": "Noticias Millonarios FC",
-      "timeline": [
-        {
-          "source": "Noticias Millonarios FC",
-          "handle": "@NoticiasMillonariosFC",
-          "tier": 3,
-          "postura": "afirma",
-          "when": "2026-12-15T22:15:25+00:00",
-          "url": "https://www.youtube.com/watch?v=KrFr9jf_fAQ",
-          "is_first": true,
-          "when_label": "15 dic 17:15"
         }
       ]
     },
@@ -1184,7 +925,7 @@
       "name": "Primer Tiempo",
       "type": "prensa",
       "tier": 2,
-      "n_claims": 6,
+      "n_claims": 5,
       "hits": 0,
       "misses": 0,
       "scoops": 0,
@@ -1245,66 +986,6 @@
       "type": "periodista",
       "tier": 2,
       "n_claims": 1,
-      "hits": 0,
-      "misses": 0,
-      "scoops": 0,
-      "humo": 0,
-      "resolved": 0,
-      "accuracy": null,
-      "humo_rate": 0,
-      "tier_earned": "Sin datos"
-    },
-    {
-      "handle": "@NoticiasMillonariosFC",
-      "name": "Noticias Millonarios FC",
-      "type": "partidario",
-      "tier": 3,
-      "n_claims": 6,
-      "hits": 0,
-      "misses": 0,
-      "scoops": 0,
-      "humo": 0,
-      "resolved": 0,
-      "accuracy": null,
-      "humo_rate": 0,
-      "tier_earned": "Sin datos"
-    },
-    {
-      "handle": "@NoticiasMillos",
-      "name": "Noticias Millos",
-      "type": "partidario",
-      "tier": 3,
-      "n_claims": 1,
-      "hits": 0,
-      "misses": 0,
-      "scoops": 0,
-      "humo": 0,
-      "resolved": 0,
-      "accuracy": null,
-      "humo_rate": 0,
-      "tier_earned": "Sin datos"
-    },
-    {
-      "handle": "@LosMillonariosNetTV",
-      "name": "Los Millonarios .NET TV",
-      "type": "partidario",
-      "tier": 3,
-      "n_claims": 2,
-      "hits": 0,
-      "misses": 0,
-      "scoops": 0,
-      "humo": 0,
-      "resolved": 0,
-      "accuracy": null,
-      "humo_rate": 0,
-      "tier_earned": "Sin datos"
-    },
-    {
-      "handle": "@Las5DeMillos",
-      "name": "Las 5 de Millos",
-      "type": "partidario",
-      "tier": 3,
-      "n_claims": 2,
       "hits": 0,
       "misses": 0,
       "scoops": 0,
